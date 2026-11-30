@@ -137,7 +137,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "Beans and greens is the perfect easy lunch or dinner that can be easily elevated with simple ingredients. Click/press on *more* for the recipes. Join…",
 "subs": [],
 "prep": {
@@ -879,7 +879,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "These are my 5 go-to seasoning mixes for delicious plant-based cooking. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
 "subs": [],
 "prep": {
@@ -7598,16 +7598,16 @@
 },
 {
 "url": "https://cookingforpeanuts.com/best-tofu-bolognese/",
-"title": "Best Tofu Bolognese",
+"title": "Best Tofu Bolognese Recipe",
 "steps": [
-"Preheat the oven to 400°F. Line a large baking sheet with parchment paper or a silicone mat. Or preheat an air fryer to 370ºF.",
+"Preheat the oven to 400°F. Line a large baking sheet with parchment paper or silicone mat, or use a nonstick sheet. Or preheat an air fryer to 370ºF instead.",
 "Prepare squash or pasta: Squash: Cut the squash in half, lengthwise. Remove the seeds with a large spoon. Brush the cut sides of the squash with oil and season with salt and pepper. Either bake, cut sides down, for 40 minutes, or air fry, cut sides up, for 25 minutes, or until tender and the strands separate easily with a fork.Pasta: Cook the pasta according to the directions on the packet until al dente. Drain and set aside.",
-"Prepare tofu: Transfer the crumbled tofu to a medium bowl. Set aside. Combine the tamari, nutritional yeast, chili powder, smoked paprika, chipotle, garlic powder, and olive oil. Spoon this marinade over the tofu and use your hands to rub the marinade on the crumbles until they are evenly coated.",
+"Prepare tofu: Transfer the crumbled tofu to a medium bowl. Set aside. Combine the tamari, nutritional yeast, chili powder, smoked paprika, chipotle, garlic powder, and olive oil if using. Spoon this marinade over the tofu and use your hands to rub the marinade on the crumbles until they are evenly coated.",
 "Bake tofu: Spread the crumbles in an even layer on the baking sheet and bake for 15 minutes. Remove the sheet from the oven and toss the crumbles so they cook evenly on all sides. Return the sheet to the oven and cook for about another 10 minutes, or until the crumbles are browned. Change the oven setting to broil and cook for about 2 minutes more, or until the crumbles are crispy.",
 "Mix sauce: Pour the marinara sauce into a large saucepan set over medium heat. Bring the sauce to a simmer. Add the baked tofu crumbles to the sauce and stir to combine, then simmer for 5 minutes.",
 "For serving: Mix in the desired amount of cooked spaghetti, if using, and continue cooking until warmed through. Otherwise, top the roasted butternut squash halves with the bolognese. Season with salt and pepper. Garnish with basil."
 ],
-"servings": "4",
+"servings": "4 4 servings",
 "nut": {
 "kcal": 333.0,
 "protein": 17.0,
@@ -7625,7 +7625,7 @@
 },
 "nutEst": true,
 "nutCov": 0.67,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2022/12/best-tofu-bolognese-recipe.jpg",
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/11/vegan-bolognese-sauce-featured.jpg",
 "source": "Cooking for Peanuts",
 "author": "Nisha Melvani, RDN",
 "minutes": 30,
@@ -7756,13 +7756,28 @@
 "c": null
 }
 ],
-"t": 1794233230,
-"desc": "6-ingredient Best Tofu Bolognese tastes so meaty and delicious, you won't believe you are eating tofu. Quick, easy, gluten-free, and vegan.",
-"subs": [],
+"t": 1796057209,
+"desc": "Best Tofu Bolognese (High-Protein) with grated tofu, smoky spices, and rich tomato sauce. A thick, meaty vegan bolognese that's easy to make.",
+"subs": [
+{
+"for": "marinara sauce",
+"use": [
+"your choice of marinara sauce",
+"substitute one half of the marinara for canned diced tomatoes for a lighter meal"
+]
+},
+{
+"for": "spaghetti squash",
+"use": [
+"regular",
+"gluten-free pasta instead"
+]
+}
+],
 "prep": {
 "flags": [],
-"days": null,
-"freeze": false
+"days": 5,
+"freeze": true
 },
 "blender": false,
 "temp": "hot",
@@ -21031,287 +21046,6 @@
 ]
 },
 {
-"url": "https://cookingforpeanuts.com/creamy-cucumber-tofu-salad/",
-"title": "Creamy Cucumber Tofu Salad Recipe",
-"steps": [
-"Prepare the Tofu: Preheat the air fryer to 375°F or the oven to 400°F before preparing the tofu.Tear it into bite‑sized chunks with your hands or cut it into 1-inch cubes.Whisk the low‑sodium tamari, lime juice, smoked paprika, garlic powder, and hot sauce. Toss the tofu in the marinade. Optional: add a drizzle of olive oil.",
-"Cook the Tofu:Air fry at 375°F for 12 to 15 minutes, shaking halfway, until lightly crisp. Or bake at 400°F for 20 to 25 minutes on a parchment‑lined or ceramic baking dish, flipping once.",
-"Cook the quinoa according to the directions on the packet if using dry.",
-"Mix the marinade: Make the dressing by whisking together Greek‑style yogurt, flaxseed meal, tamari, lime juice, date syrup, and hot sauce if desired. Adjust lime juice and sweetener to taste. Add water as needed to thin, or more flaxseed if the dressing is too thin.",
-"Combine the cooked tofu, quinoa, edamame, cucumber, carrot, red and green onions, and sesame seeds in a large bowl. Mix with the dressing. Or top with tofu just before serving if you want it to stay crisp."
-],
-"servings": "5 5 servings",
-"nut": {
-"kcal": 333.0,
-"protein": 28.0,
-"carbs": 28.0,
-"fat": 12.0,
-"fibre": 8.0,
-"iron": 4.0,
-"calcium": 162.0,
-"potassium": 745.0,
-"vitA": 25.3,
-"vitC": 11.8,
-"sodium": 432.0,
-"satfat": 2.0,
-"sugar": 6.0
-},
-"nutEst": true,
-"nutCov": 0.8,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/high-protein-tofu-salad-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 35,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "16 ounces super firm tofu (or pressed extra firm tofu)",
-"names": [
-"super firm tofu"
-],
-"opt": false,
-"q": 16.0,
-"u": "oz",
-"c": null
-},
-{
-"text": "1 1/2 tablespoon tamari (or soy sauce, or coconut aminos (preferably low sodium))",
-"names": [
-"tamari )"
-],
-"opt": false,
-"q": 1.5,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 1/2 tablespoons lime juice (or rice vinegar)",
-"names": [
-"lime juice"
-],
-"opt": false,
-"q": 1.5,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "3/4 teaspoon smoked paprika (or )",
-"names": [
-"smoked paprika"
-],
-"opt": false,
-"q": 0.75,
-"u": "tsp",
-"c": null
-},
-{
-"text": "3/4 teaspoon garlic powder",
-"names": [
-"garlic powder"
-],
-"opt": false,
-"q": 0.75,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 1/2 teaspoons tabasco (or hot sauce)",
-"names": [
-"tabasco"
-],
-"opt": false,
-"q": 1.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 cup unsweetened Greek-style yogurt (or yogurt (see notes))",
-"names": [
-"unsweetened greek-style yogurt )"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 teaspoon flaxseed meal (or tahini (optional))",
-"names": [
-"flaxseed meal )"
-],
-"opt": true,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 1/2 tablespoons tamari (or soy sauce, or coconut aminos (preferably low sodium))",
-"names": [
-"tamari )"
-],
-"opt": false,
-"q": 1.5,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 tablespoon lime juice (or rice vinegar (plus more to taste))",
-"names": [
-"lime juice )"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 teaspoon date syrup (or maple syrup (or to taste))",
-"names": [
-"date syrup )"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/2 teaspoon Tabasco (or hot sauce (plus more to taste))",
-"names": [
-"tabasco )"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 cup cooked quinoa ((about 1/3 cup dry))",
-"names": [
-"cooked quinoa )"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 cups shelled frozen edamame (thawed in a sieve under running water)",
-"names": [
-"shelled frozen edamame"
-],
-"opt": false,
-"q": 2.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 large English cucumber (thinly sliced)",
-"names": [
-"english cucumber"
-],
-"opt": false,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "1 medium carrot (grated (about 1 cup-optional))",
-"names": [
-"carrot )"
-],
-"opt": true,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "1 small red onion (quartered and thinly sliced (optional))",
-"names": [
-"red onion )"
-],
-"opt": true,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "2 large green onions (thinly sliced )",
-"names": [
-"green onions"
-],
-"opt": false,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "1 tablespoon sesame seeds ((optional))",
-"names": [
-"sesame seeds )"
-],
-"opt": true,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-}
-],
-"t": 1794233172,
-"desc": "Creamy Tofu Cucumber Salad combines crispy tofu, refreshing cucumber, grated carrot, quinoa, and edamame for 30 g of plant protein per serving—all…",
-"subs": [
-{
-"for": "quinoa",
-"use": [
-"with wheat berries",
-"barley",
-"farro",
-"bulgur",
-"millet",
-"rice"
-]
-},
-{
-"for": "edamame",
-"use": [
-"for white beans",
-"chickpeas",
-"mix"
-]
-},
-{
-"for": "sweetener",
-"use": [
-"date syrup",
-"maple syrup",
-"agave"
-]
-},
-{
-"for": "lime juice",
-"use": [
-"for lemon juice",
-"rice vinegar"
-]
-}
-],
-"prep": {
-"flags": [],
-"days": 3,
-"freeze": false
-},
-"blender": false,
-"temp": "either",
-"cats": [
-"High-Protein Vegan Meals",
-"Quinoa",
-"Quinoa Salad",
-"Salad",
-"Tofu"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/creamy-dairy-free-ranch-dressing/",
 "title": "Creamy Dairy-Free Ranch Dressing",
 "steps": [
@@ -22416,7 +22150,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "A golden, flaky puff pastry tart topped with creamy lemon and thyme tofu ricotta, sweet leeks and a crunchy walnut and rosemary crumb. Click/press on…",
 "subs": [],
 "prep": {
@@ -25894,7 +25628,8 @@
 "author": "Nisha Melvani, RDN",
 "minutes": 40,
 "tags": [
-"High-Protein"
+"High-Protein",
+"Oil-Free"
 ],
 "ing": [
 {
@@ -26119,7 +25854,7 @@
 "c": null
 }
 ],
-"t": 1794234881,
+"t": 1796057190,
 "desc": "Iron-rich and protein-packed Crunchy Chickpea Edamame Salad with bold flavor. An easy, satisfying plant-based meal that’s perfect for meal prep.",
 "subs": [],
 "prep": {
@@ -26172,7 +25907,8 @@
 "author": "Nisha Melvani, RDN",
 "minutes": 30,
 "tags": [
-"High-Protein"
+"High-Protein",
+"Oil-Free"
 ],
 "ing": [
 {
@@ -26366,7 +26102,7 @@
 "c": null
 }
 ],
-"t": 1794235008,
+"t": 1796057192,
 "desc": "Crunchy Red Cabbage Lentil Salad with creamy lemon tahini dressing, fresh herbs, and pumpkin seeds. Packed with plant protein, fiber, and iron.",
 "subs": [],
 "prep": {
@@ -28389,7 +28125,7 @@
 "c": null
 }
 ],
-"t": 1794233957,
+"t": 1796057188,
 "desc": "Meet my Triple Antioxidant Dense Bean Salad—a vibrant, nutrient-packed dish featuring the three beans with the highest antioxidant content!",
 "subs": [
 {
@@ -31753,6 +31489,167 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/easy-thai-red-curry-with-tofu/",
+"title": "Easy Red Thai Curry with Tofu Recipe",
+"steps": [
+"Cut the tofu into the desired shape.",
+"Make the marinade: Mix the Thai Red Curry paste, maple syrup, tamari, rice vinegar, toasted sesame oil, garlic, and ginger in a large bowl.",
+"Transfer the cut tofu to the bowl and toss to coat. Place the tofu in an airtight container and pour the remaining sauce onto the tofu.",
+"Marinate for at least 15 minutes, or up to 4 days in the refrigerator. Or freeze for up to 3 months, and thaw in the refrigerator before using.",
+"To pan fry the tofu: Heat a drizzle of oil in a large non-stick skillet over medium-high heat. Cook the tofu for about 4 minutes on each side, or until golden brown. Flip the tofu pieces every 2 minutes until brown and crispy. Then add reserved marinade to the skillet. Add the unsweetened nondairy or canned coconut milk, and the cornstarch slurry to the saucepan for a creamier sauce. Cook for about 2 minutes more, or until warmed through.",
+"Other methods for cooking the marinated tofu: Bake: Set the oven temperature to 425ºF. Cook the tofu for 15 minutes, flipping the pieces over after 10 minutes. Remove once the tofu is the desired crispiness and color.Air Fry: Set the air fryer temperature to 400ºF. Cook the tofu for 10 minutes, shaking the basket after 5 minutes. Remove once the tofu is the desired crispiness and color.Grill: Cook until the desired crispiness and color.",
+"For serving: Heat the remaining marinade in a medium skillet over medium-low heat. Add unsweetened nondairy or canned coconut milk, and the cornstarch slurry to the saucepan for a creamier sauce. (See recipe notes.)"
+],
+"servings": "3 3 people",
+"nut": {
+"kcal": 285.0,
+"protein": 25.0,
+"carbs": 13.0,
+"fat": 14.0,
+"fibre": 4.0,
+"iron": 2.0,
+"calcium": 156.0,
+"potassium": 240.0,
+"vitA": 0.0,
+"vitC": 1.0,
+"sodium": 218.0,
+"satfat": 3.0,
+"sugar": 7.0
+},
+"nutEst": true,
+"nutCov": 0.78,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2023/05/Thai-red-curry-tofu-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 30,
+"tags": [
+"High-Protein"
+],
+"ing": [
+{
+"text": "1 (14 to 16-ounce) block extra firm tofu (pressed and drained, or super firm tofu)",
+"names": [
+"block extra firm tofu"
+],
+"opt": false,
+"q": 1.0,
+"u": "block",
+"c": null
+},
+{
+"text": "2 tablespoons Thai Red Curry paste (or Gochujang paste)",
+"names": [
+"thai red curry paste"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 1/2 tablespoons maple syrup (or to taste)",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon tamari (or soy sauce (preferably low sodium))",
+"names": [
+"tamari )"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon rice vinegar",
+"names": [
+"rice vinegar"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon toasted sesame oil ((optional))",
+"names": [
+"toasted sesame oil )"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 large cloves garlic (minced)",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1 tablespoon minced or grated ginger",
+"names": [
+"minced",
+"grated ginger"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1/4 cup unsweetened coconut milk (or nondairy cashew milk (see notes))",
+"names": [
+"unsweetened coconut milk )"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 teaspoon cornstarch (dissolved in 1 tablespoon water)",
+"names": [
+"cornstarch"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+}
+],
+"t": 1796057203,
+"desc": "Easy Red Thai Curry with Tofu in a rich, fragrant sauce with warming Thai spices. Spoon over steaming rice. Just 9 ingredients.",
+"subs": [],
+"prep": {
+"flags": [
+"marinate"
+],
+"days": 4,
+"freeze": true
+},
+"blender": false,
+"temp": "hot",
+"cats": [
+"Asian",
+"Cholesterol Lowering Meals",
+"Curry",
+"Dinner",
+"High-Protein Vegan Meals",
+"Tofu"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/easy-soy-curl-vegetable-stir-fry/",
 "title": "Easy Soy Curl & Vegetable Stir-Fry",
 "steps": [
@@ -32498,7 +32395,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "A simple but delicious plant-based centrepiece, perfect for Thanksgiving or Christmas dinner. Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -51363,6 +51260,268 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/tempeh-lentil-stew-with-potatoes/",
+"title": "High-Protein Tempeh and Lentil Stew Recipe",
+"steps": [
+"Optional for better-tasting tempeh:  Simmer the block of tempeh for 3 minutes to remove the bitter flavor. Rinse with cold water until it is cool enough to handle.",
+"Tempeh: Use your hands to break up the tempeh into large crumbles. Heat 1 tablespoon oil or broth in a large skillet over medium-high heat. Sauté the tempeh for about 5 minutes, or until golden brown. Add 1 tablespoon tamari and cook for 1 minute more. Transfer the tempeh to a plate.",
+"Aromatics: Heat 1 tablespoon olive oil or vegetable broth in the skillet over medium-high heat. Cook the onion, celery, and carrots for about 5 minutes, or until the onion is translucent. Add a dash of salt. Add the garlic and cook for 1 minute more.",
+"Cook: Add the vegetable broth, potatoes, lentils, thyme, rosemary, and bay leaves. Cook for about 20 minutes, or until the potatoes are fork tender.",
+"Finish. Once the lentils and potatoes are tender, remove the rosemary and thyme sprigs and bay leaves. Stir in the diced tomatoes and their juices, the browned tempeh crumbles, the Worcestershire sauce, and the remaining 1 tablespoon tamari. Simmer for 5 minutes, then season with salt and black pepper to taste."
+],
+"servings": "3 3 people",
+"nut": {
+"kcal": 485.0,
+"protein": 32.0,
+"carbs": 80.0,
+"fat": 5.0,
+"fibre": 24.0,
+"iron": 8.0,
+"calcium": 219.0,
+"potassium": 1593.0,
+"vitA": 259.6,
+"vitC": 6.3,
+"sodium": 389.0,
+"satfat": 0.5,
+"sugar": 11.0
+},
+"nutEst": true,
+"nutCov": 0.64,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2021/04/Tempeh-Lentil-Stew-with-Potatoes.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 50,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "8 ounces tempeh",
+"names": [
+"tempeh"
+],
+"opt": false,
+"q": 8.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "2 tablespoons olive oil (or vegetable broth)",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 tablespoons tamari (or soy sauce)",
+"names": [
+"tamari"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 medium yellow onion (diced)",
+"names": [
+"yellow onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 ribs celery (sliced (about ¼ cup))",
+"names": [
+"ribs celery )"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 medium carrots (sliced into ½-inch coins (about 1 cup))",
+"names": [
+"carrots )"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "Dash of salt",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "dash",
+"c": null
+},
+{
+"text": "4 garlic cloves (minced)",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 4.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "3 cups vegetable broth",
+"names": [
+"vegetable broth"
+],
+"opt": false,
+"q": 3.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "3 Yukon Gold potatoes (peeled, chopped into ¾-inch pieces (optional–see notes))",
+"names": [
+"yukon gold potatoes )"
+],
+"opt": true,
+"q": 3.0,
+"u": "",
+"c": null
+},
+{
+"text": "½ cup dried lentils (green or brown)",
+"names": [
+"dried lentils"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "7 sprigs fresh thyme (or 1 teaspoon dried)",
+"names": [
+"sprigs fresh thyme"
+],
+"opt": false,
+"q": 7.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "2 sprigs fresh rosemary (or 1 1/2 teaspoons dried)",
+"names": [
+"sprigs fresh rosemary"
+],
+"opt": false,
+"q": 2.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "14 1/2 ounces diced tomatoes (canned, with juice (or fire-roasted canned tomatoes))",
+"names": [
+"diced tomatoes )"
+],
+"opt": false,
+"q": 14.5,
+"u": "oz",
+"c": null
+},
+{
+"text": "1 tablespoon Worcestershire sauce ((Annie&#39;s, The Wizard&#39;s))",
+"names": [
+"worcestershire sauce )"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Freshly ground black pepper to taste",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796057186,
+"desc": "This High-Protein Tempeh and Lentil Stew features golden tempeh crumbles, tender potatoes, and lentils in a rich, savory broth.",
+"subs": [
+{
+"for": "diced tomatoes",
+"use": [
+"fire-roasted canned diced tomatoes for even more flavor"
+]
+},
+{
+"for": "fresh thyme",
+"use": [
+"as needed"
+]
+},
+{
+"for": "rosemary",
+"use": [
+"as needed"
+]
+},
+{
+"for": "potato",
+"use": [
+"sweet potato",
+"cauliflower",
+"turnips instead"
+]
+},
+{
+"for": "tamari",
+"use": [
+"soy sauce instead as needed"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 4,
+"freeze": true
+},
+"blender": false,
+"temp": "hot",
+"cats": [
+"Cholesterol Lowering Meals",
+"Dinner",
+"High-Protein Vegan Meals",
+"Holiday",
+"Lentil",
+"Meat",
+"Soup & Stew",
+"Tempeh"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/high-protein-tofu-buddha-bowl/",
 "title": "High-Protein Tofu Buddha Bowl Recipe",
 "steps": [
@@ -52843,6 +53002,352 @@
 "Sandwich",
 "Side Dish",
 "Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/protein-vegan-lasagna/",
+"title": "High-Protein Vegan Lasagna Recipe",
+"steps": [
+"Prep the tofu and pan. Preheat the oven to 375°F and set out a deep 9 × 13-inch baking dish. If your tofu isn’t pre-pressed, drain and press it for 20 to 30 minutes, or press it overnight in the refrigerator. Pat the tofu for the Bolognese dry before cooking.",
+"Brown and season the tofu. Heat a wide nonstick skillet over medium heat. Add the olive oil or start with a dry skillet for the oil-free option. Crumble the tofu directly into the skillet and spread it out. Let it cook undisturbed for a few minutes at a time, stirring occasionally, until golden in spots. Stir in the garlic powder, chipotle powder, smoked paprika, cayenne, and nutritional yeast. Cook for about 3 minutes, stirring and adding a splash of vegetable broth or a little more olive oil if the tofu starts to stick.",
+"Simmer the Bolognese. Stir in about half a 23- to 24-ounce jar of marinara, one small 14.5- to 15-ounce can of crushed tomatoes, and the diced carrots and sliced mushrooms, if using. Simmer for about 10 minutes, until the sauce thickens slightly and the vegetables are just tender. If using chopped greens instead, add kale or spinach during the last 5 minutes. Season to taste with low-sodium tamari and, if the sauce tastes too acidic, add a touch of maple syrup or date sugar. Remove from the heat and stir in the chopped fresh basil.",
+"Make the vegan ricotta. Finely crumble the pressed extra-firm tofu into a large bowl. Stir in the roasted garlic hummus, nutritional yeast, garlic powder, and salt until creamy and spreadable, with small curds throughout. Taste and adjust the salt.",
+"Layer the lasagna. Spread about 1 1/2 cups plain marinara over the bottom of the baking dish. Set aside enough Bolognese to cover the top layer. Arrange 3 to 4 no-boil lasagna sheets in a single layer, breaking them to fit. Spread Bolognese over the noodles, then smooth a few spoonfuls of plain marinara over it. Use a small ice cream scoop to dollop about one-third of the ricotta over the sauce and spread it gently. Repeat for the second layer. For the third layer, add noodles, Bolognese, a few spoonfuls of plain marinara over it, and the remaining ricotta. Finish with a fourth layer of noodles and cover it completely with the reserved Bolognese and any remaining sauce, including the edges and corners.",
+"Bake covered. Tent the dish with foil and crimp it around the rim to trap steam. Bake for 15 minutes.",
+"Make the vegan cheese sauce. While the lasagna bakes, blend the soaked, drained cashews, silken tofu, soy milk, tapioca starch, nutritional yeast, lemon juice, white miso, garlic powder, and salt to taste until smooth. Pour into a small saucepan and stir constantly over medium-low heat until thick and glossy.",
+"Add the cheese sauce and finish baking. Remove the foil and spread the warm vegan cheese sauce over the top. Bake uncovered for about 20 minutes more. The lasagna is ready when the sauce bubbles around the edges and a thin knife slides easily through the noodles in the center. If the noodles are still firm, bake for another 5 minutes and check again.",
+"Rest and serve. Let the lasagna rest for 15 minutes before cutting it into eight slices. Top with chopped fresh basil, if desired."
+],
+"servings": "8 8 servings",
+"nut": {
+"kcal": 517.0,
+"protein": 30.0,
+"carbs": 66.0,
+"fat": 16.0,
+"fibre": 9.0,
+"iron": 5.0,
+"calcium": 132.0,
+"potassium": 918.0,
+"vitA": 32.7,
+"vitC": 12.6,
+"sodium": 460.0,
+"satfat": 2.0,
+"sugar": 11.0
+},
+"nutEst": true,
+"nutCov": 0.72,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/11/vegan-lasagna-feature.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 65,
+"tags": [
+"High-Protein",
+"Gluten-Free"
+],
+"ing": [
+{
+"text": "1 tablespoon olive oil (or vegetable broth, plus more as needed)",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "14 to 16 ounces super-firm tofu (or extra-firm tofu)",
+"names": [
+"to 16 ounces super-firm tofu"
+],
+"opt": false,
+"q": 16.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "½ teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon chipotle powder",
+"names": [
+"chipotle powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon smoked paprika",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon cayenne (or to taste)",
+"names": [
+"cayenne"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 tablespoons nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "24 ounces marinara sauce (preferably low sodium, one jar)",
+"names": [
+"marinara sauce"
+],
+"opt": false,
+"q": 24.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "1 14.5- to 15-ounce crushed tomatoes",
+"names": [
+"to 15-ounce crushed tomatoes"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 medium carrots (finely diced (optional))",
+"names": [
+"carrots )"
+],
+"opt": true,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "4 ounces mushrooms (thinly sliced (optional))",
+"names": [
+"mushrooms )"
+],
+"opt": true,
+"q": 4.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "¾ teaspoon low-sodium tamari (or to taste)",
+"names": [
+"low-sodium tamari"
+],
+"opt": false,
+"q": 0.75,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Maple syrup (or date syrup to taste (optional))",
+"names": [
+"maple syrup )"
+],
+"opt": true,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "10 to 12 large fresh basil leaves (chopped, plus more for serving)",
+"names": [
+"to 12 large fresh basil leaves"
+],
+"opt": false,
+"q": 12.0,
+"u": "",
+"c": null
+},
+{
+"text": "14 ounces extra-firm tofu (drained )",
+"names": [
+"extra-firm tofu"
+],
+"opt": false,
+"q": 14.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "5 ounces roasted garlic hummus (see notes)",
+"names": [
+"roasted garlic hummus"
+],
+"opt": false,
+"q": 5.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "¼ cup nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "½ teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "24 ounces marinara (preferably low-sodium, one jar)",
+"names": [
+"marinara"
+],
+"opt": false,
+"q": 24.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "12 to 16 vegan no-boil lasagna sheets (enough for four layers)",
+"names": [
+"to 16 vegan no-boil lasagna sheets"
+],
+"opt": false,
+"q": 16.0,
+"u": "",
+"c": null
+},
+{
+"text": "½ cup raw cashews",
+"names": [
+"raw cashews"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "7 ounces silken tofu",
+"names": [
+"silken tofu"
+],
+"opt": false,
+"q": 7.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "½ cup unsweetened nondairy milk",
+"names": [
+"unsweetened nondairy milk"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons tapioca starch",
+"names": [
+"tapioca starch"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 tablespoons nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon lemon juice",
+"names": [
+"lemon juice"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 teaspoons white miso",
+"names": [
+"white miso"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+}
+],
+"t": 1796057213,
+"desc": "Make high-protein vegan lasagna with meaty tofu marinara, creamy ricotta, and homemade cheese sauce. Use oven-ready noodles for easy layering.",
+"subs": [],
+"prep": {
+"flags": [
+"soak",
+"chill"
+],
+"days": 4,
+"freeze": true
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Cholesterol Lowering Meals",
+"Dinner",
+"High-Protein Vegan Meals",
+"Holiday",
+"Meat",
+"Pasta",
+"Thanksgiving",
+"Tofu"
 ]
 },
 {
@@ -56510,7 +57015,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "Roasted Red Cabbage with Garlic Miso Butter & Hazelnut Crumb Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -56882,7 +57387,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "Creamy broccoli pasta with smoky and sticky tofu Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -60028,6 +60533,155 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/herb-dressing/",
+"title": "Lemon Herb Dressing (Oil-Free) Recipe",
+"steps": [
+"Blend miso, lemon juice, date syrup, mustard, garlic, parsley, basil, and water until smooth. Add more water as needed.",
+"Season with more lemon juice and salt to taste."
+],
+"servings": "3 3 servings",
+"nut": {
+"kcal": 25.0,
+"protein": 1.0,
+"carbs": 5.0,
+"fat": 1.0,
+"fibre": 1.0,
+"iron": 1.0,
+"calcium": 24.0,
+"potassium": 100.0,
+"vitA": 10.8,
+"vitC": 4.0,
+"sodium": 167.0,
+"satfat": 0.1,
+"sugar": 2.0
+},
+"nutEst": true,
+"nutCov": 0.88,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/protein-barley-salad-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 10,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "1 tablespoon white miso (mellow miso or chickpea miso)",
+"names": [
+"white miso"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 tablespoons lemon juice (plus more to taste)",
+"names": [
+"lemon juice"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon date syrup (or maple syrup)",
+"names": [
+"date syrup"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon Dijon mustard",
+"names": [
+"dijon mustard"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 clove garlic",
+"names": [
+"clove garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1/2 cup fresh parsley (or cilantro)",
+"names": [
+"fresh parsley"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/4 cup fresh basil (or mint (4 large leaves))",
+"names": [
+"fresh basil )"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons water (plus more as needed)",
+"names": [
+"water"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Salt (or salt substitute to taste)",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796057196,
+"desc": "Lemon Herb Dressing (Oil-Free) blends fresh basil, parsley, zesty lemon, and savory miso for drizzling over salads and grain bowls.",
+"subs": [
+{
+"for": "lemon",
+"use": [
+"apple cider vinegar",
+"red wine vinegar instead"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 5,
+"freeze": true
+},
+"blender": true,
+"temp": "cold",
+"cats": [
+"Dressing",
+"Green Sauce",
+"Vegan Dips & Condiments"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/lemon-herb-tahini-recipe/",
 "title": "Lemon Herb Tahini Sauce",
 "steps": [
@@ -62920,6 +63574,147 @@
 "freeze": false
 },
 "blender": true,
+"temp": "either",
+"cats": [
+"Dressing",
+"Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/lower-calorie-thai-salad-dressing/",
+"title": "Lower-Calorie Thai Salad Dressing",
+"steps": [
+"Combine: In a large salad bowl, combine the powdered peanut butter, lime juice, rice vinegar, tamari, maple syrup, and sriracha, if using. Grate the ginger and garlic directly into the bowl with a Microplane.",
+"Add water: Whisk in the water until smooth. Add more water, 1 tablespoon at a time, until the dressing is creamy and runs off the whisk in a steady ribbon.",
+"Taste and adjust with more lime for tang, maple syrup for sweetness, tamari for saltiness, or sriracha for heat. Add your salad ingredients right on top and toss."
+],
+"servings": "4 4 servings",
+"nut": {
+"kcal": 74.0,
+"protein": 7.0,
+"carbs": 8.0,
+"fat": 2.0,
+"fibre": 1.0,
+"iron": 1.0,
+"calcium": 14.0,
+"potassium": 194.0,
+"vitA": 0.1,
+"vitC": 3.2,
+"sodium": 210.0,
+"satfat": 0.0,
+"sugar": 4.0
+},
+"nutEst": true,
+"nutCov": 0.88,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/11/thai-salad-dressing-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 5,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "½ cup powdered peanut butter (or ¼ cup creamy nut or seed butter (see note))",
+"names": [
+"powdered peanut butter )"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons fresh lime juice",
+"names": [
+"fresh lime juice"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon rice vinegar",
+"names": [
+"rice vinegar"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon reduced-sodium tamari (or soy sauce)",
+"names": [
+"reduced-sodium tamari"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 teaspoons maple syrup (date syrup, or agave)",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon sriracha (or to taste (optional))",
+"names": [
+"sriracha )"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon fresh ginger",
+"names": [
+"fresh ginger"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 clove garlic",
+"names": [
+"clove garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "⅓ cup water (plus more as needed)",
+"names": [
+"water"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+}
+],
+"t": 1796057207,
+"desc": "Whisk creamy, Lower-Calorie Thai Salad Dressing right in your bowl. Powdered peanut butter keeps it light. Add veggies on top and toss.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 3,
+"freeze": false
+},
+"blender": false,
 "temp": "either",
 "cats": [
 "Dressing",
@@ -66703,6 +67498,377 @@
 ]
 },
 {
+"url": "https://www.youtube.com/watch?v=RrKGB7UjOe8",
+"title": "My Mums Famous Casserole",
+"steps": [
+"Preheat the oven to 180°C fan (350°F).",
+"Pat the tofu dry and cut into 4 equal slabs. Using a small sieve, dust both sides with cornflour until lightly coated.",
+"Heat the organic rapeseed oil in a large ovenproof casserole dish over a medium-high heat. Add the tofu slabs and pan-fry until golden on both sides. Remove from the dish and set aside.",
+"Using the same pan, add the carrots and celery. Cook for around 5–7 minutes, allowing them to develop some colour and caramelisation.",
+"Add the onion and leek and cook for another 5 minutes until softened.",
+"Stir through the garlic and rosemary and cook for a further minute.",
+"Add the tomato purée and cook for 2 minutes, stirring well. Pour in the white wine and allow it to bubble for 2–3 minutes, scraping up anything stuck to the bottom of the pan.",
+"Sprinkle over the flour and stir well to coat the vegetables. Gradually pour in the vegetable stock, stirring as you go.",
+"Add the soy sauce, mustard, bay leaves, dried thyme, black pepper and potatoes. Bring to a gentle simmer.",
+"Cover the casserole with a lid and transfer to the oven. Cook for 20 minutes, or until the potatoes and carrots are nearly tender.",
+"While the stew cooks, combine the flour, vegetable suet, baking powder, nutritional yeast, salt, parsley and thyme in a mixing bowl.",
+"Gradually add the cold water, mixing until you have a soft, slightly tacky dough. You may not need all the water. Divide into 6–8 equal pieces and gently roll into balls, avoiding overworking or compacting the dough.",
+"Remove the casserole from the oven and take out the bay leaves. Slice the pan-fried tofu into thick strips or bite-sized pieces and gently stir back into the casserole.",
+"Arrange the dumplings on top of the stew, leaving a little space between each one as they will expand.",
+"Cover with a lid and return to the oven. Bake for 15 minutes, then remove the lid and bake for another 5–8 minutes until the dumplings are cooked through.",
+"Finish under the grill for a few minutes until the dumplings are lightly golden on top.",
+"Serve immediately with a little extra fresh parsley.",
+"Alternative wine options",
+"If you don't have dry white wine, you could use:",
+"Dry vermouth: A lovely alternative, with a slightly more aromatic flavour. Use the same quantity.",
+"Alcohol-free white wine: A good direct substitute, using the same quantity.",
+"Dry cider: Adds a gentle fruity acidity that works particularly well with the root vegetables and herbs.",
+"Vegetable stock with lemon juice: Replace the wine with 100ml vegetable stock and add 1–2 tsp lemon juice towards the end of cooking.",
+"Apple cider vinegar: Use 1-2  tsp vinegar mixed with 100ml vegetable stock for a little acidity.",
+"Grape juice: 100ml white grape juice + 1 tsp white wine vinegar or lemon juice.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 102,
+"protein": 3.1,
+"carbs": 14.8,
+"fat": 3.9,
+"fibre": 3.6,
+"iron": 1.4,
+"calcium": 65.7,
+"potassium": 355.5,
+"vitA": 411.8,
+"vitC": 10.6,
+"sodium": 609.4,
+"satfat": 0.5
+},
+"nutEst": true,
+"nutCov": 0.84,
+"image": "https://i3.ytimg.com/vi/RrKGB7UjOe8/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Soup & Stew",
+"Tofu"
+],
+"ing": [
+{
+"text": "Crispy Tofu",
+"names": [
+"crispy tofu"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "450g extra-firm tofu (16 oz)",
+"names": [
+"450g extra-firm tofu"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1-2 tbsp cornflour",
+"names": [
+"cornflour"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Vegetable Casserole",
+"names": [
+"vegetable casserole"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp organic rapeseed oil",
+"names": [
+"organic rapeseed oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "3 medium carrots, cut into chunky pieces (approx. 2 cups)",
+"names": [
+"carrots"
+],
+"opt": false,
+"q": 3.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 celery sticks, diced (approx. 1 cup)",
+"names": [
+"celery sticks"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 onion, diced (approx. 1 cup)",
+"names": [
+"onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 medium leek, washed and sliced (approx. 1½ cups)",
+"names": [
+"leek"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "3 garlic cloves, minced",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 3.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "2 tbsp tomato purée",
+"names": [
+"tomato purée"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp plain flour",
+"names": [
+"plain flour"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "150ml dry white wine (⅔ cup)",
+"names": [
+"150ml dry white wine"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "750ml vegetable stock (3 cups)",
+"names": [
+"750ml vegetable stock"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp soy sauce",
+"names": [
+"soy sauce"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp wholegrain or Dijon mustard",
+"names": [
+"wholegrain",
+"dijon mustard"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp dried thyme",
+"names": [
+"dried thyme"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tsp fresh rosemary, finely chopped (or ½ tsp dried rosemary)",
+"names": [
+"fresh rosemary"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "400g potatoes, peeled and cut into bite-sized pieces (approx. 2½ cups)",
+"names": [
+"400g potatoes"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Black pepper, to taste",
+"names": [
+"black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Herby Nutritional Yeast Dumplings",
+"names": [
+"herby nutritional yeast dumplings"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "150g plain flour (1¼ cups)",
+"names": [
+"150g plain flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "75g cold vegetable suet (⅓ cup)",
+"names": [
+"75g cold vegetable suet"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1½ tsp baking powder",
+"names": [
+"baking powder"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 tbsp nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ tsp salt",
+"names": [
+"salt"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tbsp fresh parsley, finely chopped",
+"names": [
+"fresh parsley"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tsp fresh thyme leaves",
+"names": [
+"fresh thyme leaves"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "90–110ml cold water (⅜–½ cup)",
+"names": [
+"90–110ml cold water"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796057214,
+"desc": "Comforting tofu and vegetable casserole with perfectly fluffy dumplings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
+},
+{
 "url": "https://cookingforpeanuts.com/natural-protein-smoothie/",
 "title": "Natural Protein Smoothie",
 "steps": [
@@ -67988,155 +69154,6 @@
 ]
 },
 {
-"url": "https://cookingforpeanuts.com/herb-dressing/",
-"title": "Oil-Free Herb Dressing Recipe",
-"steps": [
-"Blend miso, lemon juice, date syrup, mustard, garlic, parsley, basil, and water until smooth. Add more water as needed.",
-"Season with more lemon juice and salt to taste."
-],
-"servings": "3 3 servings",
-"nut": {
-"kcal": 25.0,
-"protein": 1.0,
-"carbs": 5.0,
-"fat": 1.0,
-"fibre": 1.0,
-"iron": 1.0,
-"calcium": 24.0,
-"potassium": 100.0,
-"vitA": 10.8,
-"vitC": 4.0,
-"sodium": 167.0,
-"satfat": 0.1,
-"sugar": 2.0
-},
-"nutEst": true,
-"nutCov": 0.88,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/protein-barley-salad-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 10,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "1 tablespoon white miso (mellow miso or chickpea miso)",
-"names": [
-"white miso"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "2 tablespoons lemon juice (plus more to taste)",
-"names": [
-"lemon juice"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 teaspoon date syrup (or maple syrup)",
-"names": [
-"date syrup"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 teaspoon Dijon mustard",
-"names": [
-"dijon mustard"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 clove garlic",
-"names": [
-"clove garlic"
-],
-"opt": false,
-"q": 1.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "1/2 cup fresh parsley (or cilantro)",
-"names": [
-"fresh parsley"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/4 cup fresh basil (or mint (4 large leaves))",
-"names": [
-"fresh basil )"
-],
-"opt": false,
-"q": 0.25,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 tablespoons water (plus more as needed)",
-"names": [
-"water"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "Salt (or salt substitute to taste)",
-"names": [
-"salt"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-}
-],
-"t": 1794233164,
-"desc": "Oil-free Herb Dressing is bursting with flavor from basil, parsley, and lemon, balanced by savory miso, and a hint of natural sweetness.",
-"subs": [
-{
-"for": "lemon",
-"use": [
-"apple cider vinegar",
-"red wine vinegar instead"
-]
-}
-],
-"prep": {
-"flags": [],
-"days": 5,
-"freeze": true
-},
-"blender": true,
-"temp": "cold",
-"cats": [
-"Dressing",
-"Green Sauce",
-"Vegan Dips & Condiments"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/creamy-quinoa-garbanzo-bean-salad/",
 "title": "Oil-Free Quinoa Garbanzo Bean Salad Recipe",
 "steps": [
@@ -68956,7 +69973,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "One broth recipe makes a warming noodles soup and a fragrant teriyaki tofu rice bowl. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {
@@ -77241,7 +78258,7 @@
 },
 {
 "url": "https://cookingforpeanuts.com/quinoa-spinach-wraps/",
-"title": "Quinoa Spinach Wrap Recipe",
+"title": "Quinoa Spinach Wraps Recipe",
 "steps": [
 "Soak the quinoa: Add the quinoa to a bowl and cover with water. Soak for at least 3 hours.",
 "Rinse and drain: After soaking, drain the quinoa using a fine mesh sieve. Rinse thoroughly, then drain well again.",
@@ -77352,8 +78369,8 @@
 "c": null
 }
 ],
-"t": 1794233134,
-"desc": "Gluten-Free Quinoa Spinach Wraps (Tortillas) are packed with plant protein, fiber, and antioxidants—no cardboard flavor here. Created by a Registered…",
+"t": 1796057205,
+"desc": "Quinoa Spinach Wraps are soft, flexible, and gluten-free. Fill these homemade wraps with creamy hummus, crispy tofu, or crunchy veggies.",
 "subs": [
 {
 "for": "greens",
@@ -78372,181 +79389,6 @@
 "Healthy Vegan Treats",
 "High-Protein Vegan Meals",
 "Lentil"
-]
-},
-{
-"url": "https://cookingforpeanuts.com/easy-thai-red-curry-with-tofu/",
-"title": "Red Thai Curry with Tofu Recipe",
-"steps": [
-"Cut the tofu into the desired shape.",
-"Make the marinade: Mix the Thai Red Curry paste, maple syrup, tamari, rice vinegar, toasted sesame oil, garlic, and ginger in a large bowl.",
-"Transfer the cut tofu to the bowl and toss to coat. Place the tofu in an airtight container and pour the remaining sauce onto the tofu.",
-"Marinate for at least 15 minutes, or up to 4 days in the refrigerator. Or freeze for up to 3 months, and thaw in the refrigerator before using.",
-"To pan fry the tofu: Heat a drizzle of oil in a large non-stick skillet over medium-high heat. Cook the tofu for about 4 minutes on each side, or until golden brown. Flip the tofu pieces every 2 minutes until brown and crispy. Then add reserved marinade to the skillet. Add the unsweetened nondairy or canned coconut milk, and the cornstarch slurry to the saucepan for a creamier sauce. Cook for about 2 minutes more, or until warmed through.",
-"To bake the marinated tofu: Set the oven temperature to 425ºF. Cook the tofu for 15 minutes, flipping the pieces over after 10 minutes. Remove once the tofu is the desired crispiness and color.To air fry the marinated tofu: Set the air fryer temperature to 400ºF. Cook the tofu for 10 minutes, shaking the basket after 5 minutes. Remove once the tofu is the desired crispiness and color.For grilling: cook until the desired crispiness and color.Heat the sauce in a medium skillet over medium-low heat. Add unsweetened nondairy or canned coconut milk, and the cornstarch slurry to the saucepan for a creamier sauce."
-],
-"servings": "3 3 people",
-"nut": {
-"kcal": 285.0,
-"protein": 25.0,
-"carbs": 13.0,
-"fat": 14.0,
-"fibre": 4.0,
-"iron": 2.0,
-"calcium": 156.0,
-"potassium": 240.0,
-"vitA": 0.0,
-"vitC": 0.5,
-"sodium": 218.0,
-"satfat": 3.0,
-"sugar": 7.0
-},
-"nutEst": true,
-"nutCov": 0.75,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2023/05/Thai-red-curry-tofu-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 30,
-"tags": [
-"High-Protein",
-"Gluten-Free"
-],
-"ing": [
-{
-"text": "1 (14 to 16-ounce) block extra firm tofu (pressed and drained, or super firm tofu)",
-"names": [
-"block extra firm tofu"
-],
-"opt": false,
-"q": 1.0,
-"u": "block",
-"c": null
-},
-{
-"text": "2 tablespoons Thai Red Curry paste (or Gochujang paste)",
-"names": [
-"thai red curry paste"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 1/2 tablespoons maple syrup (or to taste)",
-"names": [
-"maple syrup"
-],
-"opt": false,
-"q": 1.5,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 tablespoon tamari (or soy sauce (preferably low sodium))",
-"names": [
-"tamari )"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 tablespoon rice vinegar",
-"names": [
-"rice vinegar"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 teaspoon toasted sesame oil ((optional))",
-"names": [
-"toasted sesame oil )"
-],
-"opt": true,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "2 large cloves garlic (minced)",
-"names": [
-"cloves garlic"
-],
-"opt": false,
-"q": 2.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "1 tablespoon minced or grated ginger",
-"names": [
-"minced",
-"grated ginger"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1/4 cup unsweetened nondairy milk (or coconut milk (optional for reheating), plus more to taste )",
-"names": [
-"unsweetened nondairy milk"
-],
-"opt": true,
-"q": 0.25,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 teaspoon cornstarch (dissolved in 1 tablespoon water)",
-"names": [
-"cornstarch"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-}
-],
-"t": 1794234422,
-"desc": "Easy Red Thai Curry with Tofu is made with 9 budget and pantry-friendly ingredients. Healthy, flavorful, and perfect for meal-prep. A kid-approved…",
-"subs": [
-{
-"for": "thai red curry paste",
-"use": [
-"gochujang paste instead to change things up"
-]
-},
-{
-"for": "tamari",
-"use": [
-"gluten-free tamari for a gluten-free marinade recipe",
-"soy sauce as needed"
-]
-}
-],
-"prep": {
-"flags": [
-"marinate"
-],
-"days": null,
-"freeze": false
-},
-"blender": false,
-"temp": "hot",
-"cats": [
-"Asian",
-"Cholesterol Lowering Meals",
-"Curry",
-"Dinner",
-"High-Protein Vegan Meals",
-"Tofu"
 ]
 },
 {
@@ -88678,269 +89520,8 @@
 ]
 },
 {
-"url": "https://cookingforpeanuts.com/tempeh-lentil-stew-with-potatoes/",
-"title": "Tempeh Vegan Protein Stew",
-"steps": [
-"Optional for better-tasting tempeh:  Simmer the block of tempeh for 3 minutes to remove the bitter flavor. Rinse with cold water until it is cool enough to handle.",
-"Tempeh: Use your hands to break up the tempeh into large crumbles. Heat 1 tablespoon oil or broth in a large skillet over medium-high heat. Sauté the tempeh for about 5 minutes, or until golden brown. Add 1 tablespoon tamari and cook for 1 minute more. Transfer the tempeh to a plate.",
-"Aromatics: Heat 1 tablespoon olive oil or vegetable broth in the skillet over medium-high heat. Cook the onion, celery, and carrots for about 5 minutes, or until the onion is translucent. Add a dash of salt. Add the garlic and cook for 1 minute more.",
-"Cook: Add the vegetable broth, potatoes, lentils, thyme, rosemary, bay leaves, and diced tomatoes. Cook for about 20 minutes, or until the potatoes are fork tender. Remove the rosemary and thyme sprigs and bay leaves. Stir in the tempeh crumbles, Worcestershire sauce, and remaining 1 tablespoon tamari. Season with salt and black pepper."
-],
-"servings": "3 3 people",
-"nut": {
-"kcal": 485.0,
-"protein": 32.0,
-"carbs": 80.0,
-"fat": 5.0,
-"fibre": 24.0,
-"iron": 8.0,
-"calcium": 219.0,
-"potassium": 1593.0,
-"vitA": 259.6,
-"vitC": 6.3,
-"sodium": 535.0,
-"satfat": 0.5,
-"sugar": 11.0
-},
-"nutEst": true,
-"nutCov": 0.64,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2021/04/Tempeh-Lentil-Stew-with-Potatoes.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 50,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "8 ounces tempeh",
-"names": [
-"tempeh"
-],
-"opt": false,
-"q": 8.0,
-"u": "oz",
-"c": null
-},
-{
-"text": "2 tablespoons olive oil (or vegetable broth)",
-"names": [
-"olive oil"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "2 tablespoons tamari (or soy sauce)",
-"names": [
-"tamari"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 medium yellow onion (diced)",
-"names": [
-"yellow onion"
-],
-"opt": false,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "2 ribs celery (sliced (about ¼ cup))",
-"names": [
-"ribs celery )"
-],
-"opt": false,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "2 medium carrots (sliced into ½-inch coins (about 1 cup))",
-"names": [
-"carrots )"
-],
-"opt": false,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "Dash of salt",
-"names": [
-"salt"
-],
-"opt": false,
-"q": null,
-"u": "dash",
-"c": null
-},
-{
-"text": "4 garlic cloves (minced)",
-"names": [
-"garlic cloves"
-],
-"opt": false,
-"q": 4.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "3 cups vegetable broth",
-"names": [
-"vegetable broth"
-],
-"opt": false,
-"q": 3.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "3 Yukon Gold potatoes (peeled, chopped into ¾-inch pieces (optional–see notes))",
-"names": [
-"yukon gold potatoes )"
-],
-"opt": true,
-"q": 3.0,
-"u": "",
-"c": null
-},
-{
-"text": "½ cup dried lentils (green or brown)",
-"names": [
-"dried lentils"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "7 sprigs fresh thyme (or 1 teaspoon dried)",
-"names": [
-"sprigs fresh thyme"
-],
-"opt": false,
-"q": 7.0,
-"u": "sprig",
-"c": null
-},
-{
-"text": "2 sprigs fresh rosemary (or 1 1/2 teaspoons dried)",
-"names": [
-"sprigs fresh rosemary"
-],
-"opt": false,
-"q": 2.0,
-"u": "sprig",
-"c": null
-},
-{
-"text": "2 bay leaves",
-"names": [
-"bay leaves"
-],
-"opt": false,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "14 1/2 ounces diced tomatoes (canned, with juice (or fire-roasted canned tomatoes))",
-"names": [
-"diced tomatoes )"
-],
-"opt": false,
-"q": 14.5,
-"u": "oz",
-"c": null
-},
-{
-"text": "1 tablespoon Worcestershire sauce ((Annie&#39;s, The Wizard&#39;s))",
-"names": [
-"worcestershire sauce )"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "Freshly ground black pepper to taste",
-"names": [
-"freshly ground black pepper"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-}
-],
-"t": 1794232794,
-"desc": "If you think you don’t like tempeh, this Vegan Tempeh Protein Stew will change your mind. As a trained vegan chef, I can confidently say this is…",
-"subs": [
-{
-"for": "diced tomatoes",
-"use": [
-"fire-roasted canned diced tomatoes for even more flavor"
-]
-},
-{
-"for": "fresh thyme",
-"use": [
-"as needed"
-]
-},
-{
-"for": "rosemary",
-"use": [
-"as needed"
-]
-},
-{
-"for": "potato",
-"use": [
-"sweet potato",
-"cauliflower",
-"turnips instead"
-]
-},
-{
-"for": "tamari",
-"use": [
-"soy sauce instead as needed"
-]
-}
-],
-"prep": {
-"flags": [],
-"days": null,
-"freeze": false
-},
-"blender": false,
-"temp": "hot",
-"cats": [
-"Cholesterol Lowering Meals",
-"Dinner",
-"High-Protein Vegan Meals",
-"Holiday",
-"Lentil",
-"Meat",
-"Soup & Stew",
-"Tempeh"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/thai-crunch-salad/",
-"title": "Thai Crunch Salad",
+"title": "Thai Crunch Salad with Noodles Recipe",
 "steps": [
 "Preheat the oven or air fryer to 400ºF.",
 "Cook edamame (optional): Transfer the edamame to a sieve and run them under warm water to thaw. Place them on a clean dish towel or paper towel and pat dry. Transfer to a large rimmed baking sheet. Drizzle with oil, and sprinkle with garlic powder, and salt to taste. Bake for about 20 minutes, or until crispy, tossing them halfway. Or air fry for 10 minutes, or until crispy.",
@@ -88972,7 +89553,7 @@
 "minutes": 25,
 "tags": [
 "High-Protein",
-"Gluten-Free"
+"Oil-Free"
 ],
 "ing": [
 {
@@ -89168,8 +89749,8 @@
 "c": null
 }
 ],
-"t": 1794232332,
-"desc": "Healthy Thai Crunch Salad with naturally sweetened peanut sauce, and crispy air-fryer edamame. Easy, protein-packed, vegan, and gluten-free.",
+"t": 1796057198,
+"desc": "Thai Crunch Salad with Noodles, crispy edamame, and crunchy cabbage tossed in a creamy Thai peanut dressing. Ready in 25 minutes.",
 "subs": [
 {
 "for": "noodles",
@@ -89207,7 +89788,7 @@
 "flags": [
 "soak"
 ],
-"days": null,
+"days": 4,
 "freeze": false
 },
 "blender": true,
@@ -89389,6 +89970,299 @@
 "cats": [
 "Dressing",
 "Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/thai-salad/",
+"title": "Thai Salad Recipe",
+"steps": [
+"Prepare the edamame. If your package requires cooking, cook as directed, then drain and cool. If it’s fully cooked and ready to eat, thaw if frozen and drain.",
+"Make the dressing. In a large salad bowl, combine the powdered peanut butter (or nut or seed butter), lime juice, rice vinegar, soy sauce, maple syrup, and sriracha, if using. Use a Microplane to grate the ginger and garlic directly into the bowl. Add the water (see notes if using nut or seed butter) and whisk well. Add more water 1 tablespoon at a time as needed. Aim for creamy and pourable. It should run off the whisk in a steady ribbon and be thin enough to coat the shredded cabbage evenly.Taste and adjust with more lime juice for tang, maple syrup for sweetness, soy sauce for saltiness, or sriracha for heat.",
+"Add the vegetables and edamame. Add the green and purple cabbage, carrot, bell pepper, cucumber, and edamame. You can shred the cabbage and grate the carrot directly into the bowl with a box grater. Toss thoroughly until everything is coated.",
+"Finish and serve. Top with scallions, cilantro, mint, and a squeeze of lime. Add crispy grated tofu, if using."
+],
+"servings": "2 2 servings",
+"nut": {
+"kcal": 324.0,
+"protein": 25.0,
+"carbs": 43.0,
+"fat": 8.0,
+"fibre": 13.0,
+"iron": 5.0,
+"calcium": 178.0,
+"potassium": 1381.0,
+"vitA": 193.3,
+"vitC": 72.9,
+"sodium": 395.0,
+"satfat": 1.0,
+"sugar": 20.0
+},
+"nutEst": true,
+"nutCov": 0.94,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/11/thai-salad-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 20,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "½ cup powdered peanut butter (or 1/4 cup nut or seed butter (see notes))",
+"names": [
+"powdered peanut butter )"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons fresh lime juice",
+"names": [
+"fresh lime juice"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon rice vinegar",
+"names": [
+"rice vinegar"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon reduced-sodium tamari (or reduced-sodium soy sauce)",
+"names": [
+"reduced-sodium tamari"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 teaspoons maple syrup (or date syrup, or agave)",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon Sriracha (or to taste (optional))",
+"names": [
+"sriracha )"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 teaspoon fresh ginger (see notes)",
+"names": [
+"fresh ginger"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 clove garlic (see notes)",
+"names": [
+"clove garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "⅓ cup water (plus more as needed)",
+"names": [
+"water"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 cups shredded green cabbage (about 1/4 head (see notes))",
+"names": [
+"shredded green cabbage )"
+],
+"opt": false,
+"q": 2.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 cup shredded purple cabbage (about 1/4 small head (see notes))",
+"names": [
+"shredded purple cabbage )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 red bell pepper (thinly sliced)",
+"names": [
+"red bell pepper"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 small cucumber (diced)",
+"names": [
+"cucumber"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 large carrot (grated (see notes))",
+"names": [
+"carrot )"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 cup shelled edamame (prepared according to package directions (see notes))",
+"names": [
+"shelled edamame )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "3 scallions (thinly sliced)",
+"names": [
+"scallions"
+],
+"opt": false,
+"q": 3.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 tablespoons chopped fresh cilantro (or to taste)",
+"names": [
+"chopped fresh cilantro"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 tablespoons chopped fresh mint (or to taste)",
+"names": [
+"chopped fresh mint"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Lime wedges (optional for serving)",
+"names": [
+"lime wedges"
+],
+"opt": true,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796057211,
+"desc": "Fresh Thai Salad is high in protein and coats crisp cabbage and carrot ribbons in a low-calorie creamy peanut dressing you whisk right in the bowl.…",
+"subs": [
+{
+"for": "edamame",
+"use": [
+"drained",
+"rinsed"
+]
+},
+{
+"for": "green and purple cabbage",
+"use": [
+"bagged cabbage-",
+"-carrot slaw mix"
+]
+},
+{
+"for": "tamari",
+"use": [
+"in reduced-sodium soy sauce"
+]
+},
+{
+"for": "cilantro and mint",
+"use": [
+"with for thai basil",
+"flat-leaf parsley",
+"mix of both"
+]
+},
+{
+"for": "regular peanut butter",
+"use": [
+"¼ cup creamy peanut butter"
+]
+},
+{
+"for": "peanut-free",
+"use": [
+"¼ cup creamy sunflower seed butter",
+"thin with water as needed"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 2,
+"freeze": false
+},
+"blender": false,
+"temp": "either",
+"cats": [
+"Asian",
+"Bean",
+"Cabbage",
+"Cholesterol Lowering Meals",
+"Cruciferous",
+"Dinner",
+"Easy Vegan Recipes for Protein",
+"High-Protein Vegan Meals",
+"Salad",
+"Side Dish",
+"Tofu"
 ]
 },
 {
@@ -90127,7 +91001,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "The perfet soup to enjoy as we move into Autumn. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -90377,7 +91251,7 @@
 },
 {
 "url": "https://cookingforpeanuts.com/the-easiest-thai-red-curry-noodles/",
-"title": "The Easiest Thai Red Curry Noodles",
+"title": "The Easiest Thai Red Curry Noodles Recipe",
 "steps": [
 "Cook the noodles as per packet directions. Drain and set aside.",
 "Make the Curry: Meanwhile, in a medium saucepan, add the coconut milk, vegetable broth, peanut butter, Thai red curry paste, maple syrup, fresh lime juice, ginger, and garlic.",
@@ -90386,21 +91260,21 @@
 "Mix in the noodles and continue cooking until warmed through.",
 "Garnish with chopped peanuts, and scallions. Serve immediately."
 ],
-"servings": "4 4 people",
+"servings": "5 5 people",
 "nut": {
-"kcal": 743.0,
-"protein": 10.0,
-"carbs": 108.0,
-"fat": 31.0,
-"fibre": 5.0,
-"iron": 3.0,
-"calcium": 66.0,
-"potassium": 402.0,
+"kcal": 482.0,
+"protein": 6.0,
+"carbs": 84.0,
+"fat": 12.0,
+"fibre": 4.0,
+"iron": 1.0,
+"calcium": 65.0,
+"potassium": 131.0,
 "vitA": 0.0,
 "vitC": 4.8,
-"sodium": 225.0,
-"satfat": 23.0,
-"sugar": 8.0
+"sodium": 234.0,
+"satfat": 6.0,
+"sugar": 4.0
 },
 "nutEst": true,
 "nutCov": 0.89,
@@ -90409,8 +91283,7 @@
 "author": "Nisha Melvani, RDN",
 "minutes": 20,
 "tags": [
-"High-Protein",
-"Gluten-Free"
+"High-Protein"
 ],
 "ing": [
 {
@@ -90534,12 +91407,12 @@
 "c": null
 }
 ],
-"t": 1794233488,
-"desc": "The Easiest Thai Red Curry Noodles recipe that's ready in less than 15 minutes. Basic ingredients are transformed into a very flavorful meal.",
+"t": 1796057200,
+"desc": "The Easiest Thai Red Curry Noodles in a rich, fragrant coconut peanut sauce. A steaming bowl of slurp-worthy comfort in 20 minutes.",
 "subs": [],
 "prep": {
 "flags": [],
-"days": null,
+"days": 3,
 "freeze": false
 },
 "blender": false,
@@ -90691,7 +91564,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "Garlic and lemon sautéed greens, mega green pesto and a fragrant cabbage noodle broth. Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -91503,6 +92376,288 @@
 "Easy Vegan Recipes for Protein",
 "Tofu Basics",
 "Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/creamy-cucumber-tofu-salad/",
+"title": "Tofu Cucumber Salad (High-Protein) Recipe",
+"steps": [
+"Prepare the Tofu: Preheat the air fryer to 375°F or the oven to 400°F before preparing the tofu.Tear it into bite‑sized chunks with your hands or cut it into 1-inch cubes.Whisk the low‑sodium tamari, lime juice, smoked paprika, garlic powder, and hot sauce. Toss the tofu in the marinade. Optional: add a drizzle of olive oil.",
+"Cook the Tofu:Air fry at 375°F for 12 to 15 minutes, shaking halfway, until lightly crisp. Or bake at 400°F for 20 to 25 minutes on a parchment‑lined or ceramic baking dish, flipping once.",
+"Cook the quinoa according to the directions on the packet if using dry.",
+"Mix the marinade: Make the dressing by whisking together Greek‑style yogurt, flaxseed meal, tamari, lime juice, date syrup, and hot sauce if desired. Adjust lime juice and sweetener to taste. Add water as needed to thin, or more flaxseed if the dressing is too thin.",
+"Combine the cooked tofu, quinoa, edamame, cucumber, carrot, red and green onions, and sesame seeds in a large bowl. Mix with the dressing. Or top with tofu just before serving if you want it to stay crisp."
+],
+"servings": "5 5 servings",
+"nut": {
+"kcal": 333.0,
+"protein": 28.0,
+"carbs": 28.0,
+"fat": 12.0,
+"fibre": 8.0,
+"iron": 4.0,
+"calcium": 162.0,
+"potassium": 745.0,
+"vitA": 25.3,
+"vitC": 11.8,
+"sodium": 432.0,
+"satfat": 2.0,
+"sugar": 6.0
+},
+"nutEst": true,
+"nutCov": 0.8,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/high-protein-tofu-salad-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 35,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "16 ounces super firm tofu (or pressed extra firm tofu)",
+"names": [
+"super firm tofu"
+],
+"opt": false,
+"q": 16.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "1 1/2 tablespoon tamari (or soy sauce, or coconut aminos (preferably low sodium))",
+"names": [
+"tamari )"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 1/2 tablespoons lime juice (or rice vinegar)",
+"names": [
+"lime juice"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "3/4 teaspoon smoked paprika (or )",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 0.75,
+"u": "tsp",
+"c": null
+},
+{
+"text": "3/4 teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.75,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 1/2 teaspoons tabasco (or hot sauce)",
+"names": [
+"tabasco"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 cup unsweetened Greek-style yogurt (or yogurt (see notes))",
+"names": [
+"unsweetened greek-style yogurt )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 teaspoon flaxseed meal (or tahini (optional))",
+"names": [
+"flaxseed meal )"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 1/2 tablespoons tamari (or soy sauce, or coconut aminos (preferably low sodium))",
+"names": [
+"tamari )"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon lime juice (or rice vinegar (plus more to taste))",
+"names": [
+"lime juice )"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon date syrup (or maple syrup (or to taste))",
+"names": [
+"date syrup )"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon Tabasco (or hot sauce (plus more to taste))",
+"names": [
+"tabasco )"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 cup cooked quinoa ((about 1/3 cup dry))",
+"names": [
+"cooked quinoa )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 cups shelled frozen edamame (thawed in a sieve under running water)",
+"names": [
+"shelled frozen edamame"
+],
+"opt": false,
+"q": 2.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 large English cucumber (thinly sliced)",
+"names": [
+"english cucumber"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 medium carrot (grated (about 1 cup-optional))",
+"names": [
+"carrot )"
+],
+"opt": true,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 small red onion (quartered and thinly sliced (optional))",
+"names": [
+"red onion )"
+],
+"opt": true,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 large green onions (thinly sliced )",
+"names": [
+"green onions"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 tablespoon sesame seeds ((optional))",
+"names": [
+"sesame seeds )"
+],
+"opt": true,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1796057194,
+"desc": "Tofu Cucumber Salad (High-Protein) with smoky, crispy tofu, crunchy cucumbers, quinoa, and edamame in a creamy, zesty lime dressing.",
+"subs": [
+{
+"for": "red quinoa",
+"use": [
+"white quinoa",
+"substitute with wheat berries",
+"barley",
+"farro",
+"bulgur",
+"millet",
+"rice"
+]
+},
+{
+"for": "edamame",
+"use": [
+"for white beans",
+"chickpeas",
+"mix"
+]
+},
+{
+"for": "sweetener",
+"use": [
+"date syrup",
+"maple syrup",
+"agave"
+]
+},
+{
+"for": "lime juice",
+"use": [
+"for lemon juice",
+"rice vinegar"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 3,
+"freeze": false
+},
+"blender": false,
+"temp": "either",
+"cats": [
+"High-Protein Vegan Meals",
+"Quinoa",
+"Quinoa Salad",
+"Salad",
+"Tofu"
 ]
 },
 {
@@ -109974,7 +111129,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "With one base recipe you can create 3 delicious meals. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -110239,7 +111394,7 @@
 "c": null
 }
 ],
-"t": 1795449098,
+"t": 1796057214,
 "desc": "I've worked as a chef for 10 years and this is why I started eating plant-based. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {

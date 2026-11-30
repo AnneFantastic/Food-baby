@@ -1,13 +1,13 @@
-2026-11-23 15:51 UTC
+2026-11-30 16:46 UTC
 Cooking for Peanuts:
   categories page: 36 categories
-  category pages listed 553 links
-  sitemap https://cookingforpeanuts.com/sitemap_index.xml: 561 URLs
-  561 pages, 11 to check
-  added/updated 11 recipes; 0 pages were not recipes; 0 errors
+  category pages listed 556 links
+  sitemap https://cookingforpeanuts.com/sitemap_index.xml: 564 URLs
+  564 pages, 14 to check
+  added/updated 14 recipes; 0 pages were not recipes; 0 errors
 Earthy Goodness Kitchen:
   No YOUTUBE_API_KEY set, so only the 15 newest videos can be read (see the setup steps for all of them)
   YouTube feed: 15 videos
   12 videos had a recipe in the description; 3 had none (e.g. Why I Always Keep Roast Squash In My Fridge, Creamy Leek and Tofu Pie - The Only Recipe You Need This Fall, Why I Always Keep Cooked Lentils In My Fridge)
-Total recipes saved: 556
-Estimated nutrition for 547 recipes (average ingredient coverage 79%); nutrition found for 555 recipes; iron for 550; times for 538
+Total recipes saved: 560
+Estimated nutrition for 551 recipes (average ingredient coverage 79%); nutrition found for 559 recipes; iron for 554; times for 541
