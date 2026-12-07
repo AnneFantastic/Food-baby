@@ -137,7 +137,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "Beans and greens is the perfect easy lunch or dinner that can be easily elevated with simple ingredients. Click/press on *more* for the recipes. Join…",
 "subs": [],
 "prep": {
@@ -879,7 +879,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "These are my 5 go-to seasoning mixes for delicious plant-based cooking. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
 "subs": [],
 "prep": {
@@ -8078,6 +8078,161 @@
 "Dressing",
 "Vegan Dips & Condiments"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=WowN5vO7jeg",
+"title": "Better Than Honey Glazed Carrots | Day 2 of The 12 Days of Christmas Cooking",
+"steps": [
+"Preheat the oven to 200°C fan (220°C conventional).",
+"Peel the carrots and trim the ends. Cut into bite size pieces on bias.",
+"Cut larger carrots in half lengthways then cut into pieces.",
+"Toss the carrots with olive oil, chopped rosemary, salt and black pepper.",
+"Arrange on a large roasting tray and roast for 25-30 minutes or until starting to caramelise and become tender.",
+"Mix the orange juice and maple syrup together. Pour over the carrots, toss well and return to the oven for another 10-15  minutes, turning occasionally, until tender and beautifully caramelised.",
+"Finish with flaky sea salt.",
+"Air Fryer: Cook at 190°C for 15–20 minutes, turning halfway through. Mix the orange juice and maple syrup, pour over the carrots and air fry for a further 5–8 minutes until tender, caramelised and glazed. Cook in batches if needed to avoid overcrowding.",
+"Mustard,  Roasted Garlic and Thyme Roasted Carrots",
+"Prep Time: 10 minutes",
+"Cook Time: 35–40 minutes",
+"Servings: 4–6",
+"Ingredients",
+"Carrots",
+"g carrots (about 1¾ lb)",
+"ml olive oil (2 tbsp)",
+"A few sprigs of fresh thyme",
+"Salt and freshly ground black pepper",
+"Maple, Mustard & Garlic Dressing",
+"whole bulb of garlic",
+"ml maple syrup (1-2 tsp)",
+"g wholegrain mustard (1 tbsp)",
+"ml apple cider vinegar (1 tbsp)",
+"ml olive oil (1 tbsp)",
+"Pinch of salt",
+"Method",
+"Preheat the oven to 200°C fan (220°C conventional).",
+"Peel the carrots and trim the ends. Cut into bite size pieces on bias. Cut larger carrots in half lengthways then cut into pieces.",
+"Toss the carrots with olive oil, fresh thyme, salt and black pepper.",
+"Cut the garlic bulb in half horizontally, exposing the cloves. Arrange the carrots on a large roasting tray and nestle the garlic halves amongst them, cut-side down.",
+"Roast for 20-25 minutes, then turn the garlic halves cut-side up and turn the carrots. Return to the oven for another 15–20 minutes until the carrots are tender and caramelised and the garlic is soft.",
+"Remove the garlic and squeeze the roasted cloves into a small bowl. - Mash into a paste, then mix with the maple syrup, wholegrain mustard, apple cider vinegar, olive oil and a pinch of salt.",
+"Toss the carrots through the dressing  and optionally return to the oven for a further 5 minutes.",
+"Air Fryer: Cook at 190°C for approximately 18–25 minutes, turning halfway through. Roast the garlic separately, wrapped in foil, at 180°C for approximately 25–30 minutes. Toss the carrots through the dressing  and optionally return to the air-fryer  for a further 3-5 minutes.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {},
+"nutEst": false,
+"nutCov": 0,
+"image": "https://i4.ytimg.com/vi/WowN5vO7jeg/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Sides"
+],
+"ing": [
+{
+"text": "Carrots",
+"names": [
+"carrots"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "800g carrots (about 1¾ lb)",
+"names": [
+"800g carrots"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "30ml olive oil (2 tbsp)",
+"names": [
+"30ml olive oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "3–4 sprigs fresh rosemary, finely chopped (1 tsp dried rosemary)",
+"names": [
+"sprigs fresh rosemary"
+],
+"opt": false,
+"q": 4.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "Salt and freshly ground black pepper",
+"names": [
+"salt and freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Maple & Orange Glaze",
+"names": [
+"maple & orange glaze"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "60ml fresh orange juice (¼ cup)",
+"names": [
+"60ml fresh orange juice"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "30ml maple syrup (2 tbsp)",
+"names": [
+"30ml maple syrup"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Zest of 1 orange",
+"names": [
+"zest of 1 orange"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Maple, orange and rosemary roasted carrots or mustard, roasted garlic and thyme carrots Click/press on *more* for the recipes. Join the Earthy…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "hot"
 },
 {
 "url": "https://cookingforpeanuts.com/black-bean-brownies/",
@@ -17547,6 +17702,209 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/chocolate-oatmeal-cholesterol/",
+"title": "Chocolate Oatmeal for Lowering Cholesterol Recipe",
+"steps": [
+"Make the blueberry-prune sauce. Warm the blueberries and water in a small saucepan over medium heat for 3 to 5 minutes, until the berries start to burst. Crush a few with the back of a spoon. Take the pan off the heat and stir in the lemon juice and chopped prunes.",
+"Make the cocoa paste. In your serving bowl, stir the cocoa powder with 2 tablespoons of warm milk until it forms a thick, smooth paste.",
+"Mix the chocolate oats. Stir the warm oat groats, yogurt, flaxseed, amla, barley beta-glucan, barberries, and wheat germ, if using, into the cocoa paste. Add the remaining milk as needed until creamy and spoonable.",
+"Add the toppings. Spoon the blueberry-prune sauce and its juices over the chocolate oats. Scatter the chopped walnuts and pumpkin seeds on top."
+],
+"servings": "1 1 serving",
+"nut": {
+"kcal": 594.0,
+"protein": 30.0,
+"carbs": 68.0,
+"fat": 27.0,
+"fibre": 16.0,
+"iron": 7.0,
+"calcium": 152.0,
+"potassium": 839.0,
+"vitA": 6.2,
+"vitC": 2.4,
+"sodium": 143.0,
+"satfat": 3.0,
+"sugar": 20.0
+},
+"nutEst": true,
+"nutCov": 0.73,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/chocolate-oatmeal-cholesterol-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 15,
+"tags": [
+"High-Protein",
+"Gluten-Free"
+],
+"ing": [
+{
+"text": "½ cup cooked oat groats (or steel cut oats, warmed)",
+"names": [
+"cooked oat groats"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 to 3 tablespoons unsweetened nondairy milk (warmed)",
+"names": [
+"to 3 tablespoons unsweetened nondairy milk"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon unsweetened cocoa powder",
+"names": [
+"unsweetened cocoa powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ cup unsweetened Greek-style yogurt",
+"names": [
+"unsweetened greek-style yogurt"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 tablespoon ground flaxseed",
+"names": [
+"ground flaxseed"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ teaspoon amla powder (optional)",
+"names": [
+"amla powder"
+],
+"opt": true,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 scoops barley beta-glucan powder (optional)",
+"names": [
+"scoops barley beta-glucan powder"
+],
+"opt": true,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 tablespoon wheat germ (optional)",
+"names": [
+"wheat germ"
+],
+"opt": true,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 to 2 tablespoons unsweetened dried barberries (optional)",
+"names": [
+"to 2 tablespoons unsweetened dried barberries"
+],
+"opt": true,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ cup blueberries (fresh or frozen)",
+"names": [
+"blueberries"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 tablespoon water",
+"names": [
+"water"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon fresh lemon juice",
+"names": [
+"fresh lemon juice"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "3 to 6 prunes (dried, pitted, chopped)",
+"names": [
+"to 6 prunes"
+],
+"opt": false,
+"q": 6.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 tablespoons raw walnuts (roughly chopped)",
+"names": [
+"raw walnuts"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon raw pumpkin seeds",
+"names": [
+"raw pumpkin seeds"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1796662293,
+"desc": "Make rich, chewy chocolate oatmeal with a warm blueberry swirl. A fruit-sweetened breakfast with ingredients to help lower LDL cholesterol.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": true
+},
+"blender": false,
+"temp": "hot",
+"cats": [
+"Breakfast",
+"Cholesterol Lowering Meals",
+"High-Protein Vegan Meals"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/chocolate-protein-cake-no-protein-powder/",
 "title": "Chocolate Protein Cake Recipe",
 "steps": [
@@ -18266,6 +18624,143 @@
 "Chickpea",
 "Dinner",
 "Sandwich"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/coffee-protein-shake/",
+"title": "Coffee Protein Shake Recipe",
+"steps": [
+"Brew and chill the coffee. Any brewed coffee works. I use paper-filtered drip coffee brewed slightly stronger than usual so the flavor comes through after blending. Refrigerate until cold.",
+"Soften the dates and walnuts. Put them in a small saucepan and cover with water. Bring to a boil, turn off the heat, and let soak for 5 to 10 minutes. Drain well.",
+"Blend. Add the chilled coffee, drained dates and walnuts, and nondairy milk or creamer. Blend until smooth. Add the protein powder and blend briefly to combine.",
+"Serve cold. For less foam, let the shake sit for a minute, then gently stir before sipping.Serve warm: Prepare the shake as directed, then pour it into a small saucepan. Warm over low heat, stirring gently, and remove from the heat before it simmers. Pour into a mug and serve."
+],
+"servings": "1 1 serving",
+"nut": {
+"kcal": 401.0,
+"protein": 24.0,
+"carbs": 35.0,
+"fat": 22.0,
+"fibre": 12.0,
+"iron": 4.0,
+"calcium": 285.0,
+"potassium": 986.0,
+"vitA": 3.8,
+"vitC": 0.1,
+"sodium": 18.0,
+"satfat": 2.0,
+"sugar": 20.0
+},
+"nutEst": true,
+"nutCov": 0.6,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/coffee-protein-shake-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 10,
+"tags": [
+"High-Protein"
+],
+"ing": [
+{
+"text": "1 1/2 cups brewed coffee (chilled)",
+"names": [
+"brewed coffee"
+],
+"opt": false,
+"q": 1.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/4 cup raw walnuts",
+"names": [
+"raw walnuts"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 to 2 Medjool dates (pitted (or to taste))",
+"names": [
+"to 2 medjool dates )"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 tablespoons unsweetened nondairy milk (or creamer, plus more to taste)",
+"names": [
+"unsweetened nondairy milk"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 scoop protein powder",
+"names": [
+"scoop protein powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+}
+],
+"t": 1796662291,
+"desc": "This dairy-free coffee protein shake packs 25 grams of protein, 12 grams of fiber, and plant-based omega-3s into a quick, sippable breakfast.",
+"subs": [
+{
+"for": "nondairy milk or creamer",
+"use": [
+"your favorite unsweetened nondairy milk"
+]
+},
+{
+"for": "protein powder",
+"use": [
+"your favorite protein powder"
+]
+},
+{
+"for": "caffeine",
+"use": [
+"paper-filtered decaf if you want the coffee flavor with less caffeine"
+]
+},
+{
+"for": "dates",
+"use": [
+"two smaller deglet noor dates"
+]
+},
+{
+"for": "walnuts",
+"use": [
+"unsweetened nut",
+"seed butter"
+]
+}
+],
+"prep": {
+"flags": [
+"soak",
+"chill"
+],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Easy Vegan Recipes for Protein",
+"Health Drinks",
+"High-Protein Vegan Meals"
 ]
 },
 {
@@ -21193,6 +21688,137 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/artichoke-salad-dressing/",
+"title": "Creamy Garlic Dressing Recipe",
+"steps": [
+"Combine: In a blender or food processor, combine the artichoke hearts (drained), hemp hearts, Dijon mustard, garlic cloves, water, paprika, apple cider vinegar, and date or maple syrup.",
+"Blend until smooth and creamy."
+],
+"servings": "3 3 servings",
+"nut": {
+"kcal": 116.0,
+"protein": 6.0,
+"carbs": 7.0,
+"fat": 7.0,
+"fibre": 1.0,
+"iron": 2.0,
+"calcium": 32.0,
+"potassium": 65.0,
+"vitA": 21.7,
+"vitC": 3.7,
+"sodium": 73.0,
+"satfat": 0.5,
+"sugar": 5.0
+},
+"nutEst": true,
+"nutCov": 0.75,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/06/low-calorie-salad-dressing-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 5,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "9 artichoke hearts",
+"names": [
+"artichoke hearts"
+],
+"opt": false,
+"q": 9.0,
+"u": "",
+"c": null
+},
+{
+"text": "3 tablespoons hemp hearts",
+"names": [
+"hemp hearts"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon Dijon mustard",
+"names": [
+"dijon mustard"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "3 small cloves garlic",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 3.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "3/4 cup water",
+"names": [
+"water"
+],
+"opt": false,
+"q": 0.75,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 1/2 teaspoons paprika",
+"names": [
+"paprika"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 tablespoons apple cider vinegar (or lemon juice)",
+"names": [
+"apple cider vinegar"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon date syrup (or maple syrup)",
+"names": [
+"date syrup"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1796662282,
+"desc": "Creamy Garlic Dressing (Vegan and Oil-Free) made with artichoke hearts, hemp seeds, and Dijon. Tangy, garlicky, and ready in just 5 minutes.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 5,
+"freeze": false
+},
+"blender": true,
+"temp": "cold",
+"cats": [
+"Cholesterol Lowering Meals",
+"Dressing",
+"Vegan Dips & Condiments"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/creamy-garlic-sauce/",
 "title": "Creamy Garlic Sauce",
 "steps": [
@@ -22150,7 +22776,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "A golden, flaky puff pastry tart topped with creamy lemon and thyme tofu ricotta, sweet leeks and a crunchy walnut and rosemary crumb. Click/press on…",
 "subs": [],
 "prep": {
@@ -32395,7 +33021,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "A simple but delicious plant-based centrepiece, perfect for Thanksgiving or Christmas dinner. Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -35990,6 +36616,260 @@
 "Cholesterol Lowering Meals",
 "Side Dish"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=Bk3Rla1Wg4g",
+"title": "French Onion Cauliflower Cheese | Day 5 of The 12 Days of Christmas Cooking",
+"steps": [
+"Bring a large pan of well-salted water to the boil. Add the cauliflower florets and leaves and blanch for 4–5 minutes until just tender. Drain very well and set aside.",
+"Heat the olive oil in a large, deep frying pan over medium-low heat. Add the sliced onions and a pinch of salt. Cover with a lid and cook for the first 5–10 minutes, stirring occasionally, until the onions have softened and released some moisture. Remove the lid and continue cooking for another 25–30 minutes, stirring regularly, until deeply golden and caramelised.",
+"Add the minced garlic and thyme during the final 2 minutes of cooking.",
+"Push the onions to the sides of the pan. Add the vegan butter to the centre and allow it to melt. Stir in the flour and cook for 1–2 minutes, stirring constantly, to form a roux. Gradually whisk or stir in the plant milk, incorporating the onions as you go, until you have a smooth sauce. - Simmer for 5-6  minutes until thickened.",
+"Stir in the mustard, diluted miso, nutritional yeast and a pinch of freshly grated nutmeg. Season with salt and black pepper.",
+"Mix the tapioca starch with a little cold water to make a smooth slurry. - Whisk into the sauce and cook for 30–60 seconds until glossy.",
+"Arrange the cauliflower and leaves in a baking dish. Pour over half of the cheese sauce and gently mix to coat the cauliflower. Spoon the remaining sauce evenly over the top.",
+"Oven: Bake at 200°C fan / 220°C conventional for 25–30 minutes until bubbling and golden.",
+"Optional grill: If the top hasn't browned sufficiently, place under a hot grill for 2–3 minutes until nicely golden. Keep a close eye on it to prevent burning.",
+"Air Fryer: Cook at 190°C for approximately 15 minutes until bubbling and golden. If needed, finish briefly under the grill.",
+"Allow to rest for 5 minutes before serving.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 88,
+"protein": 2.8,
+"carbs": 12.2,
+"fat": 3.7,
+"fibre": 2.7,
+"iron": 0.6,
+"calcium": 38.3,
+"potassium": 197.2,
+"vitA": 0.4,
+"vitC": 8.2,
+"sodium": 21.0,
+"satfat": 0.5
+},
+"nutEst": true,
+"nutCov": 0.67,
+"image": "https://i3.ytimg.com/vi/Bk3Rla1Wg4g/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [],
+"ing": [
+{
+"text": "_Cauliflower_",
+"names": [
+"_cauliflower_"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 medium cauliflower, cut into florets",
+"names": [
+"cauliflower"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "Cauliflower leaves, roughly chopped",
+"names": [
+"cauliflower leaves"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt, for blanching",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "_Caramelised Onions_",
+"names": [
+"_caramelised onions_"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "3–4 large onions, thinly sliced",
+"names": [
+"onions"
+],
+"opt": false,
+"q": 4.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp olive oil",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 garlic cloves, minced",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "2 tsp fresh thyme leaves (or 1 tsp dried thyme)",
+"names": [
+"fresh thyme leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Pinch of salt",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "pinch",
+"c": null
+},
+{
+"text": "_Creamy Cheese Sauce_",
+"names": [
+"_creamy cheese sauce_"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "60g vegan butter (⅓ cup)",
+"names": [
+"60g vegan butter"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "75g plain flour (½ cup)",
+"names": [
+"75g plain flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "700ml unsweetened plant milk (about 3 cups minus 2 tbsp)",
+"names": [
+"700ml unsweetened plant milk"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp English or Dijon mustard",
+"names": [
+"english",
+"dijon mustard"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 heaped tsp white miso paste, diluted in a little warm water",
+"names": [
+"heaped tsp white miso paste"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "3 tbsp nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tsp tapioca starch",
+"names": [
+"tapioca starch"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Freshly grated nutmeg, to taste",
+"names": [
+"freshly grated nutmeg"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt and freshly ground black pepper, to taste",
+"names": [
+"salt and freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Golden caramelised onions meet creamy cauliflower cheese, you're definitely going to want this on the table at Christmas Click/press on *more* for…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "hot"
 },
 {
 "url": "https://cookingforpeanuts.com/garlic-roasted-vegetables-white-beans/",
@@ -45017,6 +45897,215 @@
 "Pasta",
 "Salad",
 "Veggie Bowls"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/lentil-quinoa-rice/",
+"title": "High-Fiber Rice and Lentils Recipe",
+"steps": [
+"Rinse rice, lentils, and quinoa thoroughly until the water runs clear.",
+"Transfer the rinsed rice, lentils, quinoa, chopped kale (if using), garlic, paprika, cumin, oregano, and cayenne to the inner pot of the rice cooker. Add the vegetable broth or water. (Adds salt to taste.)",
+"Cook: Stir well to combine. Use the white rice or mixed rice setting if your cooker has one. Start the cooker. When finished, let it sit for 5 to 10 minutes on “keep warm,” then remove the bay leaves. Fluff and add more salt to taste.",
+"Transfer: Add the rinsed rice, lentils, quinoa, chopped kale (if using), garlic, paprika, cumin, oregano, and cayenne to a medium saucepan. Add the vegetable broth or water. (Add salt to taste.)",
+"Cook: Bring the liquid to a gentle boil. Reduce the heat to low. Cover and simmer for 25 to 30 minutes or until water has stopped escaping from the lid. Using a clear lid helps you see when it is done. Check for doneness—the grains and lentils should be tender. Turn off the heat and let stand covered for 5 minutes before serving. Remove the bay leaves. Fluff with a fork. Add more salt to taste."
+],
+"servings": "5 5 servings",
+"nut": {
+"kcal": 270.0,
+"protein": 10.0,
+"carbs": 53.0,
+"fat": 2.0,
+"fibre": 8.0,
+"iron": 3.0,
+"calcium": 48.0,
+"potassium": 350.0,
+"vitA": 9.6,
+"vitC": 1.6,
+"sodium": 7.0,
+"satfat": 0.2,
+"sugar": 1.0
+},
+"nutEst": true,
+"nutCov": 1.0,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/lentils-rice-quinoa-one-pot-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 30,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "1 cup dry white rice ((see notes))",
+"names": [
+"dry white rice )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/2 cup dried French lentils (or green or brown lentils)",
+"names": [
+"dried french lentils"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/2 cup dry quinoa ((see notes))",
+"names": [
+"dry quinoa )"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "3 cups low-sodium vegetable broth (or water)",
+"names": [
+"low-sodium vegetable broth"
+],
+"opt": false,
+"q": 3.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 cup chopped kale (optional)",
+"names": [
+"chopped kale"
+],
+"opt": true,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 bay leaves (optional)",
+"names": [
+"bay leaves"
+],
+"opt": true,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 large cloves garlic (minced)",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1/2 teaspoon paprika",
+"names": [
+"paprika"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon cumin",
+"names": [
+"cumin"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon oregano",
+"names": [
+"oregano"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/4 teaspoon cayenne",
+"names": [
+"cayenne"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Salt and black pepper (to taste (or salt substitute))",
+"names": [
+"salt and black pepper )"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662274,
+"desc": "High-Fiber Rice and Lentils (Rice Cooker & Stovetop) with quinoa and kale. An easy, fiber-rich upgrade to white rice with just 5 minutes of prep.",
+"subs": [
+{
+"for": "grain",
+"use": [
+"only quinoa",
+"only rice in this recipe"
+]
+},
+{
+"for": "greens",
+"use": [
+"with spinach",
+"chard",
+"collard greens",
+"any leafy green you have on hand"
+]
+},
+{
+"for": "spices & herbs",
+"use": [
+"whatever spices",
+"herbs you like"
+]
+},
+{
+"for": "vegetable broth",
+"use": [
+"mushroom broth",
+"no-chicken broth",
+"water instead"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 1,
+"freeze": true
+},
+"blender": false,
+"temp": "hot",
+"cats": [
+"Cruciferous",
+"Dinner",
+"High-Protein Vegan Meals",
+"Lentil",
+"Quinoa",
+"Side Dish"
 ]
 },
 {
@@ -57015,7 +58104,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "Roasted Red Cabbage with Garlic Miso Butter & Hazelnut Crumb Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -61639,215 +62728,6 @@
 "Lentil",
 "Pasta",
 "Salad"
-]
-},
-{
-"url": "https://cookingforpeanuts.com/lentil-quinoa-rice/",
-"title": "Lentil Quinoa Rice with Kale Recipe",
-"steps": [
-"Rinse rice, lentils, and quinoa thoroughly until the water runs clear.",
-"Transfer the rinsed rice, lentils, quinoa, chopped kale (if using), garlic, paprika, cumin, oregano, and cayenne to the inner pot of the rice cooker. Add the vegetable broth or water. (Adds salt to taste.)",
-"Cook: Stir well to combine. Use the white rice or mixed rice setting if your cooker has one. Start the cooker. When finished, let it sit for 5 to 10 minutes on “keep warm,” then remove the bay leaves. Fluff and add more salt to taste.",
-"Transfer: Add the rinsed rice, lentils, quinoa, chopped kale (if using), garlic, paprika, cumin, oregano, and cayenne to a medium saucepan. Add the vegetable broth or water. (Add salt to taste.)",
-"Cook: Bring the liquid to a gentle boil. Reduce the heat to low. Cover and simmer for 25 to 30 minutes or until water has stopped escaping from the lid. Using a clear lid helps you see when it is done. Check for doneness—the grains and lentils should be tender. Turn off the heat and let stand covered for 5 minutes before serving. Remove the bay leaves. Fluff with a fork. Add more salt to taste."
-],
-"servings": "5 5 servings",
-"nut": {
-"kcal": 270.0,
-"protein": 10.0,
-"carbs": 53.0,
-"fat": 2.0,
-"fibre": 8.0,
-"iron": 3.0,
-"calcium": 48.0,
-"potassium": 350.0,
-"vitA": 9.6,
-"vitC": 1.6,
-"sodium": 7.0,
-"satfat": 0.2,
-"sugar": 1.0
-},
-"nutEst": true,
-"nutCov": 1.0,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/07/lentils-rice-quinoa-one-pot-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 30,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "1 cup dry white rice ((see notes))",
-"names": [
-"dry white rice )"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/2 cup dried French lentils (or green or brown lentils)",
-"names": [
-"dried french lentils"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/2 cup dry quinoa ((see notes))",
-"names": [
-"dry quinoa )"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "3 cups low-sodium vegetable broth (or water)",
-"names": [
-"low-sodium vegetable broth"
-],
-"opt": false,
-"q": 3.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 cup chopped kale (optional)",
-"names": [
-"chopped kale"
-],
-"opt": true,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 bay leaves (optional)",
-"names": [
-"bay leaves"
-],
-"opt": true,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "2 large cloves garlic (minced)",
-"names": [
-"cloves garlic"
-],
-"opt": false,
-"q": 2.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "1/2 teaspoon paprika",
-"names": [
-"paprika"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/2 teaspoon cumin",
-"names": [
-"cumin"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/2 teaspoon oregano",
-"names": [
-"oregano"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/4 teaspoon cayenne",
-"names": [
-"cayenne"
-],
-"opt": false,
-"q": 0.25,
-"u": "tsp",
-"c": null
-},
-{
-"text": "Salt and black pepper (to taste (or salt substitute))",
-"names": [
-"salt and black pepper )"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-}
-],
-"t": 1794233072,
-"desc": "Lentil Quinoa Rice is simple and balanced. Lentils and quinoa add fiber and protein to this lentil and rice recipe. (Stovetop and rice cooker…",
-"subs": [
-{
-"for": "grain",
-"use": [
-"only quinoa",
-"only rice in this recipe"
-]
-},
-{
-"for": "greens",
-"use": [
-"with spinach",
-"chard",
-"collard greens",
-"any leafy green you have on hand"
-]
-},
-{
-"for": "spices & herbs",
-"use": [
-"whatever spices",
-"herbs you like"
-]
-},
-{
-"for": "vegetable broth",
-"use": [
-"mushroom broth",
-"no-chicken broth",
-"water instead"
-]
-}
-],
-"prep": {
-"flags": [],
-"days": 1,
-"freeze": true
-},
-"blender": false,
-"temp": "hot",
-"cats": [
-"Cruciferous",
-"Dinner",
-"High-Protein Vegan Meals",
-"Lentil",
-"Quinoa",
-"Side Dish"
 ]
 },
 {
@@ -67507,11 +68387,11 @@
 "Using the same pan, add the carrots and celery. Cook for around 5–7 minutes, allowing them to develop some colour and caramelisation.",
 "Add the onion and leek and cook for another 5 minutes until softened.",
 "Stir through the garlic and rosemary and cook for a further minute.",
-"Add the tomato purée and cook for 2 minutes, stirring well. Pour in the white wine and allow it to bubble for 2–3 minutes, scraping up anything stuck to the bottom of the pan.",
+"Add the tomato purée  and everyday umami seasoning and cook for 2 minutes, stirring well. Pour in the white wine and allow it to bubble for 2–3 minutes, scraping up anything stuck to the bottom of the pan.",
 "Sprinkle over the flour and stir well to coat the vegetables. Gradually pour in the vegetable stock, stirring as you go.",
 "Add the soy sauce, mustard, bay leaves, dried thyme, black pepper and potatoes. Bring to a gentle simmer.",
 "Cover the casserole with a lid and transfer to the oven. Cook for 20 minutes, or until the potatoes and carrots are nearly tender.",
-"While the stew cooks, combine the flour, vegetable suet, baking powder, nutritional yeast, salt, parsley and thyme in a mixing bowl.",
+"While the stew cooks, combine the flour, vegetable suet, baking powder, nutritional yeast, salt, parsley, sage and  thyme in a mixing bowl.",
 "Gradually add the cold water, mixing until you have a soft, slightly tacky dough. You may not need all the water. Divide into 6–8 equal pieces and gently roll into balls, avoiding overworking or compacting the dough.",
 "Remove the casserole from the oven and take out the bay leaves. Slice the pan-fried tofu into thick strips or bite-sized pieces and gently stir back into the casserole.",
 "Arrange the dumplings on top of the stew, leaving a little space between each one as they will expand.",
@@ -67526,26 +68406,27 @@
 "Vegetable stock with lemon juice: Replace the wine with 100ml vegetable stock and add 1–2 tsp lemon juice towards the end of cooking.",
 "Apple cider vinegar: Use 1-2  tsp vinegar mixed with 100ml vegetable stock for a little acidity.",
 "Grape juice: 100ml white grape juice + 1 tsp white wine vinegar or lemon juice.",
+"Everyday umami seasoning: https://youtu.be/yfBUnbZ6oRo?is=xgOUx9kfZeOSU-DJ",
 "STAY IN TOUCH",
-"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs: https://www.patreon.com/EarthyGoodnessKitchen"
 ],
 "servings": "4",
 "nut": {
-"kcal": 102,
-"protein": 3.1,
-"carbs": 14.8,
-"fat": 3.9,
-"fibre": 3.6,
-"iron": 1.4,
-"calcium": 65.7,
-"potassium": 355.5,
-"vitA": 411.8,
-"vitC": 10.6,
-"sodium": 609.4,
-"satfat": 0.5
+"kcal": 106,
+"protein": 3.3,
+"carbs": 15.5,
+"fat": 4.1,
+"fibre": 4.0,
+"iron": 1.7,
+"calcium": 71.1,
+"potassium": 382.3,
+"vitA": 425.2,
+"vitC": 11.0,
+"sodium": 622.8,
+"satfat": 0.6
 },
 "nutEst": true,
-"nutCov": 0.84,
+"nutCov": 0.86,
 "image": "https://i3.ytimg.com/vi/RrKGB7UjOe8/hqdefault.jpg",
 "source": "Earthy Goodness Kitchen",
 "author": "George",
@@ -67663,6 +68544,16 @@
 "opt": false,
 "q": 2.0,
 "u": "tbsp",
+"c": null
+},
+{
+"text": "1-2 tsp everyday umami seasoning",
+"names": [
+"everyday umami seasoning"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
 "c": null
 },
 {
@@ -67837,6 +68728,16 @@
 "c": null
 },
 {
+"text": "1/4 tsp dried sage",
+"names": [
+"dried sage"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
 "text": "1 tsp fresh thyme leaves",
 "names": [
 "fresh thyme leaves"
@@ -67857,7 +68758,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "Comforting tofu and vegetable casserole with perfectly fluffy dumplings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
 "subs": [],
 "prep": {
@@ -69023,137 +69924,6 @@
 ]
 },
 {
-"url": "https://cookingforpeanuts.com/artichoke-salad-dressing/",
-"title": "Oil-Free Artichoke Salad Dressing Recipe",
-"steps": [
-"Combine: In a blender or food processor, combine the artichoke hearts (drained), hemp hearts, Dijon mustard, garlic cloves, water, paprika, apple cider vinegar, and date or maple syrup.",
-"Blend until smooth and creamy."
-],
-"servings": "3 3 servings",
-"nut": {
-"kcal": 116.0,
-"protein": 6.0,
-"carbs": 7.0,
-"fat": 7.0,
-"fibre": 1.0,
-"iron": 2.0,
-"calcium": 32.0,
-"potassium": 65.0,
-"vitA": 21.7,
-"vitC": 3.7,
-"sodium": 73.0,
-"satfat": 0.5,
-"sugar": 5.0
-},
-"nutEst": true,
-"nutCov": 0.75,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/06/low-calorie-salad-dressing-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 5,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "9 artichoke hearts",
-"names": [
-"artichoke hearts"
-],
-"opt": false,
-"q": 9.0,
-"u": "",
-"c": null
-},
-{
-"text": "3 tablespoons hemp hearts",
-"names": [
-"hemp hearts"
-],
-"opt": false,
-"q": 3.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 tablespoon Dijon mustard",
-"names": [
-"dijon mustard"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "3 small cloves garlic",
-"names": [
-"cloves garlic"
-],
-"opt": false,
-"q": 3.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "3/4 cup water",
-"names": [
-"water"
-],
-"opt": false,
-"q": 0.75,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 1/2 teaspoons paprika",
-"names": [
-"paprika"
-],
-"opt": false,
-"q": 1.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "2 tablespoons apple cider vinegar (or lemon juice)",
-"names": [
-"apple cider vinegar"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 tablespoon date syrup (or maple syrup)",
-"names": [
-"date syrup"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-}
-],
-"t": 1794233069,
-"desc": "This Oil-Free Artichoke Salad Dressing is full of flavor. With artichoke hearts, hemp seeds, Dijon, and spices, it’s a healthy, creamy option for any…",
-"subs": [],
-"prep": {
-"flags": [],
-"days": 5,
-"freeze": false
-},
-"blender": true,
-"temp": "cold",
-"cats": [
-"Cholesterol Lowering Meals",
-"Dressing",
-"Vegan Dips & Condiments"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/creamy-quinoa-garbanzo-bean-salad/",
 "title": "Oil-Free Quinoa Garbanzo Bean Salad Recipe",
 "steps": [
@@ -69564,7 +70334,7 @@
 "c": null
 }
 ],
-"t": 1794235000,
+"t": 1796662296,
 "desc": "This oil-free Crispy Roasted Delicata Squash has a sweet, tangy balsamic glaze and caramelized edges. No peeling required! An easy side for weeknight…",
 "subs": [],
 "prep": {
@@ -69973,13 +70743,259 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "One broth recipe makes a warming noodles soup and a fragrant teriyaki tofu rice bowl. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {
 "flags": [
 "chill"
 ],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "hot"
+},
+{
+"url": "https://www.youtube.com/watch?v=FpGYag0UhwQ",
+"title": "One Pan Slow Braised Red Cabbage | Day 4 of The 12 Days of Christmas Cooking",
+"steps": [
+"Preheat the oven to 150°C fan.",
+"Add the sliced red cabbage, red onion and sliced apple to a large ovenproof casserole dish.",
+"Pour over the red wine, balsamic vinegar, cranberry sauce, pomegranate molasses, orange juice and zest and grated ginger. Add the cinnamon stick, cloves, star anise, olive oil and a generous seasoning of salt and black pepper.",
+"If you'd prefer not to have whole spices in the finished cabbage, place the cinnamon stick, cloves and star anise in a small piece of cheesecloth and tie securely before adding to the dish.",
+"Mix everything together thoroughly, making sure the cabbage is coated in the liquid and flavourings.",
+"Cover with a tight-fitting lid and cook in the oven for 40 minutes.",
+"Remove from the oven, give everything a thorough stir, making sure the cabbage at the top is mixed through the liquid. Return to the oven for another 40 minutes.",
+"Stir again and return to the oven for a final 40-60 minutes, until the cabbage is completely tender.",
+"Remove the lid and transfer the casserole to the hob. Simmer gently for 5–10 minutes, stirring regularly, allowing any excess liquid to reduce and the cabbage to become beautifully glossy.",
+"Remove the cheesecloth containing the spices, or remove the cinnamon stick, cloves and star anise individually.",
+"Stir through the vegan butter and 30g cranberry jam until melted and incorporated. Taste and adjust the seasoning if needed.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 35,
+"protein": 0.4,
+"carbs": 8.9,
+"fat": 0.1,
+"fibre": 1.6,
+"iron": 0.1,
+"calcium": 9.1,
+"potassium": 88.8,
+"vitA": 1.4,
+"vitC": 4.0,
+"sodium": 1.6,
+"satfat": 0.0
+},
+"nutEst": true,
+"nutCov": 0.29,
+"image": "https://i3.ytimg.com/vi/FpGYag0UhwQ/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Dessert & Treats",
+"Cabbage"
+],
+"ing": [
+{
+"text": "Red Cabbage",
+"names": [
+"red cabbage"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 medium red cabbage (about 1kg), finely sliced",
+"names": [
+"red cabbage"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 red onion, thinly sliced",
+"names": [
+"red onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 Bramley apple, peeled and sliced",
+"names": [
+"bramley apple"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "15ml olive oil (1 tbsp)",
+"names": [
+"15ml olive oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt and freshly ground black pepper",
+"names": [
+"salt and freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Braising Liquid & Flavours",
+"names": [
+"braising liquid & flavours"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "150ml red wine (⅔ cup)",
+"names": [
+"150ml red wine"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "15ml balsamic vinegar (1 tbsp)",
+"names": [
+"15ml balsamic vinegar"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "50g cranberry sauce (3 tbsp)",
+"names": [
+"50g cranberry sauce"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "15ml pomegranate molasses (1 tbsp)",
+"names": [
+"15ml pomegranate molasses"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 orange, zest and juice",
+"names": [
+"orange"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "10g fresh ginger, finely grated",
+"names": [
+"10g fresh ginger"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 cinnamon stick",
+"names": [
+"cinnamon stick"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 whole cloves",
+"names": [
+"whole cloves"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1 star anise",
+"names": [
+"star anise"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "To Finish",
+"names": [
+"to finish"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "15g vegan butter (1 tbsp)",
+"names": [
+"15g vegan butter"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "30g cranberry jam",
+"names": [
+"30g cranberry jam"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Sweet, tangy and glossy braised red cabbage all done in one pan. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
+"subs": [],
+"prep": {
+"flags": [],
 "days": null,
 "freeze": false
 },
@@ -73296,6 +74312,448 @@
 ]
 },
 {
+"url": "https://www.youtube.com/watch?v=GrwEwPijrUg",
+"title": "Perfect Crispy Roast Potatoes | Day 1 of The 12 Days of Christmas Cooking",
+"steps": [
+"Preheat the oven to 200°C fan. Peel the potatoes and cut into large, evenly sized chunks, around 5–6cm, so they have plenty of fluffy interior and crispy edges.",
+"Pour the stock into a large saucepan and add the crushed garlic, rosemary, thyme, bay leaves and salt if needed. Bring to a boil, then add the potatoes.",
+"Simmer for around 10-15 minutes, depending on their size, until the potatoes are very tender around the edges and you can easily push your finger into the potato. If they fall apart a little that’s ok.",
+"Carefully drain the potatoes, reserving the cooking liquid if desired for gravies or sauces.",
+"Place them onto a wire rack over the sink and leave to steam dry for at least 10 minutes. The drier they become, the crispier they'll roast.",
+"Return them to a dry pan with a lid. Shake the pan firmly to rough up the edges. You want a fluffy, starchy coating on the outside of each potato, this is what creates that crunchy crust.",
+"Pour the vegetable oil into a large roasting tray and place in the oven for 10-15 minutes, until the oil is very hot. Carefully add the potatoes.",
+"They should sizzle as they hit the tray. Turn them to coat in the hot oil, leaving enough space between them to roast rather than steam.",
+"Roast for 25 minutes, then turn the potatoes. Add the optional rosemary and thyme sprigs then return to the oven for another 30–40 minutes, turning occasionally, until deeply golden, crunchy and crisp all over.",
+"Transfer to a serving dish, season generously with the pistachio salt  and serve immediately while the outsides are at their crispiest and the centres are fluffy.",
+"Pistachio, Rosemary & Lemon Finishing Salt",
+"Ingredients",
+"g (⅓ cup) shelled, unsalted pistachios",
+"g (1 tbsp) flaky sea salt",
+"tsp fresh rosemary, finely chopped",
+"Zest of 1 lemon, thoroughly dried",
+"¼ tsp freshly ground black pepper",
+"Method",
+"Toast the pistachios in a dry frying pan over medium-low heat for 3–4 minutes, stirring regularly until fragrant. Add the fresh rosemary for the last minute., Allow to cool completely.",
+"Roughly crush the pistachios using a pestle and mortar or pulse briefly in a food processor. Keep the pieces coarse for texture.",
+"Add the flaky salt, lemon zest and black pepper. Mix gently, keeping the pistachio pieces and salt flakes visible.",
+"Store in an airtight container in a cool, dry place and use within a couple days for the best flavour and texture.",
+"The Potatoes",
+"kg (3.3lb) floury potatoes, choosing from the varieties below depending on your country.",
+"United Kingdom: Maris Piper, King Edward or Rooster",
+"United States: Russet or Idaho potatoes",
+"Canada: Russet or Yukon Gold (Russets give a fluffier centre)",
+"Australia: Sebago, Dutch Cream or King Edward",
+"New Zealand: Agria or Maris Piper",
+"Ireland: Rooster, Kerr's Pink or Golden Wonder",
+"South Africa: Up-to-date or Sifra",
+"Europe: Agria, Bintje, Melody or other floury cooking potatoes",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 4,
+"protein": 0.2,
+"carbs": 1.0,
+"fat": 0.0,
+"fibre": 0.1,
+"iron": 0.1,
+"calcium": 5.5,
+"potassium": 12.4,
+"vitA": 0.0,
+"vitC": 0.9,
+"sodium": 4.9,
+"satfat": 0.0
+},
+"nutEst": true,
+"nutCov": 0.25,
+"image": "https://i4.ytimg.com/vi/GrwEwPijrUg/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [],
+"ing": [
+{
+"text": "The Potatoes",
+"names": [
+"the potatoes"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1.5kg (3.3lb) Maris Piper or King Edward potatoes",
+"names": [
+"1.5kg maris piper",
+"king edward potatoes"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 litres (8½ cups) vegetable stock or vegan chicken-style stock, enough to cover the potatoes",
+"names": [
+"litres vegetable stock",
+"vegan chicken-style stock"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "4 garlic cloves, lightly crushed",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 4.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "3 sprigs fresh rosemary",
+"names": [
+"sprigs fresh rosemary"
+],
+"opt": false,
+"q": 3.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "4 sprigs fresh thyme",
+"names": [
+"sprigs fresh thyme"
+],
+"opt": false,
+"q": 4.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp salt, depending on the saltiness of the stock",
+"names": [
+"salt"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "For Roasting",
+"names": [
+""
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "150ml (⅔ cup) vegetable oil, or enough to generously coat the roasting tray",
+"names": [
+"150ml vegetable oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "3 sprigs fresh rosemary",
+"names": [
+"sprigs fresh rosemary"
+],
+"opt": false,
+"q": 3.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "4 sprigs fresh thyme",
+"names": [
+"sprigs fresh thyme"
+],
+"opt": false,
+"q": 4.0,
+"u": "sprig",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Welcome to day 1 of the 12 Days of Christmas Cooking! 🎄 Todays we're cooking perfect crispy and fluffy roast potatoes with a pistachio salt.…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
+},
+{
+"url": "https://www.youtube.com/watch?v=DKf0iD0S_7A",
+"title": "Perfect Plant-Based Gravy | Day 3 of The 12 Days of Christmas Cooking",
+"steps": [
+"Heat the olive oil in a saucepan over medium-low heat. Add the onion, carrot, celery, bay leaves and rosemary and cook for 12-15 minutes until softened and beginning to caramelise.",
+"Add the garlic, tomato purée, thyme and everyday umami seasoning.",
+"Cook for another 2 minutes, stirring regularly.",
+"Add the vegan butter and allow it to melt. Stir through the flour and cook for 1–2 minutes.",
+"Gradually pour in the red wine, stirring continuously to prevent lumps from forming.",
+"Simmer for 5–8 minutes to reduce slightly.",
+"Gradually add the vegetable stock, followed by the marmite, soy sauce and cranberry sauce.",
+"Stir well to combine.",
+"Bring to a gentle simmer and cook for approximately 15-20 minutes until the vegetables are completely soft and the gravy has developed a deep, rich flavour.",
+"Remove the bay leaves. If you want a more glossy dark gravy you can strain off the vegetables.",
+"Or for a thicker gravy blend until completely smooth.",
+"Taste and adjust the seasoning. Add a little extra vegetable stock if needed to reach your preferred consistency.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 20,
+"protein": 0.7,
+"carbs": 4.4,
+"fat": 0.1,
+"fibre": 1.1,
+"iron": 0.4,
+"calcium": 24.0,
+"potassium": 97.2,
+"vitA": 65.3,
+"vitC": 3.0,
+"sodium": 83.7,
+"satfat": 0.0
+},
+"nutEst": true,
+"nutCov": 0.88,
+"image": "https://i1.ytimg.com/vi/DKf0iD0S_7A/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Dips & Sauces"
+],
+"ing": [
+{
+"text": "15ml olive oil (1 tbsp)",
+"names": [
+"15ml olive oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 small onion, roughly diced",
+"names": [
+"onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "½ medium carrot, roughly diced",
+"names": [
+"carrot"
+],
+"opt": false,
+"q": 0.5,
+"u": "",
+"c": null
+},
+{
+"text": "½ celery stick, roughly diced",
+"names": [
+"celery stick"
+],
+"opt": false,
+"q": 0.5,
+"u": "",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 ½  tsp finely chopped fresh rosemary (or 1 tsp dried rosemary)",
+"names": [
+"finely chopped fresh rosemary"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 garlic cloves, minced",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1 tsp fresh thyme leaves (or ½ tsp dried thyme)",
+"names": [
+"fresh thyme leaves"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "30g tomato purée (1 tbsp)",
+"names": [
+"30g tomato purée"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp everyday umami seasoning (or mushrooms powder - optional)",
+"names": [
+"everyday umami seasoning"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "30g vegan butter 1 heaped tbsp",
+"names": [
+"30g vegan butter 1 heaped tbsp"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "30g plain flour (¼ cup)",
+"names": [
+"30g plain flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "200ml red wine (¾ cup plus 1 tbsp)",
+"names": [
+"200ml red wine"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "600ml vegetable stock (2½ cups)",
+"names": [
+"600ml vegetable stock"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp marmite (Or red miso or more soy sauce)",
+"names": [
+"marmite"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "5-10ml dark soy sauce (1-2 tsp)",
+"names": [
+"5-10ml dark soy sauce"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "40g cranberry sauce (2 tbsp)",
+"names": [
+"40g cranberry sauce"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Freshly ground black pepper, to taste",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt, to taste",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Rich and smooth gravy made with caramelised veggies, red wine and cranberry sauce. Click/press on *more* for the recipes. Join the Earthy Goodness…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
+},
+{
 "url": "https://cookingforpeanuts.com/pesto-pasta-with-tofu/",
 "title": "Pesto Pasta with Tofu",
 "steps": [
@@ -76563,7 +78021,6 @@
 "temp": "hot",
 "cats": [
 "Breakfast",
-"Easy Vegan Recipes for Protein",
 "Health Drinks",
 "High-Protein Vegan Meals"
 ]
@@ -76868,6 +78325,243 @@
 "Breakfast",
 "Cholesterol Lowering Meals",
 "Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/pumpkin-breakfast-oatmeal/",
+"title": "Pumpkin Breakfast Oatmeal Recipe",
+"steps": [
+"Preheat the oven. Set the oven to 350°F (175°C). Line the loaf pan with parchment paper, or use a nonstick pan.",
+"Combine the dry ingredients. Mix the rolled oats, chickpea flour, hemp hearts, baking powder, baking soda, pumpkin pie spice, and chia seeds in a large bowl. Stir in the pumpkin seeds.",
+"Blend the wet ingredients. Blend the pumpkin purée, yogurt, pitted dates, vanilla, lemon juice, and nondairy milk until smooth.",
+"Make the batter. Pour the blended mixture into the dry ingredients and stir until evenly incorporated. Let rest for 15 minutes. If the batter is too stiff to spread, stir in more milk 1 tablespoon at a time. The batter should be thick and spreadable.",
+"Bake. Transfer the batter to the prepared pan and smooth the top. Sprinkle with blueberries as desired and press them lightly into the batter. Bake for about 40 minutes, or until the center is set and a toothpick inserted into the middle comes out without wet batter.",
+"Cool. Let the loaf cool in the pan for 10 minutes. Transfer onto a wire rack and cool completely before slicing."
+],
+"servings": "6 6 servings",
+"nut": {
+"kcal": 387.0,
+"protein": 20.0,
+"carbs": 55.0,
+"fat": 11.0,
+"fibre": 9.0,
+"iron": 6.0,
+"calcium": 173.0,
+"potassium": 708.0,
+"vitA": 28.9,
+"vitC": 2.1,
+"sodium": 140.0,
+"satfat": 2.0,
+"sugar": 18.0
+},
+"nutEst": true,
+"nutCov": 0.64,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/pumpkin-breakfast-baked-oatmeal-feature.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 50,
+"tags": [
+"High-Protein",
+"Gluten-Free"
+],
+"ing": [
+{
+"text": "1 1/2 cups rolled oats",
+"names": [
+"rolled oats"
+],
+"opt": false,
+"q": 1.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "½ cup chickpea flour",
+"names": [
+"chickpea flour"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "¼ cup hemp hearts",
+"names": [
+"hemp hearts"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 teaspoons baking powder",
+"names": [
+"baking powder"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon baking soda",
+"names": [
+"baking soda"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 teaspoons pumpkin pie spice",
+"names": [
+"pumpkin pie spice"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tablespoon chia seeds",
+"names": [
+"chia seeds"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "¾ cup pure unsweetened pumpkin purée",
+"names": [
+"pure unsweetened pumpkin purée"
+],
+"opt": false,
+"q": 0.75,
+"u": "cup",
+"c": null
+},
+{
+"text": "¾ cup unsweetened Greek-style yogurt",
+"names": [
+"unsweetened greek-style yogurt"
+],
+"opt": false,
+"q": 0.75,
+"u": "cup",
+"c": null
+},
+{
+"text": "6 to 7 Medjool dates (pitted)",
+"names": [
+"to 7 medjool dates"
+],
+"opt": false,
+"q": 7.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 teaspoon vanilla extract",
+"names": [
+"vanilla extract"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Zest of small lemon",
+"names": [
+"zest of small lemon"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tablespoon fresh lemon juice",
+"names": [
+"fresh lemon juice"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ cup unsweetened nondairy milk (plus more as needed)",
+"names": [
+"unsweetened nondairy milk"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "¼ cup unsalted shelled pumpkin seeds (pepitas)",
+"names": [
+"unsalted shelled pumpkin seeds"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "Blueberries (for topping (frozen or fresh))",
+"names": [
+"blueberries )"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662289,
+"desc": "Pumpkin Breakfast Oatmeal bakes into a sliceable loaf with plant protein, fiber, iron, and magnesium. Dairy-free, and great for meal prep.",
+"subs": [
+{
+"for": "yogurt",
+"use": [
+"any plain",
+"unsweetened yogurt"
+]
+},
+{
+"for": "milk",
+"use": [
+"plain unsweetened milk"
+]
+},
+{
+"for": "pumpkin seeds",
+"use": [
+"unsalted sunflower seeds for a similar crunch"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 4,
+"freeze": true
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Bread",
+"Breakfast",
+"Cholesterol Lowering Meals",
+"Healthy Vegan Treats",
+"High-Protein Vegan Meals"
 ]
 },
 {
@@ -91578,6 +93272,231 @@
 "temp": "hot"
 },
 {
+"url": "https://www.youtube.com/watch?v=F1b22pjLWSs",
+"title": "The Ultimate Roast Parsnips | Day 6 of The 12 Days of Christmas Cooking",
+"steps": [
+"Preheat the oven to 200°C fan (220°C conventional / 400°F).",
+"Peel the parsnips and cut into evenly sized batons or quarters lengthways.",
+"Bring a large pan of salted water to the boil and add the bicarbonate of soda. Add the parsnips and simmer for 5–8 minutes until the outside is beginning to soften but the centres are still holding their shape.",
+"Drain carefully and let steam dry for 5-10 minutes.",
+"Give the parsnips a shake in the pan to rough up the edges.",
+"Mix the polenta, nutritional yeast, granulated garlic, rosemary, salt and black pepper together.",
+"Toss the parsnips with a little olive oil, then sprinkle over the polenta mixture, turning until evenly coated.",
+"Heat the remaining olive oil in a large roasting tray in the oven for 10-15 minutes. Carefully add the parsnips and turn to coat in the hot oil.",
+"Roast for 30–40 minutes, turning once or twice, until deeply golden and crispy.",
+"Air Fryer: Cook at 190°C for 18–22 minutes, turning halfway through, until golden and crispy. Cook in batches to avoid overcrowding and allow the hot air to circulate. Add a little extra cooking time if needed for a deeper golden crust.",
+"Warming Spiced, Maple & Brown Sugar Roasted Parsnips",
+"Prep Time: 10 minutes",
+"Cook Time: 35–40 minutes",
+"Servings: 4–6",
+"Ingredients",
+"Parsnips",
+"g parsnips (about 1¾ lb)",
+"¼ tsp bicarbonate of soda",
+"ml olive oil (2 tbsp)",
+"Salt and freshly ground black pepper",
+"Maple, Brown Sugar & Spice Glaze",
+"g soft brown sugar or muscovado sugar (2 tbsp)",
+"ml maple syrup (2 tbsp)",
+"tsp sweet paprika",
+"tsp ground coriander",
+"½ tsp ground ginger",
+"¼ to ½  tsp ground fennel",
+"¼ tsp freshly grated nutmeg",
+"¼ tsp ground cinnamon",
+"tbsp olive oil",
+"Method",
+"Preheat the oven to 200°C fan (220°C conventional / 400°F).",
+"Peel the parsnips and cut into evenly sized batons or quarters lengthways. Bring a large pan of salted water to the boil. Add the parsnips and parboil for 5–8 minutes, until just beginning to soften.",
+"Drain and let steam dry for 5-10 minutes.",
+"Toss the parsnips with olive oil, salt and freshly ground black pepper.",
+"Arrange on a large baking tray and roast for 20 minutes, until beginning to colour.",
+"Mix the brown sugar, maple syrup, paprika, coriander, ginger, fennel, nutmeg, cinnamon and olive oil together to make a thick glaze.",
+"Remove the parsnips from the oven, pour over the glaze and toss thoroughly to coat. Using tongs can help.",
+"Return to the oven for a further 10–15 minutes, turning once, until tender, sticky and beautifully caramelised.",
+"Air Fryer: Cook at 190°C for 15–18 minutes, turning halfway through, until beginning to soften and colour. Mix the brown sugar, maple syrup and spices together, add during the final 5 minutes and toss well. Continue cooking until tender and caramelised, keeping an eye on the sugar to prevent it from catching. Cook in batches if needed.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 4,
+"protein": 0.2,
+"carbs": 1.0,
+"fat": 0.0,
+"fibre": 0.4,
+"iron": 0.3,
+"calcium": 14.7,
+"potassium": 15.2,
+"vitA": 0.6,
+"vitC": 0.5,
+"sodium": 291.1,
+"satfat": 0.0
+},
+"nutEst": true,
+"nutCov": 0.75,
+"image": "https://i3.ytimg.com/vi/F1b22pjLWSs/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Sides"
+],
+"ing": [
+{
+"text": "Parsnips",
+"names": [
+"parsnips"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "800g parsnips (about 1¾ lb)",
+"names": [
+"800g parsnips"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "¼ tsp bicarbonate of soda",
+"names": [
+"bicarbonate of soda"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Salt, for the cooking water",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Polenta Crust",
+"names": [
+"polenta crust"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "50g fine or medium polenta (⅓ cup)",
+"names": [
+"50g fine",
+"polenta"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "20g nutritional yeast (¼ cup)",
+"names": [
+"20g nutritional yeast"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 tsp granulated garlic",
+"names": [
+"granulated garlic"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tbsp fresh rosemary, finely chopped (Or 1 tsp dried rosemary)",
+"names": [
+"fresh rosemary"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ tsp salt",
+"names": [
+"salt"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Freshly ground black pepper",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "For Roasting",
+"names": [
+""
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "60ml olive oil (¼ cup)",
+"names": [
+"60ml olive oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Flaky salt, to finish",
+"names": [
+"flaky salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1796662299,
+"desc": "Crispy and savoury rosemary and polenta crusted parsnips or warming spiced brown sugar roasted parsnips. Click/press on *more* for the recipes. Join…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "hot"
+},
+{
 "url": "https://cookingforpeanuts.com/tiramisu-oats/",
 "title": "Tiramisu Oats (Overnight Oats or Stovetop) Recipe",
 "steps": [
@@ -97652,9 +99571,7 @@
 },
 "blender": true,
 "temp": "either",
-"cats": [
-"Vegan Dips & Condiments"
-]
+"cats": []
 },
 {
 "url": "https://cookingforpeanuts.com/high-protein-vegan-artichoke-dip/",
@@ -99630,6 +101547,140 @@
 "cats": [
 "Cholesterol Lowering Meals",
 "Dressing",
+"Vegan Dips & Condiments"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/vegan-cheese-sauce/",
+"title": "Vegan Cheese Sauce Recipe",
+"steps": [
+"Blend the soaked, drained cashews, silken tofu, soy milk, tapioca starch, nutritional yeast, lemon juice, white miso, garlic powder, and salt to taste until smooth.",
+"Simmer over low heat. Pour into a small saucepan and stir constantly over medium-low heat until thick and glossy."
+],
+"servings": "8 8 servings",
+"nut": {
+"kcal": 81.0,
+"protein": 4.0,
+"carbs": 7.0,
+"fat": 5.0,
+"fibre": 1.0,
+"iron": 1.0,
+"calcium": 31.0,
+"potassium": 162.0,
+"vitA": 15.0,
+"vitC": 1.6,
+"sodium": 63.0,
+"satfat": 1.0,
+"sugar": 1.0
+},
+"nutEst": true,
+"nutCov": 0.88,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/11/vegan-cheese-sauce-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 15,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "½ cup raw cashews",
+"names": [
+"raw cashews"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "7 ounces silken tofu",
+"names": [
+"silken tofu"
+],
+"opt": false,
+"q": 7.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "½ cup unsweetened nondairy milk",
+"names": [
+"unsweetened nondairy milk"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons tapioca starch",
+"names": [
+"tapioca starch"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 tablespoons nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon lemon juice",
+"names": [
+"lemon juice"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 teaspoons white miso",
+"names": [
+"white miso"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+}
+],
+"t": 1796662298,
+"desc": "This cholesterol-friendly vegan cheese sauce gets its creaminess from silken tofu and cashews, which provide mostly unsaturated fats. Oil-free and…",
+"subs": [],
+"prep": {
+"flags": [
+"soak"
+],
+"days": 3,
+"freeze": false
+},
+"blender": true,
+"temp": "either",
+"cats": [
+"Cholesterol Lowering Meals",
+"Tofu",
+"Tofu Basics",
 "Vegan Dips & Condiments"
 ]
 },
@@ -111129,7 +113180,7 @@
 "c": null
 }
 ],
-"t": 1796057214,
+"t": 1796662299,
 "desc": "With one base recipe you can create 3 delicious meals. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
