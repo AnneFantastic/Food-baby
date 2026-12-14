@@ -149,266 +149,6 @@
 "temp": "hot"
 },
 {
-"url": "https://cookingforpeanuts.com/15-minute-lentil-veggie-curry/",
-"title": "15-Minute Lentil Veggie Curry",
-"steps": [
-"Cook the lentils: In a small saucepan, combine the lentils with 2 ½ cups water. Bring to a simmer and cook for about 10 minutes, or until the lentils are al dente, adding more water as needed to keep the lentils submerged. Drain and set aside.",
-"Make the spice mix: Meanwhile, in a small bowl, combine the curry powder, cumin, coriander, paprika, and turmeric. Set aside.",
-"Cook the aromatics and spices: Heat the oil in a medium saucepan over medium-high heat. Cook the onion for about 3 minutes, or until translucent. Add the garlic, ginger, and spice mix. Cook for one minute more, stirring constantly.",
-"Add liquids and sweet potato: Add the coconut milk, vegetable broth, tomato puree, and sweet potato and stir to combine. Reduce the heat to a simmer and cook for about 10 minutes, or until the sweet potato is just fork tender. Add more broth as needed to keep the sweet potato submerged.",
-"Add lentils, spinach and season: Stir in the cooked lentils, and spinach and cook until warmed through. Add lime juice to taste. Mix in the garam maslala, and season with salt. Garnish with cilantro."
-],
-"servings": "5 5 people",
-"nut": {
-"kcal": 417.0,
-"protein": 11.0,
-"carbs": 38.0,
-"fat": 27.0,
-"fibre": 14.0,
-"iron": 5.0,
-"calcium": 80.0,
-"potassium": 903.0,
-"vitA": 580.8,
-"vitC": 17.0,
-"sodium": 63.0,
-"satfat": 19.0,
-"sugar": 8.0
-},
-"nutEst": true,
-"nutCov": 1.0,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2021/09/15-Minute-Lentil-Veggie-Curry-1.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 22,
-"tags": [
-"High-Protein",
-"Oil-Free"
-],
-"ing": [
-{
-"text": "2/3 cup dried brown lentils (or green or Puy)",
-"names": [
-"dried brown lentils"
-],
-"opt": false,
-"q": 0.6666666666666666,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 tablespoons neutral flavored cooking oil",
-"names": [
-"neutral flavored cooking oil"
-],
-"opt": false,
-"q": 2.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 small yellow onion (diced (about 1 cup))",
-"names": [
-"yellow onion )"
-],
-"opt": false,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "4 garlic cloves (minced)",
-"names": [
-"garlic cloves"
-],
-"opt": false,
-"q": 4.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "1 inch ginger (grated)",
-"names": [
-"ginger"
-],
-"opt": false,
-"q": 1.0,
-"u": "inch",
-"c": null
-},
-{
-"text": "1 tablespoon curry powder",
-"names": [
-"curry powder"
-],
-"opt": false,
-"q": 1.0,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 teaspoon ground cumin",
-"names": [
-"ground cumin"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "½ teaspoon ground coriander",
-"names": [
-"ground coriander"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "½ teaspoon sweet paprika",
-"names": [
-"sweet paprika"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "½ teaspoon turmeric",
-"names": [
-"turmeric"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "14 ounces unsweetened coconut milk (canned)",
-"names": [
-"unsweetened coconut milk"
-],
-"opt": false,
-"q": 14.0,
-"u": "oz",
-"c": null
-},
-{
-"text": "1 cup vegetable broth (plus more as needed)",
-"names": [
-"vegetable broth"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "½ cup tomato puree (or strained tomatoes or tomato passata)",
-"names": [
-"tomato puree"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "¾ pound sweet potato ((about 2 small) peeled, cut into 1-inch pieces)",
-"names": [
-"sweet potato peeled"
-],
-"opt": false,
-"q": 0.75,
-"u": "lb",
-"c": 2
-},
-{
-"text": "2 cups baby spinach (packed )",
-"names": [
-"baby spinach"
-],
-"opt": false,
-"q": 2.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "Fresh lime juice (to taste)",
-"names": [
-"fresh lime juice"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-},
-{
-"text": "2 teaspoons garam masala",
-"names": [
-"garam masala"
-],
-"opt": false,
-"q": 2.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "Salt (to taste)",
-"names": [
-"salt"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-},
-{
-"text": "¼ cup chopped cilantro (for garnish)",
-"names": [
-"chopped cilantro"
-],
-"opt": false,
-"q": 0.25,
-"u": "cup",
-"c": null
-}
-],
-"t": 1794232094,
-"desc": "A quick & easy weeknight curry, 15-Minute Lentil Veggie Curry is vegan, budget & pantry-friendly, deliciously creamy, with an oil-free option.",
-"subs": [
-{
-"for": "neutral cooking oil",
-"use": [
-"broth to cook the aromatics for an oil-free curry"
-]
-},
-{
-"for": "coconut milk",
-"use": [
-"lite coconut milk to reduce saturated fat",
-"though it won't be as creamy"
-]
-}
-],
-"prep": {
-"flags": [],
-"days": 3,
-"freeze": true
-},
-"blender": true,
-"temp": "hot",
-"cats": [
-"Asian",
-"Cruciferous",
-"Curry",
-"Dinner",
-"Lentil"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/homemade-crackers-gluten-free/",
 "title": "2-Ingredient Homemade Crackers",
 "steps": [
@@ -563,6 +303,178 @@
 "Side Dish",
 "Thanksgiving"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=RqwI0Bq4qZ4",
+"title": "3 Essential Christmas Sauces | Day 10 of The 12 Days of Christmas Cooking",
+"steps": [
+"Add the cranberries, orange juice, water, sugar, orange zest, cinnamon stick, cloves, chili and ginger and simmer gently for 10–15 minutes, stirring occasionally, until the cranberries begin to burst and the sauce thickens.",
+"Remove from the heat while the sauce still has a little movement, as it will thicken further as it cools.",
+"Remove the whole spices, then allow to cool before transferring to a sterilised jar.",
+"Creamy Garlic & Thyme Bread Sauce",
+"Ingredients",
+"ml unsweetened soya milk",
+"small onion, peeled and quartered",
+"garlic cloves, sliced",
+"bay leaves",
+"cloves",
+"tsp dried thyme, ½ tsp fresh",
+"g fresh white breadcrumbs",
+"g vegan butter",
+"½ tsp Dijon mustard",
+"Freshly grated nutmeg, to taste",
+"Salt and black pepper, to taste",
+"Method",
+"Add the soya milk, onion, garlic, bay leaves, cloves and sage to a saucepan. Gently bring to a simmer, then remove from the heat, cover and leave to infuse for 20–30 minutes.",
+"Strain the infused milk into a clean saucepan, discarding the aromatics.",
+"Place over a low heat and gradually stir in the breadcrumbs. Cook gently for 5–8 minutes, stirring regularly, until the breadcrumbs soften and the sauce becomes thick and creamy.",
+"Stir through the vegan butter and Dijon mustard. Season with freshly grated nutmeg, salt and black pepper to taste.",
+"Add a splash more milk if needed to achieve your preferred consistency.",
+"Chocolate & Orange Sauce",
+"Ingredients",
+"g cocoa powder",
+"g caster sugar",
+"ml water",
+"ml coconut milk",
+"¼ tsp salt",
+"Zest of 1 orange",
+"tsp vanilla extract",
+"Method",
+"Add the cocoa powder and sugar to a cold saucepan and whisk together until there are no lumps.",
+"Gradually whisk in the water and coconut milk until smooth. Add the salt and orange zest.",
+"Bring to a gentle boil over medium heat, whisking regularly.",
+"Reduce the heat and simmer for around 30 seconds, stirring constantly.",
+"Remove from the heat and stir through the vanilla extract.",
+"Allow to cool before transferring to a sterilised jar. Store in the fridge.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {},
+"nutEst": false,
+"nutCov": 0,
+"image": "https://i3.ytimg.com/vi/RqwI0Bq4qZ4/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Dessert & Treats",
+"Dips & Sauces",
+"Bread"
+],
+"ing": [
+{
+"text": "300g fresh or frozen cranberries",
+"names": [
+"300g fresh",
+"frozen cranberries"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "100-125g light brown sugar",
+"names": [
+"100-125g light brown sugar"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Juice of one orange, roughly 100ml",
+"names": [
+"juice of one orange"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Zest of 1 orange",
+"names": [
+"zest of 1 orange"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 cinnamon stick",
+"names": [
+"cinnamon stick"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 cloves",
+"names": [
+"cloves"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "10g fresh ginger, zested",
+"names": [
+"10g fresh ginger"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "½ tsp fresh chili, finely chopped",
+"names": [
+"fresh chili"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "50ml water",
+"names": [
+"50ml water"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Pinch of salt",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "pinch",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Sweet and tart cranberry sauce, creamy spiced bread sauce and an addicitve chocolate orange sauce. Click/press on *more* for the recipes. Join the…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "either"
 },
 {
 "url": "https://cookingforpeanuts.com/frozen-yogurt-bars/",
@@ -6631,7 +6543,8 @@
 "author": "Nisha Melvani, RDN",
 "minutes": 40,
 "tags": [
-"High-Protein"
+"High-Protein",
+"Oil-Free"
 ],
 "ing": [
 {
@@ -6746,13 +6659,15 @@
 "c": null
 }
 ],
-"t": 1794233054,
-"desc": "Light and creamy Beetroot Salad with Yogurt is dairy-free and protein-packed, with beets to support heart health and boost longevity.",
+"t": 1797286631,
+"desc": "Beetroot Salad with Yogurt features tender, sweet beets in a creamy yogurt dressing with garlic and fresh dill. Dairy-free and oil-free.",
 "subs": [
 {
-"for": "beets",
+"for": "beetroot",
 "use": [
-"golden beets instead"
+"golden beets instead",
+"vacuum-packed",
+"precooked beets to save time"
 ]
 },
 {
@@ -6771,8 +6686,8 @@
 ],
 "prep": {
 "flags": [],
-"days": 4,
-"freeze": false
+"days": 3,
+"freeze": true
 },
 "blender": false,
 "temp": "either",
@@ -8223,7 +8138,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Maple, orange and rosemary roasted carrots or mustard, roasted garlic and thyme carrots Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -14360,6 +14275,303 @@
 "Curry",
 "Dinner"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=s6ZLgN0JQRs",
+"title": "Chefs Secrets to the Perfect Leek & Potato Soup | Day 8 of The 12 Days of Christmas Cooking",
+"steps": [
+"Soak the red lentils in cold water for 60 minutes, then drain and rinse.",
+"Take the outer leek leaves and wrap them around the thyme, bay leaves and parsley stalks to make a bouquet garni. Tie securely with kitchen string.",
+"Heat the olive oil and plant-based butter in a large saucepan over a medium-low heat. Add the onion and sliced leeks, season with a little salt and cook with the lid on for 5–10 minutes, stirring occasionally, until softened.",
+"Add 2 of the grated garlic cloves and cook for another minute.",
+"Add the potatoes, soaked lentils, vegetable stock (starting with 750ml) and bouquet garni. Bring to a gentle simmer, cover with a lid and cook for 20–25 minutes until the potatoes and lentils are completely tender.",
+"Add the remaining garlic clove around 5 minutes before the end of cooking.",
+"Meanwhile, heat a generous drizzle of olive oil in a large frying pan over a medium heat. Add the cubed bread and fry for 5–8 minutes, tossing regularly, until golden and crispy on all sides. Add the vegan butter, thyme and nutritional yeast and cook for another 30-60  seconds. Remove from the pan and season with a little flaky sea salt.",
+"Remove the bouquet garni from the soup. Add the soya milk and nutritional yeast, then blend until completely smooth and creamy.",
+"Season to taste with salt and white pepper. Add extra vegetable stock if needed to reach your preferred consistency.",
+"Serve hot with a generous scattering of crispy croutons and finely chopped fresh chives.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 54,
+"protein": 1.9,
+"carbs": 4.3,
+"fat": 3.6,
+"fibre": 1.1,
+"iron": 0.3,
+"calcium": 11.8,
+"potassium": 71.7,
+"vitA": 0.0,
+"vitC": 2.6,
+"sodium": 3.0,
+"satfat": 0.5
+},
+"nutEst": true,
+"nutCov": 0.62,
+"image": "https://i4.ytimg.com/vi/s6ZLgN0JQRs/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Soup & Stew",
+"Lentils"
+],
+"ing": [
+{
+"text": "50g (3½ tbsp) plant-based butter, plus a little extra to finish",
+"names": [
+"50g plant-based butter"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp olive oil",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 medium onion, finely diced",
+"names": [
+"onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "3 garlic cloves, finely grated or zested",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 3.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "550g (4–5 medium) leeks, including the dark green parts, sliced and washed thoroughly",
+"names": [
+"550g leeks"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "500g peeled floury potatoes, cut into 1cm cubes",
+"names": [
+"500g peeled floury potatoes"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "50g (¼ cup) red lentils, soaked in cold water for 60 minutes and drained",
+"names": [
+"50g red lentils"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "750ml–1 litre (3¼–4¼ cups) vegetable stock, depending on desired thickness",
+"names": [
+"750ml–1 litre vegetable stock"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "150ml (⅔ cup) unsweetened soya milk",
+"names": [
+"150ml unsweetened soya milk"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 tbsp nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Salt and white pepper",
+"names": [
+"salt and white pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Bouquet Garni",
+"names": [
+"bouquet garni"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Outer leek leaves",
+"names": [
+"outer leek leaves"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "5 sprigs fresh thyme",
+"names": [
+"sprigs fresh thyme"
+],
+"opt": false,
+"q": 5.0,
+"u": "sprig",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "A few parsley stalks",
+"names": [
+"a few parsley stalks"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Croutons & To Finish",
+"names": [
+"croutons & to finish"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "200g stale white bread, cut into small cubes",
+"names": [
+"200g stale white bread"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Olive oil, for frying",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tsp vegan butter",
+"names": [
+"vegan butter"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tbsp nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Dried thyme",
+"names": [
+"dried thyme"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Flaky sea salt",
+"names": [
+"flaky sea salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Fresh chives, finely chopped",
+"names": [
+"fresh chives"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Creamy leek & potato soup with crunchy croutons, the perfect Christmas starter. Click/press on *more* for the recipes. Join the Earthy Goodness…",
+"subs": [],
+"prep": {
+"flags": [
+"soak"
+],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
 },
 {
 "url": "https://cookingforpeanuts.com/cherry-tomato-salad-with-lentils/",
@@ -25950,6 +26162,155 @@
 ]
 },
 {
+"url": "https://www.youtube.com/watch?v=T7VMBNU0KYU",
+"title": "Crispy Vegan Yorkshire Puddings | Day 11 of The 12 Days of Christmas Cooking",
+"steps": [
+"Mix the soy milk with the apple cider vinegar and leave for 5–10 minutes.",
+"Whisk together the plain flour, chickpea flour, kala namak and turmeric. - Add the soy milk mixture, whisking until mostly smooth.",
+"Leave the batter to rest for 20–30 minutes in the fridge.",
+"Sieve in the baking powder and gently whisk until evenly incorporated.",
+"Add the aquafaba to a clean bowl and whisk vigorously for approximately 1 minute until frothy.",
+"Gently fold the aquafaba into the batter.",
+"Preheat the oven to 230°C fan (450°F). Place a muffin tin in the oven for 10 minutes to heat up.",
+"Carefully remove the tray and add approximately 1½ tsp oil to each compartment. Return to the oven for 20–25 minutes until the oil is very hot.",
+"Carefully pour the batter into the hot oil, filling each compartment halfway to two-thirds full.",
+"Bake for approximately 20 minutes at 230°C fan, keeping an eye on the puddings during this first baking stage. If they're browning too quickly on top, reduce the temperature to 200°C fan (400°F) but only after 10 mins of cooking.",
+"Once risen and golden, you can carefully make a small hole in the centre of each pudding to release the steam. This is optional, and you can leave them whole if preferred.",
+"Return to the oven at 180°C fan (350°F) for a further 20 minutes to dry out the centres.",
+"Transfer to a wire rack and allow to cool sufficiently before cutting into them. This final cooling time is important to ensure the insides aren't gummy.",
+"Cheffy Tip:  Resist the temptation to cut into them straight away! Allowing the Yorkshire puddings to cool properly helps the inside finish setting. 💚",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 1,
+"protein": 0.0,
+"carbs": 0.2,
+"fat": 0.0,
+"fibre": 0.1,
+"iron": 0.1,
+"calcium": 0.2,
+"potassium": 3.8,
+"vitA": 0.0,
+"vitC": 0.1,
+"sodium": 0.0,
+"satfat": 0.0
+},
+"nutEst": true,
+"nutCov": 0.67,
+"image": "https://i1.ytimg.com/vi/T7VMBNU0KYU/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Dessert & Treats",
+"Chickpeas"
+],
+"ing": [
+{
+"text": "120g plain flour (1 cup)",
+"names": [
+"120g plain flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "40g chickpea flour (⅓ cup)",
+"names": [
+"40g chickpea flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 tsp baking powder",
+"names": [
+"baking powder"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ tsp kala namak (optional, for an eggy flavour)",
+"names": [
+"kala namak"
+],
+"opt": true,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "⅛ tsp ground turmeric",
+"names": [
+"ground turmeric"
+],
+"opt": false,
+"q": 0.125,
+"u": "tsp",
+"c": null
+},
+{
+"text": "260ml unsweetened soy milk, ideally without emulsifiers or stabilisers, at room temperature (1 cup + 1 tbsp)",
+"names": [
+"260ml unsweetened soy milk"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "60ml aquafaba (¼ cup)",
+"names": [
+"60ml aquafaba"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 tsp apple cider vinegar",
+"names": [
+"apple cider vinegar"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Vegetable, sunflower or rapeseed oil, for cooking",
+"names": [
+"vegetable"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Perfect crispy and fluffy plant-based yorkshire puddings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": false,
+"temp": "either"
+},
+{
 "url": "https://cookingforpeanuts.com/asian-crunch-salad-with-tempeh/",
 "title": "Crunch Salad with Tempeh",
 "steps": [
@@ -28495,6 +28856,105 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/date-paste-caramel/",
+"title": "Date Paste & Date Caramel Sauce Recipe",
+"steps": [
+"Soften the dates (optional): If your dates are very firm or you don’t have a high-speed blender, transfer the pitted dates to a small saucepan and cover with water. Bring to a simmer, turn off the heat, and set aside for 10 minutes. Drain well and let cool slightly.",
+"Blend: Transfer the pitted dates, ½ cup fresh water, and vanilla extract to a blender or food processor. Blend until smooth and creamy, stopping to scrape down the sides as needed.",
+"Adjust the consistency: Add more water, 1 tablespoon at a time, only if needed to facilitate blending. The finished date paste should be thick and spreadable.",
+"For date caramel sauce (optional): Blend ½ cup of the prepared date paste with 1 tablespoon of unsweetened nondairy milk. Gradually add more milk until you reach your desired consistency."
+],
+"servings": "8 8 servings",
+"nut": {
+"kcal": 85.0,
+"protein": 1.0,
+"carbs": 23.0,
+"fat": 0.0,
+"fibre": 2.0,
+"iron": 0.3,
+"calcium": 20.0,
+"potassium": 210.0,
+"vitA": 0.0,
+"vitC": 0.0,
+"sodium": 1.0,
+"satfat": 0.0,
+"sugar": 20.0
+},
+"nutEst": true,
+"nutCov": 0.5,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/date-caramel-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 10,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "10 large Medjool dates (pitted (200 g))",
+"names": [
+"medjool dates )"
+],
+"opt": false,
+"q": 10.0,
+"u": "",
+"c": null
+},
+{
+"text": "1/2 cup water (120 mL, plus more as needed (for blending))",
+"names": [
+"water )"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 teaspoon vanilla extract (5 mL)",
+"names": [
+"vanilla extract"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 to 3 tablespoons unsweetened nondairy milk (per ½ cup date paste (15 to 45 mL))",
+"names": [
+"to 3 tablespoons unsweetened nondairy milk )"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1797286648,
+"desc": "Make homemade date paste with Medjool dates, water, and vanilla. This versatile whole-fruit sweetener is perfect for baking, oatmeal, smoothies, and…",
+"subs": [
+{
+"for": "deglet noor dates",
+"use": [
+"equal weight of pitted deglet noor dates"
+]
+}
+],
+"prep": {
+"flags": [],
+"days": 4,
+"freeze": true
+},
+"blender": true,
+"temp": "either",
+"cats": [
+"Healthy Vegan Treats",
+"Vegan Dips & Condiments"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/dense-bean-salad/",
 "title": "Dense Bean Salad",
 "steps": [
@@ -28895,6 +29355,193 @@
 "Side Dish",
 "Thanksgiving"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=vfCvMtPCZFY",
+"title": "Don't Think You Like Brussel Sprouts? Try These! | Day 7 of The 12 Days of Christmas Cooking",
+"steps": [
+"Preheat the oven to 220°C (200°C fan / 425°F).",
+"Trim the Brussels sprouts and cut them in half. Weigh out 500g once prepared. Place on a baking tray, drizzle with 2 tbsp olive oil and season with salt and black pepper. Toss to coat, then arrange cut-side down in a single layer.",
+"Roast for 20-25  minutes, until tender and nicely caramelised.",
+"Air fryer method: Preheat the air fryer to 200°C (400°F). Toss the prepared sprouts with olive oil, salt and black pepper. Arrange in a single layer with the flat sides facing upwards, as the heat comes from above",
+"Air fry for approximately 10-15 minutes, turning or shaking halfway through if needed, until tender and nicely browned. Cook in batches if necessary.",
+"Meanwhile, heat a large frying pan over medium-high heat. Add the mushrooms and chestnuts and cook for 8-10 minutes, until the mushrooms are golden and the chestnuts are browned and crispy.",
+"Add the soy sauce, maple syrup, smoked paprika, garlic powder, thyme and a good grind of black pepper. Stir well and cook for another 1 minute until everything is nicely coated and glossy.",
+"Add the roasted sprouts and toss with the smoky mushroom and chestnut mixture. Serve warm.",
+"Lemon, Garlic & Herb Shredded Brussels Sprouts",
+"Ingredients",
+"g Brussels sprouts (prepared weight) (approx. 1.1 lbs / 4 cups)",
+"tbsp olive oil",
+"garlic cloves, finely chopped",
+"g walnuts, roughly chopped",
+"Zest of 1 lemon",
+"tbsp lemon juice",
+"Small handful fresh parsley, chopped",
+"Salt and black pepper",
+"Method",
+"Trim the Brussels sprouts and finely shred using a sharp knife or food processor.",
+"Heat a large frying pan over medium heat. Add the walnuts and toast for 2–3 minutes, stirring regularly, until lightly golden. Remove from the pan and set aside.",
+"Add the olive oil to the pan, followed by the garlic. Cook gently for around 30 seconds until fragrant.",
+"Add the shredded Brussels sprouts, season with salt and black pepper and toss well. Cook for 5–7 minutes, stirring regularly, until softened but still retaining a little bite.",
+"Remove from the heat and stir through the lemon zest, lemon juice and fresh parsley.",
+"Finish with the toasted walnuts and serve warm.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 110,
+"protein": 0.5,
+"carbs": 4.6,
+"fat": 10.2,
+"fibre": 0.4,
+"iron": 0.4,
+"calcium": 10.5,
+"potassium": 48.4,
+"vitA": 14.6,
+"vitC": 0.0,
+"sodium": 220.2,
+"satfat": 1.4
+},
+"nutEst": true,
+"nutCov": 1.0,
+"image": "https://i3.ytimg.com/vi/vfCvMtPCZFY/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [],
+"ing": [
+{
+"text": "500g Brussels sprouts (prepared weight) (approx. 1.1 lbs / 4 cups halved)",
+"names": [
+"500g brussels sprouts"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 tbsp olive oil (30ml)",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Salt and black pepper",
+"names": [
+"salt and black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "200g chestnut mushrooms, cut into 1cm cubes (7oz / approx. 2 cups)",
+"names": [
+"200g chestnut mushrooms"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "150g cooked chestnuts, roughly chopped (5.3oz / approx. 1 cup)",
+"names": [
+"150g cooked chestnuts"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp olive oil (15ml)",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp soy sauce (15ml)",
+"names": [
+"soy sauce"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp maple syrup (15ml)",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tsp smoked paprika",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ tsp garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tsp fresh thyme leaves",
+"names": [
+"fresh thyme leaves"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Black pepper",
+"names": [
+"black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Smoky Mushroom & Chestnut Brussels Sprouts or Lemon, Garlic & Herb Shredded Brussels Sprouts Click/press on *more* for the recipes. Join the Earthy…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
 },
 {
 "url": "https://cookingforpeanuts.com/easy-6-ingredient-lentil-burgers/",
@@ -33021,7 +33668,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "A simple but delicious plant-based centrepiece, perfect for Thanksgiving or Christmas dinner. Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -36860,7 +37507,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Golden caramelised onions meet creamy cauliflower cheese, you're definitely going to want this on the table at Christmas Click/press on *more* for…",
 "subs": [],
 "prep": {
@@ -47359,6 +48006,220 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/chia-breakfast-pudding/",
+"title": "High-Protein Chia Pudding Recipe",
+"steps": [
+"Soak the chia seeds: In a large bowl or jar, stir the chia seeds into the non-dairy milk. Let sit for 5 minutes, then stir again well to prevent clumping. Cover and refrigerate for at least 2 hours or overnight until thickened.",
+"Prep the add-ins: On a cutting board, finely chop the dates, pistachios, and pumpkin seeds.",
+"Combine: Stir the chopped dates, pistachios, and pumpkin seeds into the chia mixture. Add the yogurt, hemp hearts, vanilla extract, cinnamon, and blueberries. Mix well, adding more nondairy milk until the desired texture is reached.",
+"Adjust: Add more sweetener or vanilla to taste."
+],
+"servings": "4 4 servings",
+"nut": {
+"kcal": 482.0,
+"protein": 27.0,
+"carbs": 39.0,
+"fat": 26.0,
+"fibre": 15.0,
+"iron": 8.0,
+"calcium": 399.0,
+"potassium": 610.0,
+"vitA": 61.5,
+"vitC": 4.4,
+"sodium": 125.0,
+"satfat": 3.0,
+"sugar": 16.0
+},
+"nutEst": true,
+"nutCov": 0.67,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/06/chia-breakfast-pudding-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 10,
+"tags": [
+"High-Protein"
+],
+"ing": [
+{
+"text": "2/3 cups chia seeds (or basil seeds)",
+"names": [
+"chia seeds"
+],
+"opt": false,
+"q": 0.6666666666666666,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 cups nondairy milk",
+"names": [
+"nondairy milk"
+],
+"opt": false,
+"q": 2.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 1/4 cup Greek style yogurt",
+"names": [
+"greek style yogurt"
+],
+"opt": false,
+"q": 1.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "3 Medjool dates (or add date syrup to taste)",
+"names": [
+"medjool dates"
+],
+"opt": false,
+"q": 3.0,
+"u": "",
+"c": null
+},
+{
+"text": "1/4 cup pistachios (optional)",
+"names": [
+"pistachios"
+],
+"opt": true,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/3 cup pumpkin seeds",
+"names": [
+"pumpkin seeds"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/3 cup hemp seeds",
+"names": [
+"hemp seeds"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 1/2 teaspoons vanilla extract",
+"names": [
+"vanilla extract"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 1/2 teaspoons cinnamon",
+"names": [
+"cinnamon"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 cup frozen blueberries",
+"names": [
+"frozen blueberries"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+}
+],
+"t": 1797286637,
+"desc": "High-Protein Chia Seed Pudding with creamy yogurt, sweet dates, and crunchy seeds. An easy overnight breakfast with 27 grams of protein.",
+"subs": [
+{
+"for": "chia seeds",
+"use": [
+"basil seeds instead"
+]
+},
+{
+"for": "dates",
+"use": [
+"with date syrup to taste"
+]
+},
+{
+"for": "pistachios",
+"use": [
+"with almonds",
+"walnuts",
+"cashews"
+]
+},
+{
+"for": "pumpkin seeds",
+"use": [
+"sunflower seeds",
+"pecans for a similar crunch"
+]
+},
+{
+"for": "greek-style yogurt",
+"use": [
+"any thick plant-based yogurt"
+]
+},
+{
+"for": "dates",
+"use": [
+"maple syrup",
+"date syrup",
+"figs",
+"prunes",
+"apricots"
+]
+},
+{
+"for": "blueberries",
+"use": [
+"raspberries",
+"apples",
+"mango for variety"
+]
+},
+{
+"for": "non-dairy milk",
+"use": [
+"any type"
+]
+}
+],
+"prep": {
+"flags": [
+"soak",
+"chill"
+],
+"days": 4,
+"freeze": false
+},
+"blender": false,
+"temp": "cold",
+"cats": [
+"Breakfast",
+"Chia Pudding",
+"Easy Vegan Recipes for Protein",
+"High-Protein Vegan Meals"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/high-protein-chickpea-quinoa-salad-jars/",
 "title": "High-Protein Chickpea Quinoa Salad Recipe",
 "steps": [
@@ -55903,6 +56764,7 @@
 "minutes": 30,
 "tags": [
 "High-Protein",
+"Oil-Free",
 "Gluten-Free"
 ],
 "ing": [
@@ -55967,7 +56829,7 @@
 "c": null
 }
 ],
-"t": 1794233514,
+"t": 1797286628,
 "desc": "This Homemade Red Lentil Gnocchi is gluten-free, vegan, and high in fiber and protein. No potatoes, no eggs, and surprisingly easy to make.",
 "subs": [],
 "prep": {
@@ -57137,221 +57999,6 @@
 "Meat",
 "Tofu",
 "Tofu Basics"
-]
-},
-{
-"url": "https://cookingforpeanuts.com/chia-breakfast-pudding/",
-"title": "How to Make High-Protein Chia Pudding Recipe",
-"steps": [
-"Soak the chia seeds: In a large bowl or jar, stir the chia seeds into the non-dairy milk. Let sit for 5 minutes, then stir again well to prevent clumping. Cover and refrigerate for at least 2 hours or overnight until thickened.",
-"Prep the add-ins: On a cutting board, finely chop the dates, pistachios, and pumpkin seeds.",
-"Combine: Stir the chopped dates, pistachios, and pumpkin seeds into the chia mixture. Add the yogurt, hemp hearts, vanilla extract, cinnamon, and blueberries. Mix well, adding more nondairy milk until the desired texture is reached.",
-"Adjust: Add more sweetener or vanilla to taste."
-],
-"servings": "4 4 servings",
-"nut": {
-"kcal": 482.0,
-"protein": 27.0,
-"carbs": 39.0,
-"fat": 26.0,
-"fibre": 15.0,
-"iron": 8.0,
-"calcium": 399.0,
-"potassium": 610.0,
-"vitA": 61.5,
-"vitC": 4.4,
-"sodium": 125.0,
-"satfat": 3.0,
-"sugar": 16.0
-},
-"nutEst": true,
-"nutCov": 0.67,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/06/chia-breakfast-pudding-featured.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 10,
-"tags": [
-"High-Protein",
-"Gluten-Free"
-],
-"ing": [
-{
-"text": "2/3 cups chia seeds (or basil seeds)",
-"names": [
-"chia seeds"
-],
-"opt": false,
-"q": 0.6666666666666666,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 cups nondairy milk",
-"names": [
-"nondairy milk"
-],
-"opt": false,
-"q": 2.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 1/4 cup Greek style yogurt",
-"names": [
-"greek style yogurt"
-],
-"opt": false,
-"q": 1.25,
-"u": "cup",
-"c": null
-},
-{
-"text": "3 Medjool dates (or add date syrup to taste)",
-"names": [
-"medjool dates"
-],
-"opt": false,
-"q": 3.0,
-"u": "",
-"c": null
-},
-{
-"text": "1/4 cup pistachios (optional)",
-"names": [
-"pistachios"
-],
-"opt": true,
-"q": 0.25,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/3 cup pumpkin seeds",
-"names": [
-"pumpkin seeds"
-],
-"opt": false,
-"q": 0.3333333333333333,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/3 cup hemp seeds",
-"names": [
-"hemp seeds"
-],
-"opt": false,
-"q": 0.3333333333333333,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 1/2 teaspoons vanilla extract",
-"names": [
-"vanilla extract"
-],
-"opt": false,
-"q": 1.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 1/2 teaspoons cinnamon",
-"names": [
-"cinnamon"
-],
-"opt": false,
-"q": 1.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1 cup frozen blueberries",
-"names": [
-"frozen blueberries"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-}
-],
-"t": 1794233737,
-"desc": "How to make high-protein chia pudding rich in fiber, calcium, and magnesium. An easy, satisfying breakfast with seeds, yogurt, and fruit.",
-"subs": [
-{
-"for": "chia seeds",
-"use": [
-"basil seeds instead"
-]
-},
-{
-"for": "dates",
-"use": [
-"with date syrup to taste"
-]
-},
-{
-"for": "pistachios",
-"use": [
-"with almonds",
-"walnuts",
-"cashews"
-]
-},
-{
-"for": "pumpkin seeds",
-"use": [
-"sunflower seeds",
-"pecans for a similar crunch"
-]
-},
-{
-"for": "greek-style yogurt",
-"use": [
-"any thick plant-based yogurt"
-]
-},
-{
-"for": "dates",
-"use": [
-"maple syrup",
-"date syrup",
-"figs",
-"prunes",
-"apricots"
-]
-},
-{
-"for": "blueberries",
-"use": [
-"raspberries",
-"apples",
-"mango for variety"
-]
-},
-{
-"for": "non-dairy milk",
-"use": [
-"any type"
-]
-}
-],
-"prep": {
-"flags": [
-"soak",
-"chill"
-],
-"days": null,
-"freeze": false
-},
-"blender": false,
-"temp": "cold",
-"cats": [
-"Breakfast",
-"Chia Pudding",
-"Easy Vegan Recipes for Protein",
-"High-Protein Vegan Meals"
 ]
 },
 {
@@ -58730,293 +59377,6 @@
 ]
 },
 {
-"url": "https://cookingforpeanuts.com/instant-pot-quinoa-lentil-curry/",
-"title": "Instant Pot Quinoa Lentil Curry",
-"steps": [
-"Transfer the water or broth to the inner pot. (If using bouillon cubes, add them to the water.)",
-"Add the rinsed quinoa and lentils, onion, garlic, ginger, tomato paste, turmeric, garam masala, red chili powder, cumin, black pepper, and zest of one-half lemon.",
-"Close the lid on the pot and turn to close it to the sealed position. Set the pressure to HIGH and the time to 6 minutes.",
-"Meanwhile, blend the soaked cashews, yogurt, cilantro, chili peppers (if using), and garlic.",
-"When the Instant Pot beeps, use Quick Release (QR) to release the remaining pressure. Open the lid.",
-"Stir in the kale. Add lemon juice and salt to taste. Add the yogurt sauce for serving.",
-"Follow the instructions for the Instant Pot, placing the ingredients into a large saucepan instead. Bring the liquid to a boil before reducing the heat to low. Simmer covered for about 20 minutes, or until the quinoa and lentils are fully cooked, stirring frequently. Add more broth or water as needed."
-],
-"servings": "4 4 servings",
-"nut": {
-"kcal": 298.0,
-"protein": 14.0,
-"carbs": 46.0,
-"fat": 8.0,
-"fibre": 11.0,
-"iron": 5.0,
-"calcium": 162.0,
-"potassium": 685.0,
-"vitA": 98.1,
-"vitC": 46.2,
-"sodium": 85.0,
-"satfat": 1.0,
-"sugar": 8.0
-},
-"nutEst": true,
-"nutCov": 0.94,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2024/09/quinoa-lentil-curry-instant-pot-feature.jpg",
-"source": "Cooking for Peanuts",
-"author": "Nisha Melvani, RDN",
-"minutes": 20,
-"tags": [
-"High-Protein"
-],
-"ing": [
-{
-"text": "4 cups water ((optional: add 1 low sodium bouillon cube, or use vegetable broth instead))",
-"names": [
-"water )"
-],
-"opt": true,
-"q": 4.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/2 cup quinoa (dry, rinsed)",
-"names": [
-"quinoa"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/2 cup red lentils (dry, rinsed)",
-"names": [
-"red lentils"
-],
-"opt": false,
-"q": 0.5,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 small onion (small dice)",
-"names": [
-"onion"
-],
-"opt": false,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "3 cloves garlic (minced)",
-"names": [
-"cloves garlic"
-],
-"opt": false,
-"q": 3.0,
-"u": "clove",
-"c": null
-},
-{
-"text": "1/2 inch ginger (minced)",
-"names": [
-"ginger"
-],
-"opt": false,
-"q": 0.5,
-"u": "inch",
-"c": null
-},
-{
-"text": "1 1/2 tablespoons tomato paste",
-"names": [
-"tomato paste"
-],
-"opt": false,
-"q": 1.5,
-"u": "tbsp",
-"c": null
-},
-{
-"text": "1 teaspoon turmeric",
-"names": [
-"turmeric"
-],
-"opt": false,
-"q": 1.0,
-"u": "tsp",
-"c": null
-},
-{
-"text": "3/4 teaspoon garam masala",
-"names": [
-"garam masala"
-],
-"opt": false,
-"q": 0.75,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/2 teaspoon red chili powder",
-"names": [
-"red chili powder"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "1/2 teaspoon ground cumin",
-"names": [
-"ground cumin"
-],
-"opt": false,
-"q": 0.5,
-"u": "tsp",
-"c": null
-},
-{
-"text": "Pinch of black pepper",
-"names": [
-"black pepper"
-],
-"opt": false,
-"q": null,
-"u": "pinch",
-"c": null
-},
-{
-"text": "1 small lemon (zest and juice)",
-"names": [
-"lemon"
-],
-"opt": false,
-"q": 1.0,
-"u": "",
-"c": null
-},
-{
-"text": "2 cups chopped kale",
-"names": [
-"chopped kale"
-],
-"opt": false,
-"q": 2.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "Salt or salt substitute (to taste)",
-"names": [
-"salt",
-"salt substitute"
-],
-"opt": false,
-"q": null,
-"u": "",
-"c": null
-},
-{
-"text": "1/3 cup raw cashews (or sunflower seeds, boiled in water for 5 minutes)",
-"names": [
-"raw cashews"
-],
-"opt": false,
-"q": 0.3333333333333333,
-"u": "cup",
-"c": null
-},
-{
-"text": "1 cup unsweetened nondairy yogurt ((soy, almond, cashew, coconut))",
-"names": [
-"unsweetened nondairy yogurt )"
-],
-"opt": false,
-"q": 1.0,
-"u": "cup",
-"c": null
-},
-{
-"text": "1/4 cup chopped cilantro (or parsley)",
-"names": [
-"chopped cilantro"
-],
-"opt": false,
-"q": 0.25,
-"u": "cup",
-"c": null
-},
-{
-"text": "2 small whole Calabrian chili peppers (or one red chili pepper, stem and seeds removed (optional))",
-"names": [
-"whole calabrian chili peppers )"
-],
-"opt": true,
-"q": 2.0,
-"u": "",
-"c": null
-},
-{
-"text": "1 clove garlic",
-"names": [
-"clove garlic"
-],
-"opt": false,
-"q": 1.0,
-"u": "clove",
-"c": null
-}
-],
-"t": 1794233967,
-"desc": "Fast and flavorful, this 6-minute Instant Pot Quinoa Lentil Curry, packed with anti-inflammatory ingredients, will boost your health!",
-"subs": [
-{
-"for": "cilantro",
-"use": [
-"with parsley as needed"
-]
-},
-{
-"for": "kale",
-"use": [
-"spinach",
-"collards",
-"thinly sliced green cabbage instead"
-]
-},
-{
-"for": "dried herbs",
-"use": [
-"marjoram",
-"oregano",
-"thyme",
-"basil",
-"herbs you have on hand"
-]
-}
-],
-"prep": {
-"flags": [
-"soak"
-],
-"days": null,
-"freeze": false
-},
-"blender": true,
-"temp": "hot",
-"cats": [
-"Cholesterol Lowering Meals",
-"Cruciferous",
-"Dinner",
-"High-Protein Vegan Meals",
-"Lentil",
-"Quinoa",
-"Soup & Stew"
-]
-},
-{
 "url": "https://cookingforpeanuts.com/seaweed-salad-dressing/",
 "title": "Japanese Seaweed Salad Dressing Recipe",
 "steps": [
@@ -59630,6 +59990,276 @@
 "Cruciferous",
 "Holiday",
 "Salad",
+"Thanksgiving",
+"Veggie Bowls"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/kale-butternut-squash-salad/",
+"title": "Kale Butternut Squash Salad Recipe",
+"steps": [
+"Prep the squash. Preheat the oven to 425°F (220°C). Line a large rimmed baking sheet with parchment paper. Toss the squash with the olive oil or balsamic vinegar, garlic powder, salt, and black pepper. Spread it in a single layer, using a second pan if needed.",
+"Roast the squash and garlic. Slice the top off the garlic head to expose the cloves. Set it on parchment or foil, drizzle the cut side with 1 teaspoon water or olive oil, and wrap tightly. Set it on the center of the baking sheet with the squash. Roast for 30 to 40 minutes, flipping the squash halfway through. Remove the squash when it’s fork-tender and golden at the edges. If the garlic cloves still feel firm, give them another 5 to 10 minutes. Let both cool slightly.",
+"Make the dressing. Squeeze the roasted garlic cloves into a bowl and mash with a fork. Whisk in the tahini, lemon juice, Dijon, shallot, and maple syrup. Add ice water, then whisk in more, 1 tablespoon at a time, until the dressing pours in a steady ribbon. Season with black pepper to taste. Taste and adjust the maple syrup and lemon.",
+"Massage the kale. Place the sliced kale in a large bowl. Add lemon juice and salt and massage the leaves with clean hands for about 60 seconds, or until glossy and tender.",
+"Make the Crispy Tofu Topping (optional):Shred and season the tofu. Grate the tofu using the largest holes of a box grater. Add the tamari, nutritional yeast, garlic powder, smoked paprika, and olive oil, if using. Toss gently to coat, then spread the shreds in a thin layer on a separate parchment-lined baking sheet.Bake until crisp. Bake at 350°F (175°C) for about 30 minutes, tossing halfway through, until golden and crisp. To bake it alongside the squash at 425°F (220°C), start checking after 15 minutes and toss every few minutes once the edges begin to brown. Scatter the tofu over the salad just before serving.",
+"Assemble the salad. Gently toss the kale with the roasted squash and most of the pomegranate arils. Scatter the remaining arils, raw pumpkin seeds, and crispy tofu, if using, over the top. Drizzle with more dressing to taste.",
+"Optional for serving: Top with crispy tofu or roasted lentils."
+],
+"servings": "4 4 servings",
+"nut": {
+"kcal": 542.0,
+"protein": 32.0,
+"carbs": 48.0,
+"fat": 27.0,
+"fibre": 13.0,
+"iron": 6.0,
+"calcium": 296.0,
+"potassium": 1346.0,
+"vitA": 11.3,
+"vitC": 6.6,
+"sodium": 297.0,
+"satfat": 5.0,
+"sugar": 14.0
+},
+"nutEst": true,
+"nutCov": 0.78,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/kale-butternut-squash-salad-feature.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 60,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "1 large butternut squash (about 3 pounds (1.36 kg), peeled and cut into ¾-inch (2 cm) cubes)",
+"names": [
+"butternut squash"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 tablespoons balsamic vinegar (or drizzle of extra-virgin olive oil)",
+"names": [
+"balsamic vinegar"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon garlic powder (optional)",
+"names": [
+"garlic powder"
+],
+"opt": true,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Pinch of salt (or to taste (preferably low-sodium))",
+"names": [
+"salt )"
+],
+"opt": false,
+"q": null,
+"u": "pinch",
+"c": null
+},
+{
+"text": "¼ teaspoon freshly ground black pepper (plus more to taste)",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 large bunch kale (Tuscan or curly, stems removed and leaves thinly sliced)",
+"names": [
+"kale"
+],
+"opt": false,
+"q": 1.0,
+"u": "bunch",
+"c": null
+},
+{
+"text": "1 cup pomegranate arils (about 1 large pomegranate)",
+"names": [
+"pomegranate arils"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": 1
+},
+{
+"text": "½ cup raw pumpkin seeds (pepitas)",
+"names": [
+"raw pumpkin seeds"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 medium head garlic",
+"names": [
+"head garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "head",
+"c": null
+},
+{
+"text": "⅓ cup tahini",
+"names": [
+"tahini"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "¼ cup fresh lemon juice",
+"names": [
+"fresh lemon juice"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 tablespoon Dijon mustard",
+"names": [
+"dijon mustard"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon finely chopped shallot",
+"names": [
+"finely chopped shallot"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 teaspoons maple syrup",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 tablespoons ice water (plus more as needed)",
+"names": [
+"ice water"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "14 to 16 ounces super-firm tofu (or extra-firm tofu)",
+"names": [
+"to 16 ounces super-firm tofu"
+],
+"opt": false,
+"q": 16.0,
+"u": "oz",
+"c": null
+},
+{
+"text": "1½ tablespoons reduced-sodium tamari",
+"names": [
+"reduced-sodium tamari"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tablespoon nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon garlic powder",
+"names": [
+"garlic powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "¾ teaspoon smoked paprika",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 0.75,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Drizzle of olive oil (or avocado oil, optional)",
+"names": [
+"drizzle of olive oil"
+],
+"opt": true,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286634,
+"desc": "Kale Butternut Squash Salad with juicy pomegranate, crunchy pepitas, and creamy roasted garlic tahini dressing. Great for holidays or meal prep.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 3,
+"freeze": false
+},
+"blender": false,
+"temp": "either",
+"cats": [
+"Cruciferous",
+"Dinner",
+"Holiday",
+"Salad",
+"Side Dish",
 "Thanksgiving",
 "Veggie Bowls"
 ]
@@ -62496,6 +63126,306 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/15-minute-lentil-veggie-curry/",
+"title": "Lentil Curry Recipe",
+"steps": [
+"Cook the lentils: In a small saucepan, combine the lentils with water. Bring to a simmer and cook for about 10 minutes, or until the lentils are al dente, adding more water as needed to keep the lentils submerged. Drain and set aside. (Or use rinsed and drained canned lentils.)",
+"Make the spice mix: Meanwhile, in a small bowl, combine the curry powder, cumin, coriander, paprika, and turmeric. Set aside.",
+"Cook the aromatics and spices: Heat the broth or oil in a medium saucepan over medium-high heat. Cook the onion for about 3 minutes, or until translucent. Add the garlic, ginger, and spice mix. Cook for one minute more, stirring constantly.",
+"Add liquids and sweet potato: Add the vegetable broth, tomato puree, and sweet potato and stir to combine. Reduce the heat to a simmer and cook for about 10 minutes, or until the sweet potato is just fork tender. Add more broth as needed to keep the sweet potato submerged.",
+"Make the nondairy cream (if using): Add water, hemp hearts, miso, lemon juice, and garlic to a high-speed blender. Blend for about 60 seconds or until completely smooth. Adjust the thickness with water as needed, one tablespoon at a time. Add more lemon juice, salt, and pepper to taste.",
+"Add the coconut milk or cream. If using coconut milk, stir it in with the vegetable broth and tomato purée before simmering. If using my nondairy cream or tofu cream, simmer the curry in the broth and tomato purée first, then stir in the cream to taste after the lentils are warmed through and the spinach has wilted.",
+"Add lentils, spinach and season: Stir in the cooked lentils, and spinach and cook until warmed through. Add lime juice to taste. Mix in the garam maslala, and season with salt. Garnish with cilantro."
+],
+"servings": "4 4 people",
+"nut": {
+"kcal": 326.0,
+"protein": 18.0,
+"carbs": 48.0,
+"fat": 8.0,
+"fibre": 16.0,
+"iron": 7.0,
+"calcium": 118.0,
+"potassium": 927.0,
+"vitA": 51.5,
+"vitC": 14.2,
+"sodium": 167.0,
+"satfat": 1.0,
+"sugar": 7.0
+},
+"nutEst": true,
+"nutCov": 0.95,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/lentil-protein-curry-canva-featured-image.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 22,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "2/3 cup dried brown lentils (or green or Puy (or use 1 1/2 cups cooked lentils))",
+"names": [
+"dried brown lentils )"
+],
+"opt": false,
+"q": 0.6666666666666666,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 1/2 cups water (for cooking the dried lentils)",
+"names": [
+"water"
+],
+"opt": false,
+"q": 2.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 tablespoons vegetable broth (or neutral flavored cooking oil)",
+"names": [
+"vegetable broth"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 small yellow onion (diced (about 1 cup))",
+"names": [
+"yellow onion )"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "4 cloves garlic (minced)",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 4.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1 inch ginger (grated)",
+"names": [
+"ginger"
+],
+"opt": false,
+"q": 1.0,
+"u": "inch",
+"c": null
+},
+{
+"text": "1 tablespoon curry powder",
+"names": [
+"curry powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon ground cumin",
+"names": [
+"ground cumin"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon ground coriander",
+"names": [
+"ground coriander"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon sweet paprika",
+"names": [
+"sweet paprika"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ teaspoon turmeric",
+"names": [
+"turmeric"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 cup vegetable broth (plus more as needed)",
+"names": [
+"vegetable broth"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "½ cup tomato puree (or strained tomatoes or tomato passata)",
+"names": [
+"tomato puree"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "¾ pound sweet potato ((about 2 small) peeled, cut into 1/2-inch pieces (optional))",
+"names": [
+"sweet potato peeled"
+],
+"opt": true,
+"q": 0.75,
+"u": "lb",
+"c": 2
+},
+{
+"text": "2 cups baby spinach (chopped (optional))",
+"names": [
+"baby spinach )"
+],
+"opt": true,
+"q": 2.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "Fresh lime juice (to taste)",
+"names": [
+"fresh lime juice"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "2 teaspoons garam masala",
+"names": [
+"garam masala"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Salt (to taste)",
+"names": [
+"salt"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "¼ cup chopped cilantro (for garnish)",
+"names": [
+"chopped cilantro"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "⅓ cup water",
+"names": [
+"water"
+],
+"opt": false,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "4 tablespoons hemp hearts ( or hemp seeds)",
+"names": [
+"hemp hearts"
+],
+"opt": false,
+"q": 4.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 ½ teaspoons mellow miso (or chickpea miso)",
+"names": [
+"mellow miso"
+],
+"opt": false,
+"q": 1.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 teaspoons lemon juice (plus more to taste)",
+"names": [
+"lemon juice"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 small clove garlic",
+"names": [
+"clove garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "clove",
+"c": null
+}
+],
+"t": 1797286644,
+"desc": "Easy Protein Lentil Curry is ready in 22 minutes with tender lentils, leafy greens, and a creamy sauce seasoned with ginger and garam masala.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 5,
+"freeze": true
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Asian",
+"Cholesterol Lowering Meals",
+"Cruciferous",
+"Curry",
+"Dinner",
+"High-Protein Vegan Meals",
+"Lentil"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/lentil-pasta-salad-with-lemon-tahini/",
 "title": "Lentil Pasta Salad",
 "steps": [
@@ -65024,6 +65954,248 @@
 "Chia Pudding",
 "High-Protein Vegan Meals"
 ]
+},
+{
+"url": "https://www.youtube.com/watch?v=_sWcJxKsv5g",
+"title": "Maple Roasted and Glazed Tofu Centrepiece | Day 12 of The 12 Days of Christmas Cooking",
+"steps": [
+"Cut the tofu block in half horizontally and bring a saucepan of water to a gentle boil, seasoning with the salt. Add the tofu and simmer for 10 minutes.",
+"Remove the tofu and leave to drain and cool slightly. Using a sharp knife, score a diagonal criss-cross pattern across the top of each piece, cutting about halfway into the tofu.",
+"Whisk together all the marinade ingredients, except the maple syrup.",
+"Place the tofu in a small, deep container and pour over the marinade, ensuring the pieces are completely submerged. Cover and refrigerate for at least 4 hours, ideally overnight, turning occasionally.",
+"Remove the tofu from the marinade and place in a baking dish, cut side down, drizzle over a little olive oil. Pour all the remaining marinade into a saucepan, add the maple syrup and bring to a boil. Simmer until reduced to a thick, glossy consistency.",
+"Preheat the oven to 180°C fan (350°F).",
+"Roast the tofu for 10 minutes, then turn the pieces over so they're cut side up. Brush generously with the reduced glaze and return to the oven for another 10 minutes.",
+"Brush with another layer of glaze and roast for a further 5–10 minutes, until beautifully golden and sticky. Keep a little glaze back to drizzle over the tofu just before serving.",
+"Rest for 5–10 minutes before serving, drizzling with the reserved glaze.",
+"To serve, arrange the tofu on a platter and garnish with fresh orange slices, sprigs of rosemary and a few bay leaves for a festive finishing touch.",
+"Air fryer cooking",
+"Preheat the air fryer to 180°C (350°F).",
+"Place the tofu in the air fryer basket and cook for 15–20 minutes, turning halfway through.",
+"Brush generously with the reduced glaze and return to the air fryer for another 5–8 minutes, brushing with another layer halfway through, until sticky and caramelised. Keep an eye on it towards the end as the maple syrup can catch quickly.",
+"Rest for 5–10 minutes before serving, drizzling with any reserved glaze.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 66,
+"protein": 0.6,
+"carbs": 8.2,
+"fat": 3.5,
+"fibre": 0.5,
+"iron": 0.3,
+"calcium": 16.8,
+"potassium": 49.2,
+"vitA": 5.1,
+"vitC": 0.5,
+"sodium": 1746.2,
+"satfat": 0.5
+},
+"nutEst": true,
+"nutCov": 0.92,
+"image": "https://i4.ytimg.com/vi/_sWcJxKsv5g/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Sides",
+"Tofu"
+],
+"ing": [
+{
+"text": "450g extra-firm tofu",
+"names": [
+"450g extra-firm tofu"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp kosher salt",
+"names": [
+"kosher salt"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Marinade & Glaze",
+"names": [
+"marinade & glaze"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "45ml (2 tbsp ) light  soy sauce",
+"names": [
+"45ml light soy sauce"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "15ml (1 tbsp) dark soy sauce",
+"names": [
+"15ml dark soy sauce"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "225ml (1 cup) vegetable stock",
+"names": [
+"225ml vegetable stock"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1 tbsp tomato purée",
+"names": [
+"tomato purée"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp vegan Worcestershire sauce (or 1 tbsp balsamic vinegar as an alternative)",
+"names": [
+"vegan worcestershire sauce"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp olive oil",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp nutritional yeast",
+"names": [
+"nutritional yeast"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tsp Marmite",
+"names": [
+"marmite"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ tsp garlic granules",
+"names": [
+"garlic granules"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ tsp onion granules",
+"names": [
+"onion granules"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "½ tsp dried thyme leaves",
+"names": [
+"dried thyme leaves"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tsp fresh rosemary, finely chopped",
+"names": [
+"fresh rosemary"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "¼ tsp smoked paprika",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "¼ tsp black pepper",
+"names": [
+"black pepper"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1-2 tbsp maple syrup",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Download the Recipe PDF here: https://www.patreon.com/EarthyGoodnessKitchen/posts/your-christmas-178040957 A simple but flavour packed Christmas…",
+"subs": [],
+"prep": {
+"flags": [
+"chill"
+],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
 },
 {
 "url": "https://cookingforpeanuts.com/maple-soy-baked-tofu-steaks/",
@@ -68758,7 +69930,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Comforting tofu and vegetable casserole with perfectly fluffy dumplings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
 "subs": [],
 "prep": {
@@ -70991,7 +72163,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Sweet, tangy and glossy braised red cabbage all done in one pan. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -71038,6 +72210,7 @@
 "minutes": 30,
 "tags": [
 "High-Protein",
+"Oil-Free",
 "Gluten-Free"
 ],
 "ing": [
@@ -71152,7 +72325,7 @@
 "c": null
 }
 ],
-"t": 1794233680,
+"t": 1797286625,
 "desc": "Easy one-pan Homemade Tomato Sauce with fresh tomatoes. A simple pasta tomato sauce that’s bright, flavorful, and freezer-friendly.",
 "subs": [],
 "prep": {
@@ -73799,7 +74972,7 @@
 },
 {
 "url": "https://cookingforpeanuts.com/pasta-with-asparagus/",
-"title": "Pasta with Asparagus",
+"title": "Pasta with Asparagus Recipe",
 "steps": [
 "Cook the pasta according to the directions on the packet until al dente. Set aside.",
 "Cook asparagus: Meanwhile, heat the oil in a large skillet over medium-high heat. Sauté the asparagus for about 4 minutes, or until just tender.",
@@ -73904,7 +75077,7 @@
 "c": null
 }
 ],
-"t": 1794232264,
+"t": 1797286617,
 "desc": "This creamy Pasta with Asparagus is addictively delicious, healthy, and kid-approved. Ready in 25 minutes, with the Best Vegan Alfredo Sauce.",
 "subs": [
 {
@@ -74496,7 +75669,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Welcome to day 1 of the 12 Days of Christmas Cooking! 🎄 Todays we're cooking perfect crispy and fluffy roast potatoes with a pistachio salt.…",
 "subs": [],
 "prep": {
@@ -74505,6 +75678,109 @@
 "freeze": false
 },
 "blender": true,
+"temp": "hot"
+},
+{
+"url": "https://www.youtube.com/watch?v=Y0WBsMP3Ffk",
+"title": "Perfect Homemade Mince Pies | Day 9 of The 12 Days of Christmas Cooking",
+"steps": [
+"Add the flour and sugar to a mixing bowl. Add the cold diced or sliced vegan butter and coat in the flour.",
+"Rub together with your fingertips until the mixture resembles fine breadcrumbs.",
+"Gradually add the cold water, mixing with a butter knife or spoon until the pastry starts to come together. Bring together gently with your hands, being careful not to overwork it.",
+"Flatten into 2 discs, wrap and refrigerate for 30-60 minutes.",
+"Preheat the oven to 180°C fan (350°F).",
+"Lightly flour your work surface and roll out the pastry to approximately 3mm thick. Cut out circles large enough to line a muffin tin and gently press them into the holes.",
+"Fill each pastry case with mincemeat, taking care not to overfill.",
+"Gather the remaining pastry, reroll and cut out smaller circles or stars for the tops.",
+"Bake for 20-25 minutes until golden.",
+"Leave to cool in the tin for 5–10 minutes before transferring to a wire rack. Dust with icing sugar before serving.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {},
+"nutEst": false,
+"nutCov": 0,
+"image": "https://i2.ytimg.com/vi/Y0WBsMP3Ffk/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Dessert & Treats"
+],
+"ing": [
+{
+"text": "225g vegan block butter (1 cup), cold and diced or sliced",
+"names": [
+"225g vegan block butter"
+],
+"opt": false,
+"q": null,
+"u": "block",
+"c": null
+},
+{
+"text": "350g plain flour (2¾ cups)",
+"names": [
+"350g plain flour"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "75g golden caster sugar (⅓ cup)",
+"names": [
+"75g golden caster sugar"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "400g vegan mincemeat (1½ cups)",
+"names": [
+"400g vegan mincemeat"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "3–5 tbsp cold water (45–75ml)",
+"names": [
+"cold water"
+],
+"opt": false,
+"q": 5.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "Icing sugar, for dusting",
+"names": [
+"icing sugar"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286649,
+"desc": "Flaky, buttery pastry filled with sweet and fruity mincemeat. In my opinion these homemade mince pies are a Christmas essential! 🎄😋 Click/press on…",
+"subs": [],
+"prep": {
+"flags": [
+"chill"
+],
+"days": null,
+"freeze": false
+},
+"blender": false,
 "temp": "hot"
 },
 {
@@ -74742,7 +76018,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Rich and smooth gravy made with caramelised veggies, red wine and cranberry sauce. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {
@@ -79842,6 +81118,295 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/instant-pot-quinoa-lentil-curry/",
+"title": "Quinoa Lentil Curry Recipe",
+"steps": [
+"Transfer the water or broth to the inner pot. (If using bouillon cubes, add them to the water.)",
+"Add the rinsed quinoa and lentils, onion, garlic, ginger, tomato paste, turmeric, garam masala, red chili powder, cumin, black pepper, and zest of one-half lemon.",
+"Close the lid on the pot and turn to close it to the sealed position. Set the pressure to HIGH and the time to 6 minutes.",
+"Meanwhile, blend the soaked cashews, yogurt, cilantro, chili peppers (if using), and garlic.",
+"When the Instant Pot beeps, use Quick Release (QR) to release the remaining pressure. Open the lid.",
+"Stir in the kale. Add lemon juice and salt to taste. Add the yogurt sauce for serving.",
+"Follow the instructions for the Instant Pot, placing the ingredients into a large saucepan instead. Bring the liquid to a boil before reducing the heat to low. Simmer covered for about 20 minutes, or until the quinoa and lentils are fully cooked, stirring frequently. Add more broth or water as needed."
+],
+"servings": "4 4 servings",
+"nut": {
+"kcal": 307.0,
+"protein": 19.0,
+"carbs": 40.0,
+"fat": 9.0,
+"fibre": 11.0,
+"iron": 5.0,
+"calcium": 102.0,
+"potassium": 692.0,
+"vitA": 97.7,
+"vitC": 46.0,
+"sodium": 140.0,
+"satfat": 1.0,
+"sugar": 3.0
+},
+"nutEst": true,
+"nutCov": 0.93,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2024/09/quinoa-lentil-curry-instant-pot-feature.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 20,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "4 cups water ((optional: add 1 low sodium bouillon cube, or use vegetable broth instead))",
+"names": [
+"water )"
+],
+"opt": true,
+"q": 4.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/2 cup quinoa (dry, rinsed)",
+"names": [
+"quinoa"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/2 cup red lentils (dry, rinsed)",
+"names": [
+"red lentils"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 small onion (small dice)",
+"names": [
+"onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "3 cloves garlic (minced)",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 3.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1/2 inch ginger (minced)",
+"names": [
+"ginger"
+],
+"opt": false,
+"q": 0.5,
+"u": "inch",
+"c": null
+},
+{
+"text": "1 1/2 tablespoons tomato paste",
+"names": [
+"tomato paste"
+],
+"opt": false,
+"q": 1.5,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon turmeric",
+"names": [
+"turmeric"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "3/4 teaspoon garam masala",
+"names": [
+"garam masala"
+],
+"opt": false,
+"q": 0.75,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon red chili powder",
+"names": [
+"red chili powder"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon ground cumin",
+"names": [
+"ground cumin"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Pinch of black pepper",
+"names": [
+"black pepper"
+],
+"opt": false,
+"q": null,
+"u": "pinch",
+"c": null
+},
+{
+"text": "1 small lemon (zest and juice)",
+"names": [
+"lemon"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 cups chopped kale",
+"names": [
+"chopped kale"
+],
+"opt": false,
+"q": 2.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "Salt or salt substitute (to taste)",
+"names": [
+"salt",
+"salt substitute"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "1/3 cup raw cashews (or sunflower seeds, boiled in water for 5 minutes (optional))",
+"names": [
+"raw cashews )"
+],
+"opt": true,
+"q": 0.3333333333333333,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 cup unsweetened nondairy yogurt ((soy, almond, cashew))",
+"names": [
+"unsweetened nondairy yogurt )"
+],
+"opt": false,
+"q": 1.0,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/4 cup chopped cilantro (or parsley)",
+"names": [
+"chopped cilantro"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 small whole Calabrian chili peppers (or one red chili pepper, stem and seeds removed (optional))",
+"names": [
+"whole calabrian chili peppers )"
+],
+"opt": true,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 clove garlic",
+"names": [
+"clove garlic"
+],
+"opt": false,
+"q": 1.0,
+"u": "clove",
+"c": null
+}
+],
+"t": 1797286646,
+"desc": "This Quinoa Lentil Curry combines warming spices and creamy red lentils in a high-fiber, blood pressure-friendly curry.",
+"subs": [
+{
+"for": "cilantro",
+"use": [
+"with parsley as needed"
+]
+},
+{
+"for": "kale",
+"use": [
+"spinach",
+"collards",
+"thinly sliced green cabbage instead"
+]
+},
+{
+"for": "dried herbs",
+"use": [
+"marjoram",
+"oregano",
+"thyme",
+"basil",
+"herbs you have on hand"
+]
+}
+],
+"prep": {
+"flags": [
+"soak"
+],
+"days": 4,
+"freeze": true
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Cholesterol Lowering Meals",
+"Cruciferous",
+"Curry",
+"Dinner",
+"High-Protein Vegan Meals",
+"Lentil",
+"Quinoa",
+"Soup & Stew"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/quinoa-rice/",
 "title": "Quinoa Rice Recipe",
 "steps": [
@@ -81190,6 +82755,119 @@
 "Chickpea",
 "Side Dish",
 "White Bean"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/roasted-butternut-squash/",
+"title": "Roasted Butternut Squash (Low-Calorie) Recipe",
+"steps": [
+"Preheat the oven to 425°F (220°C). Line a large rimmed sheet pan with parchment paper or use a nontoxic nonstick sheet.",
+"Prep the squash. Peel the squash, scoop out the seeds, and cut the flesh into ¾-inch (2 cm) cubes.",
+"Season and spread out. Toss the cubes with the balsamic vinegar, garlic powder, pepper, and salt. Spread them in a single layer with space between the pieces. Use a second pan if needed.",
+"Roast. Bake for 30 to 40 minutes, flipping halfway through, until the squash is fork-tender and golden at the edges. Sprinkle with raw pepitas just before serving, if desired."
+],
+"servings": "6 6 servings",
+"nut": {
+"kcal": 63.0,
+"protein": 1.0,
+"carbs": 16.0,
+"fat": 0.1,
+"fibre": 3.0,
+"iron": 1.0,
+"calcium": 62.0,
+"potassium": 452.0,
+"vitA": 0.0,
+"vitC": 0.0,
+"sodium": 7.0,
+"satfat": 0.0,
+"sugar": 4.0
+},
+"nutEst": true,
+"nutCov": 0.75,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/roasted-butternut-squash-cubed-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 40,
+"tags": [
+"High-Protein",
+"Oil-Free"
+],
+"ing": [
+{
+"text": "1 large butternut squash (about 3 pounds (1.36 kg))",
+"names": [
+"butternut squash )"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 tablespoons balsamic vinegar (or 1 tablespoon olive oil or avocado oil)",
+"names": [
+"balsamic vinegar"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon garlic powder ((see notes))",
+"names": [
+"garlic powder )"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "¼ teaspoon freshly ground black pepper",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": 0.25,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Pinch of sea salt (or to taste)",
+"names": [
+"sea salt"
+],
+"opt": false,
+"q": null,
+"u": "pinch",
+"c": null
+},
+{
+"text": "Raw pumpkin seeds (optional, for serving)",
+"names": [
+"raw pumpkin seeds"
+],
+"opt": true,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797286639,
+"desc": "Low-calorie roasted butternut squash with tender centers and golden edges. An easy side dish with step-by-step cutting photos and an oil-free option.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 3,
+"freeze": false
+},
+"blender": false,
+"temp": "hot",
+"cats": [
+"Holiday",
+"Side Dish",
+"Thanksgiving"
 ]
 },
 {
@@ -93485,7 +95163,7 @@
 "c": null
 }
 ],
-"t": 1796662299,
+"t": 1797286649,
 "desc": "Crispy and savoury rosemary and polenta crusted parsnips or warming spiced brown sugar roasted parsnips. Click/press on *more* for the recipes. Join…",
 "subs": [],
 "prep": {
@@ -101665,7 +103343,7 @@
 "c": null
 }
 ],
-"t": 1796662298,
+"t": 1797286614,
 "desc": "This cholesterol-friendly vegan cheese sauce gets its creaminess from silken tofu and cashews, which provide mostly unsaturated fats. Oil-free and…",
 "subs": [],
 "prep": {
@@ -108133,6 +109811,178 @@
 "Salad",
 "Sandwich",
 "Tofu"
+]
+},
+{
+"url": "https://cookingforpeanuts.com/vegan-sweet-potato-brownies/",
+"title": "Vegan Sweet Potato Brownies Recipe",
+"steps": [
+"Bake the sweet potatoes. Pierce 2 medium sweet potatoes and bake at 400°F (200°C) for about 45 minutes, or until very soft. Scoop out the flesh, mash it, and measure 2 packed cups.",
+"Reduce the oven to 350°F (175°C) and line your baking dish or pan with parchment.",
+"Soak the dates in hot water for 10 minutes and drain well before blending.",
+"Blend the baked sweet potato flesh, dates, tahini, and vanilla in a blender until smooth.",
+"Combine the dry ingredients. In a large mixing bowl, whisk the sorghum flour, cocoa powder, baking powder, and salt (if using) well.",
+"Add the blended wet ingredients to the dry ingredients and mix until no dry streaks remain. The batter should be very thick. If the batter is too stiff to spread, add nondairy milk 1 tablespoon at a time.",
+"Spread the batter. Use a spatula to spread it evenly in the prepared pan.",
+"Add the peanut butter swirl (optional). Stir the powdered peanut butter with 2 tablespoons nondairy milk until smooth. Stir in a drizzle of maple syrup or date syrup (optional). Add more milk ½ teaspoon at a time as needed, until the topping falls from a spoon in a thick ribbon. Drop small spoonfuls over the batter, then lightly drag the tip of a butter knife through each dollop, keeping the knife near the surface.",
+"Bake the brownies. Place the pan on the center rack of the preheated oven and bake at 350°F (175°C). Start checking at 22 minutes. Take the pan out when the edges are set and a toothpick inserted into the center comes out with moist crumbs.",
+"Cool and slice. Let the brownies cool completely in the pan, then cut into 8 brownies."
+],
+"servings": "8 8 servings",
+"nut": {
+"kcal": 181.0,
+"protein": 4.0,
+"carbs": 36.0,
+"fat": 4.0,
+"fibre": 6.0,
+"iron": 1.0,
+"calcium": 58.0,
+"potassium": 341.0,
+"vitA": 470.4,
+"vitC": 1.6,
+"sodium": 4.0,
+"satfat": 1.0,
+"sugar": 20.0
+},
+"nutEst": true,
+"nutCov": 0.8,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/sweet-potato-brownies-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 37,
+"tags": [
+"High-Protein",
+"Gluten-Free"
+],
+"ing": [
+{
+"text": "2 packed cups mashed sweet potato (baked and mashed (2 medium sweet potatoes or about 480g canned puree))",
+"names": [
+"packed cups mashed sweet potato )"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "10 Medjool dates (pitted (see notes))",
+"names": [
+"medjool dates )"
+],
+"opt": false,
+"q": 10.0,
+"u": "",
+"c": null
+},
+{
+"text": "¼ cup tahini",
+"names": [
+"tahini"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "4 teaspoons vanilla extract",
+"names": [
+"vanilla extract"
+],
+"opt": false,
+"q": 4.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "⅔ cup sorghum flour (or gluten-free all purpose, or all-purpose flour)",
+"names": [
+"sorghum flour"
+],
+"opt": false,
+"q": 0.6666666666666666,
+"u": "cup",
+"c": null
+},
+{
+"text": "⅔ cup unsweetened cocoa powder",
+"names": [
+"unsweetened cocoa powder"
+],
+"opt": false,
+"q": 0.6666666666666666,
+"u": "cup",
+"c": null
+},
+{
+"text": "1 teaspoon baking powder",
+"names": [
+"baking powder"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Pinch of salt (or to taste (optional))",
+"names": [
+"salt )"
+],
+"opt": true,
+"q": null,
+"u": "pinch",
+"c": null
+},
+{
+"text": "2 tablespoons unsweetened nondairy milk (or as needed)",
+"names": [
+"unsweetened nondairy milk"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "¼ cup unsweetened powdered peanut butter (such as PB2 Pure)",
+"names": [
+"unsweetened powdered peanut butter"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "2 to 3 tablespoons unsweetened nondairy milk (as needed)",
+"names": [
+"to 3 tablespoons unsweetened nondairy milk"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+}
+],
+"t": 1797286641,
+"desc": "Healthy Vegan Sweet Potato Brownies have fudgy centers, deep chocolate flavor, and 6 g of fiber per brownie. Naturally sweetened, diabetic-friendly.…",
+"subs": [],
+"prep": {
+"flags": [
+"soak"
+],
+"days": 4,
+"freeze": true
+},
+"blender": true,
+"temp": "hot",
+"cats": [
+"Bread",
+"Breakfast",
+"Cholesterol Lowering Meals",
+"Healthy Vegan Treats"
 ]
 },
 {
