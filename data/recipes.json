@@ -465,7 +465,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Sweet and tart cranberry sauce, creamy spiced bread sauce and an addicitve chocolate orange sauce. Click/press on *more* for the recipes. Join the…",
 "subs": [],
 "prep": {
@@ -8138,7 +8138,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Maple, orange and rosemary roasted carrots or mustard, roasted garlic and thyme carrots Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -13866,6 +13866,248 @@
 ]
 },
 {
+"url": "https://cookingforpeanuts.com/cauliflower-tabbouleh-salad/",
+"title": "Cauliflower Tabbouleh Salad Recipe",
+"steps": [
+"Prepare the cauliflower: Remove the outer leaves and trim the dry end of the stem. Cut the cauliflower into quarters through the central core, leaving the core intact to hold each quarter together.",
+"Steam the cauliflower: Place the cauliflower quarters in a steamer basket over boiling water. Cover and steam for 3 to 4 minutes, just until the outer florets soften slightly but remain firm and crisp.",
+"Cool and dry: Transfer the cauliflower to a clean kitchen towel. Let cool completely and pat dry to remove excess moisture.",
+"Make the dressing: In a large serving bowl, combine the pomegranate molasses, lime juice,  lime zest, tahini, and sumac. Grate the garlic directly into the bowl using a microplane or fine grater. Whisk until smooth and creamy. Add date or maple syrup to taste, as the sweetness of pomegranate molasses and balsamic glaze varies by brand. Add water, one teaspoon at a time, only as needed to achieve a thick, creamy consistency that coats the cauliflower without making the salad watery. Season with freshly ground black pepper and salt to taste.",
+"Rice the cauliflower using one of the following methods:Box grater: Hold each quarter by the core and grate the florets directly into the bowl with the dressing using the large holes of a box grater. Stop when you reach the tough central stem.Food processor: Cut diagonally beneath the florets to remove the tough central core. Break the florets into smaller pieces and pulse in batches until they resemble coarse bulgur. Transfer to the bowl with the dressing.Chef's knife: Remove the tough central core, thinly slice the florets, and finely chop them using a sharp chef's knife until they resemble coarse couscous. Include the smaller, tender stems. Transfer to the bowl with the dressing.",
+"Combine: Add the parsley, cilantro, mint, scallions, pomegranate arils, cooked lentils, and pumpkin seeds. Using two large serving spoons, gently lift and toss the ingredients until evenly coated. Avoid overmixing, which can crush the lentils and pomegranate arils.",
+"Serve: Enjoy immediately or refrigerate until ready to serve. For maximum crunch, reserve the pumpkin seeds and add them just before serving."
+],
+"servings": "4 4 servings",
+"nut": {
+"kcal": 264.0,
+"protein": 11.0,
+"carbs": 31.0,
+"fat": 11.0,
+"fibre": 7.0,
+"iron": 5.0,
+"calcium": 69.0,
+"potassium": 524.0,
+"vitA": 69.4,
+"vitC": 24.1,
+"sodium": 18.0,
+"satfat": 2.0,
+"sugar": 14.0
+},
+"nutEst": true,
+"nutCov": 0.79,
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/cauliflower-tabbouleh-featured.jpg",
+"source": "Cooking for Peanuts",
+"author": "Nisha Melvani, RDN",
+"minutes": 19,
+"tags": [
+"High-Protein",
+"Oil-Free",
+"Gluten-Free"
+],
+"ing": [
+{
+"text": "1 medium-large cauliflower (about 2 pounds (or 900 grams) before trimming)",
+"names": [
+"medium-large cauliflower before trimming)"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "3/4 cup finely chopped fresh flat-leaf parsley (see note)",
+"names": [
+"finely chopped fresh flat-leaf parsley"
+],
+"opt": false,
+"q": 0.75,
+"u": "cup",
+"c": null
+},
+{
+"text": "½ cup finely chopped fresh cilantro (see note)",
+"names": [
+"finely chopped fresh cilantro"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "½ cup finely chopped fresh mint (see note)",
+"names": [
+"finely chopped fresh mint"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "¼ cup thinly sliced scallions",
+"names": [
+"thinly sliced scallions"
+],
+"opt": false,
+"q": 0.25,
+"u": "cup",
+"c": null
+},
+{
+"text": "¾ cup pomegranate arils (about 1 medium pomegranate (see note))",
+"names": [
+"pomegranate arils )"
+],
+"opt": false,
+"q": 0.75,
+"u": "cup",
+"c": 1
+},
+{
+"text": "⅔ cup cooked lentils (black beluga, French green, or Puy)",
+"names": [
+"cooked lentils"
+],
+"opt": false,
+"q": 0.6666666666666666,
+"u": "cup",
+"c": null
+},
+{
+"text": "1/2 cup raw pumpkin seeds (pepitas)",
+"names": [
+"raw pumpkin seeds"
+],
+"opt": false,
+"q": 0.5,
+"u": "cup",
+"c": null
+},
+{
+"text": "4 tablespoons pomegranate molasses ((see note))",
+"names": [
+"pomegranate molasses )"
+],
+"opt": false,
+"q": 4.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "4 tablespoons fresh lime juice",
+"names": [
+"fresh lime juice"
+],
+"opt": false,
+"q": 4.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1/2 teaspoon lime zest (optional)",
+"names": [
+"lime zest"
+],
+"opt": true,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 tablespoons tahini",
+"names": [
+"tahini"
+],
+"opt": false,
+"q": 2.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 teaspoon ground sumac (or dry harissa seasoning)",
+"names": [
+"ground sumac"
+],
+"opt": false,
+"q": 1.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "2 cloves garlic",
+"names": [
+"cloves garlic"
+],
+"opt": false,
+"q": 2.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "2 teaspoons maple syrup (or date syrup)",
+"names": [
+"maple syrup"
+],
+"opt": false,
+"q": 2.0,
+"u": "tsp",
+"c": null
+},
+{
+"text": "Freshly ground black pepper (to taste)",
+"names": [
+"freshly ground black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt (to taste (optional))",
+"names": [
+"salt )"
+],
+"opt": true,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Water (as needed )",
+"names": [
+"water"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797857629,
+"desc": "Cauliflower Tabbouleh Salad with lentils, fresh herbs, and oil-free lime dressing. Fiber-rich, gluten-free, and ideal for weight management.",
+"subs": [],
+"prep": {
+"flags": [],
+"days": 3,
+"freeze": true
+},
+"blender": true,
+"temp": "either",
+"cats": [
+"Cholesterol Lowering Meals",
+"Cruciferous",
+"Holiday",
+"Lentil",
+"Salad",
+"Side Dish",
+"Thanksgiving",
+"Veggie Bowls"
+]
+},
+{
 "url": "https://cookingforpeanuts.com/chamomile-tea/",
 "title": "Chamomile Tea",
 "steps": [
@@ -14560,7 +14802,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Creamy leek & potato soup with crunchy croutons, the perfect Christmas starter. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {
@@ -26299,7 +26541,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Perfect crispy and fluffy plant-based yorkshire puddings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -28932,7 +29174,7 @@
 "c": null
 }
 ],
-"t": 1797286648,
+"t": 1797857607,
 "desc": "Make homemade date paste with Medjool dates, water, and vanilla. This versatile whole-fruit sweetener is perfect for baking, oatmeal, smoothies, and…",
 "subs": [
 {
@@ -29532,7 +29774,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Smoky Mushroom & Chestnut Brussels Sprouts or Lemon, Garlic & Herb Shredded Brussels Sprouts Click/press on *more* for the recipes. Join the Earthy…",
 "subs": [],
 "prep": {
@@ -37507,7 +37749,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Golden caramelised onions meet creamy cauliflower cheese, you're definitely going to want this on the table at Christmas Click/press on *more* for…",
 "subs": [],
 "prep": {
@@ -44191,8 +44433,7 @@
 "author": "Nisha Melvani, RDN",
 "minutes": 35,
 "tags": [
-"High-Protein",
-"Gluten-Free"
+"High-Protein"
 ],
 "ing": [
 {
@@ -44356,8 +44597,8 @@
 "c": null
 }
 ],
-"t": 1794234672,
-"desc": "Healthy Oatmeal Protein Cookies (29g Protein) are nut-free, gluten-free, dairy-free, soy-free, and refined sugar-free—a truly allergy-friendly option…",
+"t": 1797857615,
+"desc": "Healthy Protein Oatmeal Cookies with 29g protein and 14g fiber per cookie. Soft, chewy, naturally sweetened, and allergy-friendly.",
 "subs": [],
 "prep": {
 "flags": [
@@ -60758,7 +60999,7 @@
 },
 {
 "url": "https://cookingforpeanuts.com/kale-orzo-pasta-salad/",
-"title": "Kale Pasta Salad",
+"title": "Kale Orzo Pasta Salad Recipe",
 "steps": [
 "Quick pickle the shallot (optional): Thinly slice the shallot and place it in a small bowl or jar. Add 2 tablespoons apple cider vinegar (or lemon juice) and 1 teaspoon date syrup (or maple syrup). Stir and let sit at room temperature for at least 10–15 minutes while you prep the rest. This adds a bright, tangy flavor.",
 "Preheat the oven to 375ºF (190ºC) if roasting the chickpeas and edamame for a crispy texture.",
@@ -60787,7 +61028,7 @@
 },
 "nutEst": true,
 "nutCov": 0.77,
-"image": "https://cookingforpeanuts.com/wp-content/uploads/2025/06/kale-pasta-salad-featured.jpg",
+"image": "https://cookingforpeanuts.com/wp-content/uploads/2026/12/kale-orzo-pasta-salad-featured.jpg",
 "source": "Cooking for Peanuts",
 "author": "Nisha Melvani, RDN",
 "minutes": 30,
@@ -60957,8 +61198,8 @@
 "c": null
 }
 ],
-"t": 1794233043,
-"desc": "This High-Protein Kale Orzo Pasta Salad is packed with hearty beans and a creamy oil-free dressing. Meal-prep friendly and plant-based.",
+"t": 1797857619,
+"desc": "Kale Orzo Pasta Salad (High-Protein) with tender orzo, hearty chickpeas, edamame, and a creamy, oil-free garlic dressing.",
 "subs": [
 {
 "for": "chickpeas",
@@ -60979,7 +61220,7 @@
 ],
 "prep": {
 "flags": [],
-"days": null,
+"days": 4,
 "freeze": false
 },
 "blender": true,
@@ -63405,7 +63646,7 @@
 "c": null
 }
 ],
-"t": 1797286644,
+"t": 1797857627,
 "desc": "Easy Protein Lentil Curry is ready in 22 minutes with tender lentils, leafy greens, and a creamy sauce seasoned with ginger and garam masala.",
 "subs": [],
 "prep": {
@@ -66184,7 +66425,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Download the Recipe PDF here: https://www.patreon.com/EarthyGoodnessKitchen/posts/your-christmas-178040957 A simple but flavour packed Christmas…",
 "subs": [],
 "prep": {
@@ -69930,7 +70171,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Comforting tofu and vegetable casserole with perfectly fluffy dumplings. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen…",
 "subs": [],
 "prep": {
@@ -72163,7 +72404,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Sweet, tangy and glossy braised red cabbage all done in one pan. Click/press on *more* for the recipes. Join the Earthy Goodness Kitchen Community:…",
 "subs": [],
 "prep": {
@@ -75669,7 +75910,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Welcome to day 1 of the 12 Days of Christmas Cooking! 🎄 Todays we're cooking perfect crispy and fluffy roast potatoes with a pistachio salt.…",
 "subs": [],
 "prep": {
@@ -75770,7 +76011,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Flaky, buttery pastry filled with sweet and fruity mincemeat. In my opinion these homemade mince pies are a Christmas essential! 🎄😋 Click/press on…",
 "subs": [],
 "prep": {
@@ -76018,7 +76259,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Rich and smooth gravy made with caramelised veggies, red wine and cranberry sauce. Click/press on *more* for the recipes. Join the Earthy Goodness…",
 "subs": [],
 "prep": {
@@ -81358,7 +81599,7 @@
 "c": null
 }
 ],
-"t": 1797286646,
+"t": 1797857604,
 "desc": "This Quinoa Lentil Curry combines warming spices and creamy red lentils in a high-fiber, blood pressure-friendly curry.",
 "subs": [
 {
@@ -82119,8 +82360,8 @@
 "c": null
 }
 ],
-"t": 1794233032,
-"desc": "Vibrant Raw Beet Salad is a nutrient powerhouse—rich in fiber, plant protein, antioxidants, and anti-inflammatory compounds. Easy, delicious, and…",
+"t": 1797857632,
+"desc": "Raw Beet Salad with crunchy beetroot, chickpeas, and a creamy lemon-dill dressing. A healthy, fiber-rich salad ready in 15 minutes.",
 "subs": [
 {
 "for": "chickpeas",
@@ -82172,7 +82413,7 @@
 ],
 "prep": {
 "flags": [],
-"days": null,
+"days": 4,
 "freeze": false
 },
 "blender": true,
@@ -89692,6 +89933,241 @@
 ]
 },
 {
+"url": "https://www.youtube.com/watch?v=qCEYJrQokQQ",
+"title": "Stop Making Soup That Leaves You Hungry",
+"steps": [
+"Heat the olive oil in a large saucepan over a medium heat.",
+"Add the diced onion, carrot and celery with a pinch of salt. Cook for 8–10 minutes, stirring occasionally, until softened.",
+"Add the diced butternut squash and cook for another 3–4 minutes.",
+"Add the garlic, fresh rosemary and thyme. Stir well and cook for 2 minutes.",
+"Add the smoked paprika and tomato purée. Stir well and cook for another 2 minutes to caramelise slightly.",
+"Add the chopped tomatoes, vegetable stock and bay leaves. Bring to a gentle simmer",
+"Cook for 25–30 minutes, until the vegetables are tender but still hold their shape.",
+"Remove the bay leaves. Taste and adjust the seasoning with salt and black pepper.",
+"Makes approximately 4–5 portions.",
+"Creamy Tomato Soup",
+"Additional ingredients (for the full batch of vegetable soup)",
+"g sun-dried tomatoes in oil, drained (approx. 1 cup)",
+"g dried sun-dried tomatoes, rehydrated (alternative)",
+"g silken tofu",
+"tbsp balsamic vinegar",
+"Black pepper, to taste",
+"Method",
+"Prepare the Rustic Tomato & Vegetable Soup as per the original recipe.",
+"Add the sun-dried tomatoes, silken tofu and 1 tbsp balsamic vinegar.",
+"Blend until completely smooth and creamy using a stick blender or countertop blender.",
+"Return to the saucepan and gently warm through, adjusting the consistency with a little extra vegetable stock if needed.",
+"Taste and adjust the seasoning with salt, black pepper and additional balsamic vinegar if desired.",
+"Cheesy Tofu Croutons",
+"Ingredients",
+"g firm tofu, cut into 1–2cm cubes",
+"tbsp fine salt per litre of water (for simmering)",
+"½ tbsp potato starch or cornflour",
+"tbsp polenta (optional, for extra crunch)",
+"tbsp nutritional yeast",
+"½ tsp mustard powder",
+"½ tsp granulated garlic",
+"½ tsp granulated onion",
+"½ tsp dried oregano",
+"½ tsp fine salt",
+"¼ tsp black pepper",
+"tbsp olive oil",
+"Method",
+"Cut the tofu into bite-sized cubes, approximately 1–2cm.",
+"Bring a saucepan of water to a boil and add 1 tbsp salt per litre of water.",
+"Add the tofu and simmer for 5 minutes.",
+"Carefully drain the tofu and leave to steam-dry for 5 minutes. - In a small bowl, mix together the potato starch or cornflour, optional polenta, nutritional yeast, mustard powder, garlic, onion, oregano, salt and black pepper.",
+"Transfer the tofu to a mixing bowl and drizzle over the olive oil.",
+"Add the seasoning and starch mixture and toss gently until the tofu is evenly coated.",
+"Air fryer method",
+"Preheat the air fryer to 200°C (390°F).",
+"Arrange the tofu in a single layer, leaving space between the pieces.",
+"Air fry for 12–16 minutes, shaking halfway through, until golden and crispy.",
+"Oven method",
+"Preheat the oven to 200°C fan (220°C conventional / 425°F).",
+"Arrange the tofu on a lined baking tray, leaving space between the pieces.",
+"Bake for 25–30 minutes, turning halfway through, until golden and crispy.",
+"STAY IN TOUCH",
+"If you love what I’m creating and want to support me, consider joining my Patreon for early access to videos, recipe PDFs, and more: https://www.patreon.com/EarthyGoodnessKitchen"
+],
+"servings": "4",
+"nut": {
+"kcal": 128,
+"protein": 1.2,
+"carbs": 8.7,
+"fat": 10.4,
+"fibre": 2.6,
+"iron": 0.9,
+"calcium": 58.8,
+"potassium": 260.1,
+"vitA": 270.9,
+"vitC": 6.0,
+"sodium": 47.6,
+"satfat": 1.5
+},
+"nutEst": true,
+"nutCov": 0.82,
+"image": "https://i2.ytimg.com/vi/qCEYJrQokQQ/hqdefault.jpg",
+"source": "Earthy Goodness Kitchen",
+"author": "George",
+"minutes": null,
+"tags": [
+"Soup & Stew"
+],
+"ing": [
+{
+"text": "2-3 tbsp olive oil",
+"names": [
+"olive oil"
+],
+"opt": false,
+"q": 3.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 medium onion, finely diced",
+"names": [
+"onion"
+],
+"opt": false,
+"q": 1.0,
+"u": "",
+"c": null
+},
+{
+"text": "2 medium carrots, diced (1½ cups)",
+"names": [
+"carrots"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "2–3 celery sticks, diced (1 cup)",
+"names": [
+"celery sticks"
+],
+"opt": false,
+"q": 3.0,
+"u": "",
+"c": null
+},
+{
+"text": "Butternut squash, peeled and diced (2 cups)",
+"names": [
+"butternut squash"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "4 garlic cloves, minced",
+"names": [
+"garlic cloves"
+],
+"opt": false,
+"q": 4.0,
+"u": "clove",
+"c": null
+},
+{
+"text": "1 tbsp tomato purée",
+"names": [
+"tomato purée"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "½ tsp smoked paprika",
+"names": [
+"smoked paprika"
+],
+"opt": false,
+"q": 0.5,
+"u": "tsp",
+"c": null
+},
+{
+"text": "1 tbsp fresh rosemary, finely chopped",
+"names": [
+"fresh rosemary"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "1 tbsp fresh thyme, finely chopped",
+"names": [
+"fresh thyme"
+],
+"opt": false,
+"q": 1.0,
+"u": "tbsp",
+"c": null
+},
+{
+"text": "2 bay leaves",
+"names": [
+"bay leaves"
+],
+"opt": false,
+"q": 2.0,
+"u": "",
+"c": null
+},
+{
+"text": "1 × 400g tin chopped tomatoes (1 tin)",
+"names": [
+"× 400g tin chopped tomatoes"
+],
+"opt": false,
+"q": 1.0,
+"u": "can",
+"c": null
+},
+{
+"text": "800–1000ml vegetable stock (3⅓–4¼ cups)",
+"names": [
+"800–1000ml vegetable stock"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+},
+{
+"text": "Salt and black pepper, to taste",
+"names": [
+"salt and black pepper"
+],
+"opt": false,
+"q": null,
+"u": "",
+"c": null
+}
+],
+"t": 1797857632,
+"desc": "How to make soup that leaves you satisfied and nourished rather than digging through the fridge for a snack. Click/press on *more* for the recipes.…",
+"subs": [],
+"prep": {
+"flags": [],
+"days": null,
+"freeze": false
+},
+"blender": true,
+"temp": "hot"
+},
+{
 "url": "https://cookingforpeanuts.com/strawberry-kale-salad/",
 "title": "Strawberry Kale Salad Recipe",
 "steps": [
@@ -95163,7 +95639,7 @@
 "c": null
 }
 ],
-"t": 1797286649,
+"t": 1797857632,
 "desc": "Crispy and savoury rosemary and polenta crusted parsnips or warming spiced brown sugar roasted parsnips. Click/press on *more* for the recipes. Join…",
 "subs": [],
 "prep": {

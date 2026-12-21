@@ -1,13 +1,13 @@
-2026-12-14 22:17 UTC
+2026-12-21 12:53 UTC
 Cooking for Peanuts:
   categories page: 36 categories
-  category pages listed 563 links
-  sitemap https://cookingforpeanuts.com/sitemap_index.xml: 570 URLs
-  571 pages, 12 to check
-  added/updated 12 recipes; 0 pages were not recipes; 0 errors
+  category pages listed 564 links
+  sitemap https://cookingforpeanuts.com/sitemap_index.xml: 572 URLs
+  572 pages, 7 to check
+  added/updated 7 recipes; 0 pages were not recipes; 0 errors
 Earthy Goodness Kitchen:
   No YOUTUBE_API_KEY set, so only the 15 newest videos can be read (see the setup steps for all of them)
   YouTube feed: 15 videos
   14 videos had a recipe in the description; 1 had none (e.g. Why I Always Keep Roast Squash In My Fridge)
-Total recipes saved: 580
-Estimated nutrition for 568 recipes (average ingredient coverage 78%); nutrition found for 576 recipes; iron for 571; times for 549
+Total recipes saved: 582
+Estimated nutrition for 570 recipes (average ingredient coverage 78%); nutrition found for 578 recipes; iron for 573; times for 550
